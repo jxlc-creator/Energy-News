@@ -1,20 +1,39 @@
-# 每日储能情报 · 候选清单 | 2026-12-03
+# 每日储能情报 · 候选清单 | 2026-12-04
 
-- 生成时间（UTC）：2026-12-03 21:38
+- 生成时间（UTC）：2026-12-04 11:08
 - 抓取窗口：过去 26 小时
-- 原始条目：4954 条 → 过滤去重后：**187 条**
+- 原始条目：4754 条 → 过滤去重后：**175 条**
 
 > 用途：将本文件交给 Claude（energy-storage-intel skill）分类、评级并生成中文简报。
 
-## 全球行业媒体 · 汇聚节点（36 条）
+## 全球行业媒体 · 汇聚节点（30 条）
 
+- **China connects 100 MW/400 MWh grid-forming vanadium flow battery storage plant** — ess-news.com | 2026-12-04 10:15 UTC
+  https://www.ess-news.com/2026/12/04/china-connects-100-mw-400-mwh-grid-forming-vanadium-flow-battery-storage-plant/
+  > The project combines four-hour energy storage with grid-forming capabilities and an electrolyte leasing model to reduce upfront investment costs. 
+ The post  China connects 100 MW/400 MWh grid-forming vanadium flow batte
+- **HUAWEI lanza Luterra S2 en Europa** — pv-magazine.es | 2026-12-04 10:00 UTC
+  https://www.pv-magazine.es/2026/12/04/huawei-lanza-luterra-s2-en-europa/
+  > Luterra S2 utiliza módulos de batería de 5 y 7 kWh con tecnología LFP y una capacidad nominal de 318 Ah. El sistema de 7 kWh pesa 57 kg y proporciona 6,9 kWh de energía útil, mientras que el sistema de 5 kWh pesa 46 kg y
+- **Maxsolar und Incommodities schließen 7-Jahres-Hybrid-PPA ab** — pv-magazine.de | 2026-12-04 09:51 UTC
+  https://www.pv-magazine.de/2026/12/04/maxsolar-und-incommodities-schliessen-7-jahres-hybrid-ppa-ab/
+  > Die Vereinbarung soll Anfang 2028 wirksam werden. Es handelt sich um einen Pay-as-injected-Hybrid-PPA für ein Photovoltaik-Kraftwerk mit 69 Megawatt sowie einen Batteriespeicher mit 30 Megawatt Leistung und 60 Megawattst
+- **Anchor Energy purchases 308 MWh Finnish BESS as a ready-to-build, use CATL as OEM** — ess-news.com | 2026-12-04 09:15 UTC
+  https://www.ess-news.com/2026/12/04/anchor-energy-purchases-308-mwh-finnish-bess-as-a-ready-to-build-use-catl-as-oem/
+  > The acquisition of a 100MW / 308MWh ready-to-build BESS project in northern Finland provides opportunities for 
+ The post  Anchor Energy purchases 308 MWh Finnish BESS as a ready-to-build, use CATL as OEM  appeared first
+- **Vilanova i la Geltrú pone en marcha un autoconsumo fotovoltaico de 80 kW en un centro asistencial** — pv-magazine.es | 2026-12-04 08:57 UTC
+  https://www.pv-magazine.es/2026/12/04/vilanova-i-la-geltru-pone-en-marcha-un-autoconsumo-fotovoltaico-de-80-kw-en-un-centro-asistencial/
+  > La instalación, adjudicada a Solit Energia por 88.453 euros, cuenta con 136 módulos de 590 Wp y permitirá reducir entre 15.000 y 20.000 euros anuales la factura eléctrica del centro asistencial AISSA, según las estimacio
+- **Infraestruturas de Portugal licita por 10 millones de euros un parque fotovoltaico de hasta 9 MWp en Entroncamento** — pv-magazine.es | 2026-12-04 07:53 UTC
+  https://www.pv-magazine.es/2026/12/04/infraestruturas-de-portugal-licita-por-10-millones-de-euros-un-parque-fotovoltaico-de-hasta-9-mwp-en-entroncamento/
+  > El contrato incluye la ampliación de la subestación de tracción ferroviaria, la construcción de las instalaciones solares en dos áreas y cinco años de mantenimiento. El presupuesto reserva 9,245 millones de euros para la
+- **ACEN’s 400 MWh New England REZ battery enters full operation** — pv-magazine-australia.com | 2026-12-03 22:05 UTC
+  https://www.pv-magazine-australia.com/2026/12/04/acens-400-mwh-new-england-rez-battery-enters-full-operation/
+  > ACEN's 200 MW / 400 MWh New England battery storage system deployed at the 400 MW New England Solar project is now fully operational after the project reached R2 grid interconnection.
 - **Lawsuit seeks $31 billion in refunds from US for expired global tariffs - Reuters** — news.google.com | 2026-12-03 19:05 UTC
   https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTliWE5sc2k0R25tcVBRNjNlUjg5OHl1aE1Lc0tfdUhtZmFoUzlxWTdNWEYzbmNybDRGX2MtU1U1MGZRWXBiTGg1b2hia2wwRk9ELTZibVFpUzMyUW1rYzM1U1JlUWk1ajh4R2hoOUpjbHJtcW52X2JVQ1pUcGNxV2JzQWZneDFTODZWdW9RRVBJZkVMYWxqeFY3MUhnLUlqbC12d25R?oc=5
   > Lawsuit seeks $31 billion in refunds from US for expired global tariffs    Reuters
-- **Brazil solar market to contract 30% as battery storage grows 70%** — pv-magazine.com | 2026-12-03 15:45 UTC
-  https://www.pv-magazine.com/2026/12/03/brazil-solar-market-to-contract-30-as-battery-storage-grows-70/
-  > Brazil is forecast to add nearly 7 GW of solar capacity in 2027, while energy storage installations are expected to reach 3.8 GW cumulatively, according to the Brazilian Photovoltaic Solar Energy Association (Absolar). 
-
 - **US ROUNDUP: Enphase & FranklinWh VPPs, EVO’s domestic content ‘midsize’ BESS and Ormat’s US$340 million acquisition** — energy-storage.news | 2026-12-03 15:35 UTC
   https://www.energy-storage.news/us-roundup-enphase-franklinwh-vpps-evos-domestic-content-midsize-bess-and-ormats-us340-million-acquisition/
   > In this US news roundup, Enphase Energy and Vistra; FranklinWH and MMWEC; EVO Power USA; and Ormat Technologies and Atlantica are advancing BESS deployment across the country.
@@ -31,10 +50,6 @@
 - **Smart Grid Award Finalist: Wattsmart Battery VPP Program** — powermag.com | 2026-12-03 14:35 UTC
   https://www.powermag.com/smart-grid-award-finalist-wattsmart-battery-vpp-program/
   > The Wattsmart Battery virtual power plant (VPP) program, developed by sonnen and Rocky Mountain Power, demonstrates a scalable pathway to dispatching the renewable energy grid of the future. The large-scale VPP aggregate
-- **Marstek pushes plug-in batteries into three-phase whole-home systems with new Smartbox** — pv-magazine.com | 2026-12-03 13:45 UTC
-  https://www.pv-magazine.com/2026/12/03/marstek-pushes-plug-in-batteries-into-three-phase-whole-home-systems-with-new-smartbox/
-  > Marstek continues its efforts to be one of the highest value offerings in residential storage, while fielding installer scrutiny over after-sales support following rapid Black Friday sales volumes. 
- The post  Marstek pu
 - **Enphase and Vistra target Texas home battery market** — bestmag.co.uk | 2026-12-03 13:36 UTC
   https://www.bestmag.co.uk/enphase-and-vistra-launch-texas-battery-offer/
   > Enphase Energy and Vistra are partnering to expand access to whole-home battery storage in Texas, combining Enphase’s battery systems and installer network with Vistra’s retail energy business and virtual power plant (VP
@@ -44,10 +59,6 @@
 - **Enphase partners with Vistra to bring VPP-backed battery ownership program to Texas homeowners** — pv-magazine-usa.com | 2026-12-03 12:46 UTC
   https://pv-magazine-usa.com/2026/12/03/enphase-partners-with-vistra-to-bring-vpp-backed-battery-ownership-program-to-texas-homeowners/
   > The pilot program will see TXU offering a new retail rate plan for Enphase battery owners, with a program-specific tariff, $35 in monthly credits for each battery a homeowner enrolls in the program and pre-paid leases th
-- **Vietnam targets 5.6 GW of new rooftop solar by end of 2027** — pv-magazine.com | 2026-12-03 12:45 UTC
-  https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/
-  > The Ministry of Industry and Trade has proposed allocating specific rooftop solar capacity targets to Vietnam's 34 provinces and cities, with an aim to install 2,630 MW by the end of March 2027. 
- The post  Vietnam targe
 - **Cypress Creek reaches commercial operation on 98MW Colorado solar-plus-storage project** — pv-tech.org | 2026-12-03 12:32 UTC
   https://www.pv-tech.org/cypress-creek-cod-98mw-colorado-solar-plus-storage-project/
   > Cypress Creek Energy's Sundance project in Colorado has reached commercial operation, pairing 75MWac of PV with 50MW/200MWh of battery storage.
@@ -73,60 +84,34 @@
 - **Plenitude spiega progetto fotovoltaico da 30 MW in Kazakistan: 41.000 pannelli Trina, 82 inverter Sungrow** — pv-magazine.it | 2026-12-03 11:26 UTC
   https://www.pv-magazine.it/2026/12/03/plenitude-spiega-progetto-fotovoltaico-da-30-mw-in-kazakistan-41-000-pannelli-trina-82-inverter-sungrow/
   > "I componenti sono stati acquistati direttamente dai fornitori, Sungrow e Trina, tramite un contratto EPC (Engineering Procurement and Construction)", ha detto Plenitude a  pv magazine Italia .
+- **Marstek pushes plug-in batteries into three-phase whole-home systems with new Smartbox** — ess-news.com | 2026-12-03 10:50 UTC
+  https://www.ess-news.com/2026/12/03/marstek-pushes-plug-in-batteries-into-three-phase-whole-home-systems-with-new-smartbox/
+  > Marstek continues its efforts to be one of the highest value offerings in residential storage, while fielding installer scrutiny over after-sales support following rapid Black Friday sales volumes. 
+ The post  Marstek pu
 - **Elements Green starts construction of 400MW Stadorf battery project** — bestmag.co.uk | 2026-12-03 10:31 UTC
   https://www.bestmag.co.uk/elements-green-starts-construction-of-400mw-stadorf-battery-project/
   > Elements Green has begun construction of its 400MW/1,600MWh Stadorf battery storage project in Schwienau, Lower Saxony. It is the company’s first German project to move from development into construction. Commissioning i
-- **Japan’s aging solar fleet should add batteries before FIT support ends** — pv-magazine.com | 2026-12-03 10:30 UTC
-  https://www.pv-magazine.com/2026/12/03/japans-aging-solar-fleet-should-add-batteries-before-fit-support-ends/
-  > Japanese solar plants coming off their 20-year feed-in tariffs (FITs) can stay profitable if they sell power at JPY 12 ($0.075)/kWh or more, but adding batteries to lift returns will pay off only if owners act while subs
 - **Hybrid-Kraftwerk in Polen mit 303 Megawatt Photovoltaik + 200 Megawattstunden Speicher schreitet voran** — pv-magazine.de | 2026-12-03 10:10 UTC
   https://www.pv-magazine.de/2026/12/03/hybrid-kraftwerk-in-polen-mit-303-megawatt-photovoltaik-200-megawattstunden-speicher-schreitet-voran/
   > Die vollständige Inbetriebnahme des Kraftwerks ist für Ende 2027 vorgesehen. Es handelt sich um das bislang größte Hybridprojekt aus Photovoltaik und Speicher in Polen und eines der größten in Europa.
-- **Hithium presents energy storage solutions for AIDC and other markets at RE+ 26** — pv-magazine.com | 2026-12-03 10:00 UTC
-  https://www.pv-magazine.com/2026/12/03/hithium-presents-energy-storage-solutions-for-aidc-and-other-markets-at-re-26/
-  > In an interview at RE+ 26, HiTHIUM Product Manager Zetian Xu said that while sodium-ion battery technology will play an important role as the energy storage market grows, it will not replace lithium-ion technology. The c
 - **Australia could unlock 8 GW of cost-effective demand flexibility by 2035** — ess-news.com | 2026-12-03 10:00 UTC
   https://www.ess-news.com/2026/12/03/australia-could-unlock-8-gw-of-cost-effective-demand-flexibility-by-2035/
   > Australia’s Commonwealth Scientific and Industrial Research Organisation (CSIRO) estimates that vehicle-to-grid (V2G) technology, home batteries and EV charging could provide more than 8,000 MW of cost-effective capacity
 - **DNV: BESS industry evolution makes technical due diligence ‘more important than ever’** — energy-storage.news | 2026-12-03 09:52 UTC
   https://www.energy-storage.news/dnv-bess-industry-evolution-makes-technical-due-diligence-more-important-than-ever/
   > The rapid growth and evolution of the battery storage market demand a deep understanding of system-level performance and product quality, Energy-Storage.news has heard.
-- **South Korean battery maker ships first US-made LFP storage system** — ess-news.com | 2026-12-03 09:15 UTC
-  https://www.ess-news.com/2026/12/03/south-korean-battery-maker-ships-first-us-made-lfp-storage-system/
-  > Samsung SDI has started shipping its first US-made lithium iron phosphate (LFP) energy storage system from its Indiana joint venture with Stellantis, giving the South Korean battery maker US production of both LFP and ni
 - **Rice team tests nanotube fabric as a lighter battery current collector** — bestmag.co.uk | 2026-12-03 09:08 UTC
   https://www.bestmag.co.uk/nanotube-fabric-could-lighten-lithium-ion-cells/
   > Researchers at Rice University and Spain’s IMDEA Materials Institute have tested a carbon nanotube fabric current collector for silicon-based lithium-ion battery electrodes. Modelling suggests replacing copper with the f
-- **Wenn Kundendienst und Reklamationsabwicklung zur Einbahnstraße werden** — pv-magazine.de | 2026-12-03 08:57 UTC
-  https://www.pv-magazine.de/2026/12/03/wenn-kundendienst-und-reklamationsabwicklung-zur-einbahnstrasse-werden/
-  > Ein Installationsbetrieb schildert seine Erfahrungen mit Speicherhersteller Zendure und erhebt Vorwürfe beim Umgang mit Reklamationen. Nach mehreren Geräteausfällen entstand ein Streit über die Erstattung von Servicekost
-- **Synergy VPP delivers 30 MW to Western Australia’s grid** — ess-news.com | 2026-12-03 08:30 UTC
-  https://www.ess-news.com/2026/12/03/synergy-vpp-delivers-30-mw-to-western-australias-grid/
-  > Synergy has coordinated more than 7,000 residential batteries through a virtual power plant (VPP) on Australia's South West Interconnected System (SWIS), delivering up to 30 MW of additional power during the evening peak
-- **Alange licita la instalación fotovoltaica de 40 kW con baterías de 80 kWh en el pabellón municipal** — pv-magazine.es | 2026-12-03 08:00 UTC
-  https://www.pv-magazine.es/2026/12/03/alange-licita-la-instalacion-fotovoltaica-de-40-kw-con-baterias-de-80-kwh-en-el-pabellon-municipal/
-  > El Ayuntamiento de Alange ha publicado la licitación para la instalación fotovoltaica de autoconsumo colectivo con acumulación en el pabellón municipal, un proyecto financiado por la Diputación Provincial de Badajoz. El 
-- **Gli “Heat Pump Cube” offrono una soluzione plug-and-play per la riqualificazione degli impianti di riscaldamento residenziali** — pv-magazine.it | 2026-12-03 07:33 UTC
-  https://www.pv-magazine.it/2026/12/03/heat-pump-cubes-offer-plug-and-play-solution-for-residential-heating-retrofits/
-  > La società immobiliare tedesca Vonovia sta installando "Heat Pump Cube" prefabbricati, che consentono di sostituire un impianto di riscaldamento in un solo giorno. L'azienda punta a installare più di 1.000 unità in Germa
-- **ACC : Inéa entre au capital de SerenySun** — pv-magazine.fr | 2026-12-03 07:30 UTC
-  https://www.pv-magazine.fr/2026/12/03/acc-inea-entre-au-capital-de-serenysun/
-  > La foncière Inéa prend une participation de 21,7 % au capital de SerenySun Energies pour accélérer le déploiement de communautés d'énergie renouvelable en autoconsommation collective.
-- **8,000 MW of cost-effective capacity from V2G and home battery tech by 2035: report** — pv-magazine-australia.com | 2026-12-03 05:42 UTC
-  https://www.pv-magazine-australia.com/2026/12/03/8000-mw-of-cost-effective-capacity-from-v2g-and-home-battery-tech-by-2035-report/
-  > Vehicle-to-grid technologies, home batteries and electric vehicle charging are among 100 demand-side measures assessed for their resource potential across the National Electricity Market by the CSIRO in its inaugural Fle
-- **Endeavour Energy self-healing network technology restores power outages in minutes** — pv-magazine-australia.com | 2026-12-03 03:00 UTC
-  https://www.pv-magazine-australia.com/2026/12/03/endeavour-energy-self-healing-network-technology-restores-power-outages-in-minutes/
-  > Endeavour Energy is rolling out a technology that can automatically restore power following a major network outage.
-- **Synergy delivers 30 MW SWIS boost via 7,000-household virtual power plant** — pv-magazine-australia.com | 2026-12-03 00:45 UTC
-  https://www.pv-magazine-australia.com/2026/12/03/synergy-delivers-30-mw-swis-boost-via-7000-household-virtual-power-plant/
-  > Western Australia gentailer Synergy has coordinated more than 7,000 household batteries through its virtual power plant in a first for the South West Interconnected System, delivering up to 30 MW of additional power duri
 
-## 德语生态（10 条）
+## 德语生态（8 条）
 
-- **Sustainable Solutions in Düsseldorf: Informationsplattform fürs Handwerk - www.photovoltaik.eu** — news.google.com | 2026-12-03 18:00 UTC
-  https://news.google.com/rss/articles/CBMirgFBVV95cUxPc3ZaS3oxSDZoNXRKc1ZoaVFla3VvejZyaDFIMEFKd2g5M1JsaVYxRG1OUGVsWDhmbXpJWm5leGVLRHlGMlF2bnMxaWJ4bzZnZEZpdjdZMWlyTjJkMUNtMnVYQmxpMGJoMDJfd1BjdzgyODJOTVVjMlZSU0N0UHpkNjlXenZaQ1g4WFgxR2MyZ2FhNndsRXI5VDZEazhXLXNpaUx1MDlPSHhYemZjMnc?oc=5
-  > Sustainable Solutions in Düsseldorf: Informationsplattform fürs Handwerk    www.photovoltaik.eu
+- **GP Joule und Solarparc bauen Solarpark mit Batteriespeicher - Photovoltaik.eu** — news.google.com | 2026-12-04 10:00 UTC
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxPQWQ0SDRZZU03cjlZYzFUcGZMWGs3WHRVMmk0ZF9tV2VOSW5fYnl6VnBTVE9lQzJneW1uUndtdDlhWlp0dnA0RFJIMjZVUFpLLWdiSF9zS2VHZnhremM2WUFUM1NBdEIwbWg0Z2FoNVM3bFFzY3lwWWxCYlE3NjBzNXRtRnR0emcxYzFHX1JZTnFyWm5NNjllLUZQY3lXTGc?oc=5
+  > GP Joule und Solarparc bauen Solarpark mit Batteriespeicher    Photovoltaik.eu
+- **Unsere Produkte der Woche - www.photovoltaik.eu** — news.google.com | 2026-12-04 08:00 UTC
+  https://news.google.com/rss/articles/CBMieEFVX3lxTE0ydUlpMjgtR2xrQ1RfWi0xQzUtcTRrRktiT2xOMDdrbHZPZDhGeXEyeE4xN1RMMDlQTTB3dVRlalVJbmExbWtCaEdvSFdjMUpMNkxhYmY5S2NsYXl5dWNENmZRNFc0UUZEZVVlMEZYVTVOTzFoc01EUA?oc=5
+  > Unsere Produkte der Woche    www.photovoltaik.eu
 - **Onde steigt in Solarparks und Batteriespeicher ein - Photovoltaik.eu** — news.google.com | 2026-12-03 14:49 UTC
   https://news.google.com/rss/articles/CBMikAFBVV95cUxQNURYaEo1eHVucUs2ajZHQ3UyY2gyMlFSZjVEY1JKWEFkV2xRcVRkS09sR1NZRGVXVXlZMmZQeGRqODJxY0x1N2lJUlpSWjhaV1NuT0wwMUF1WlFMSnJZbnZHTlVwTnZCRGRycjJyQld4YllHcnFTM21XbXB6Q000N0VrX01nQkFtekJwbEsxWTE?oc=5
   > Onde steigt in Solarparks und Batteriespeicher ein    Photovoltaik.eu
@@ -145,75 +130,76 @@
 - **Feuerwehr in Feuchtwangen heizt elektrisch - Photovoltaik.eu** — news.google.com | 2026-12-03 10:00 UTC
   https://news.google.com/rss/articles/CBMif0FVX3lxTE9EUER4ZUhSU0drSG4yWUdJbU1Fdmt4VlBXd1YtT1NkaFU4S3QzcnJINXQ3VlpCTWY2d0hJTGRhS3F0Z3MzSFhlV3ZFTGV3eEY4M0FPOEhKRmhacURrbzRKMW9FbllkaUoyakVERHRZZXlnRDlaQVVzT3NDWFlDSTA?oc=5
   > Feuerwehr in Feuchtwangen heizt elektrisch    Photovoltaik.eu
-- **Solyco: Solarmodul mit integriertem Marderschutz - photovoltaik.eu** — news.google.com | 2026-12-03 08:00 UTC
-  https://news.google.com/rss/articles/CBMikAFBVV95cUxOZDZPcWxSTkg3Qy1DNEp1OWZrUjdPaG5lbW8tTkcyNmF2SDJHNGs1endIUUtNM1FrUnJqMDNiWXcyNVl1cVpoRTZ0eW5YRTBHUVZNT0ZlTWFlWUtnRVREaFUtcUZST1pyeHFLU2QwRGg2T2Y4aXVfUmFub3ZBLUZhWnYwaXROUHVOZ2ViNHgyb1o?oc=5
-  > Solyco: Solarmodul mit integriertem Marderschutz    photovoltaik.eu
-- **Donnerstag: Nvidia-Blamage im US-Parlament, Googles neue Echtzeit-Audiomodelle** — heise.de | 2026-12-03 05:15 UTC
-  https://www.heise.de/news/Donnerstag-Nvidia-Blamage-im-US-Parlament-Googles-neue-Echtzeit-Audiomodelle-11547057.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-  > Jensen Huang ohne Antworten + Gemini 4 Live antwortet schneller + Deezer ändert Musikstreaming-Tantiemensystem + Nudifier-Verbot ohne Kontrolle + #heiseshow
-- **Bees & Bears schafft Anzahlungen für Wärmepumpen und Photovoltaik ab - photovoltaik.eu** — news.google.com | 2026-12-02 22:44 UTC
-  https://news.google.com/rss/articles/CBMirgFBVV95cUxNbmRRbEdTMGhUQXNINHhmX2dlUWlmWkpRdTdYSE41OUw5TUtGVzdyRVlEQklyRDUzeVFRX1gzVXk1TzAxVHdOekNIem9kOUx5aXF3QU9nNGdGcXE4b0VnM1JmbUtLUnYzenhZcG9qd0VnQ1Jsd0xEOE83Rkk1NjJZTC1LY2hTZF9RVlZWTVFKSTlPOHVoMkNiYUtKbFloSlNGaEk5ODljM3hYck9janc?oc=5
-  > Bees & Bears schafft Anzahlungen für Wärmepumpen und Photovoltaik ab    photovoltaik.eu
 
-## 澳新（2 条）
+## 澳新（3 条）
 
+- **Battery price crunch claims new casualties, as another two companies go into liquidation - Renew Economy** — news.google.com | 2026-12-04 02:30 UTC
+  https://news.google.com/rss/articles/CBMitwFBVV95cUxQaTVKSWNsYW5GTUJreUVISkNpOFRzTjJVMFRkLXpIWV84VV9IR19JdnZ2U0sxZVJpYUJoVHVwMjF3VGlDSENFZWktY181c0FoTlc5dUljeFN0dTc5ZFNDdFltS0tCMjkzMHRjVjIwNkUwM21fWXBvQkdjUEFIMHJfeUZEb19FUFE5TTNlYVpWSWZlMWRQbTZ5Zk94Ti11bEdPa2tSanlTa3E1a1pvdFZGcVFBbTZWSUHSAbwBQVVfeXFMTWxyNW5XbFh2bWwxSWZZUU84WERjQmVxbHhONm5vaXM5SUx3UnhBVFFxdExyUF9oS0RVd2FmVVRqZTZSUUFvZUNZaFFPTm9fOEVKeWVJNF9tTUFzSTE5ZTlhS0ZSbk5HTmZ0ZnlJNHBXcHhuQTIyZ2ctSE9xOW9IZVZfZHBpalFaMUIwM2JDYVBvM1gzWHlZQkZ3YVdnUEJXSmpIQldfZWFwSW4zVXIwRUFGYmZWYlVObnlCVGc?oc=5
+  > Battery price crunch claims new casualties, as another two companies go into liquidation    Renew Economy
+- **Rooftop solar has officially had its biggest year ever, and the new subsidy has only just begun - Renew Economy** — news.google.com | 2026-12-04 02:00 UTC
+  https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUVVclV0ZnRZc3l0SXNiS3JITGZTUlh1dmhMUl9VT0dyVllOMl9ZYmVDWUpJUHlDcHRSeGlyNjVwNFAyUGZLYkFZbWx0WnJURS1YN0NRNFpwNDZMSzd6UnE2MXdoOUFmWkhMNDdEY2I3VmFVR0thMkM0cEE4bFE4Y016d3Y5akNfUm10V3Q1cnM1cE1RY2ExMmJmQllJd2h3UWY3Y0hTQ2NRdHh0bkNseEVObXlSX3AxaTdJ0gHAAUFVX3lxTFBnWUtZZDJCc1dnenJ4b203MW9rVjZ4a25hZGZleUtYaTdBbWVmbTVaeFJySE9MY2JyXzkzMU9OdFFhVnFXcVFvSWpmWjlTM0drWUlkcG9vQzlabl9yX1pvc3NibDdiUmpiVFVXWkxyX0FMZ0oyOGxUWlRvTTE2MGJQX1F6UnJPdGFQWi1Hbzd4Tl9DY0lOR2h6RHJaN1kxM3dxTUxDNHJUSENINnp5RE9NMlF1dXBNdlNZcHctdXFBRA?oc=5
+  > Rooftop solar has officially had its biggest year ever, and the new subsidy has only just begun    Renew Economy
 - **How To Assess Your Heat Pump Hot Water Install** — solarquotes.com.au | 2026-12-03 19:32 UTC
   https://www.solarquotes.com.au/blog/how-to-assess-heat-pump-install/
   > You don’t need to be a plumber or a heat pump expert to do a basic assessment of your heat pump hot water installation. There are a handful of things that are easy to check that your unit has been installed well. The key
-- **Sungrow Faces $13.5m Penalty For Blocking Wholesalers** — solarquotes.com.au | 2026-12-02 19:46 UTC
-  https://www.solarquotes.com.au/blog/sungrow-blocked-wholesalers-faces-penalty/
-  > Sungrow, one of Australia’s top solar inverter brands, has admitted it prevented wholesalers from offering discounts on its products, which is illegal. The Australian Competition and Consumer Commission (ACCC) took the c
 
 ## 美国（1 条）
 
-- **Washington will push homeowners to install heat pumps when ACs break** — canarymedia.com | 2026-12-03 09:00 UTC
-  https://www.canarymedia.com/articles/heat-pumps/washington-will-push-homeowners-to-install-heat-pumps-when-acs-break
-  > Washington just became the first state to push homeowners toward uber-efficient heat pumps when their central air conditioners conk out. On Monday, the state building council  greenlit a landmark provision that will enco
+- **How America’s solar industry is reacting as big new tariffs set in** — canarymedia.com | 2026-12-03 22:00 UTC
+  https://www.canarymedia.com/articles/solar/america-solar-industry-new-tariffs
+  > Friday kicks off a new era for the U.S. solar market. Trade protections known as  Section 232 tariffs are taking effect, enforcing price floors for imported solar panels and their key precursor materials — plus an additi
 
-## 法国/南欧/荷波（4 条）
+## 法国/南欧/荷波（3 条）
 
-- **Beatriz Corredor prepara su salida de Red Eléctrica tras solicitar su regreso como registradora de la propiedad** — elperiodicodelaenergia.com | 2026-12-03 20:27 UTC
+- **Sungrow: Enrico Giamberduca è il nuovo distribution manager Italia e Balcani** — solareb2b.it | 2026-12-04 09:45 UTC
+  https://www.solareb2b.it/sungrow-enrico-giamberduca-nuovo-incarico/
+  > Enrico Giamberduca è il nuovo distribution manager Italia e Balcani di Sungrow Europe. Con questo nuovo incarico, Giamberduca affiancherà il team italiano ed europeo nel consolidare partnership con i distributori… 
+ L'ar
+- **Beatriz Corredor prepara su salida de Red Eléctrica tras solicitar su regreso como registradora de la propiedad** — elperiodicodelaenergia.com | 2026-12-04 07:52 UTC
   https://elperiodicodelaenergia.com/beatriz-corredor-prepara-su-salida-de-red-electrica-tras-solicitar-su-regreso-como-registradora-de-la-propiedad/
   > Casi siete años al frente de Redeia. Llegó como un nombramiento político cuestionado y su etapa quedará marcada por el apagón.
 - **In Spagna la svolta a destra riapre la partita del nucleare e del clima** — qualenergia.it | 2026-12-03 13:00 UTC
   https://www.qualenergia.it/articoli/spagna-svolta-destra-riapre-partita-nucleare-clima/
   > La vittoria della destra alle elezioni politiche spagnole del 29 novembre apre la strada alla cancellazione del calendario di chiusura delle centrali nucleari e alla revisione degli obiettivi energetici e climatici al 20
-- **Fotovoltaico, gli impianti industriali in autoconsumo non devono pagare l’Imu** — qualenergia.it | 2026-12-03 08:45 UTC
-  https://www.qualenergia.it/pro/articoli-pro/fotovoltaico-impianti-industriali-autoconsumo-non-devono-pagare-imu/
-  > Per un’impresa manifatturiera l’impianto fotovoltaico sulla copertura dello stabilimento è uno strumento per contenere il costo dell’energia; per alcuni Comuni è un immobile a sé, mai dichiarato in catasto, sul quale rec
-- **Repsol lleva a la Audiencia Nacional el reparto de los costes del apagón que fijó la CNMC** — elperiodicodelaenergia.com | 2026-12-03 07:14 UTC
-  https://elperiodicodelaenergia.com/repsol-lleva-a-la-audiencia-nacional-el-reparto-de-los-costes-del-apagon-que-fijo-la-cnmc/
-  > Repsol ha recurrido ante la Audiencia Nacional, a través de dos de sus comercializadoras, la resolución de la CNMC que fija en 38,7 millones los costes de reposición del apagón y los reparte en la factura durante un año.
 
-## 希腊（1 条）
+## 荷比卢/北欧/东欧（2 条）
 
-- **Ν. Μιχαηλίδης (Gotion): Έτοιμοι να προσφέρουμε ποιοτικό after sales service στους σταθμούς αποθήκευσης - Energypress** — news.google.com | 2026-12-03 05:30 UTC
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxPZ0lEcTJzQ2pHOS1CaGlIbWhIYURhMjMxdmtsajM1ZXlzd2dIU1gzRzh4d0lUYy1tRFk2V3J4SHR4UUtPcXFKVExYaXk1Yzg1dlIxbnpCT29NeWRXZzJScVJCMUVZVzRrTHV6WWFLTGlDZzk0bHRqcmVxN0RCQ3JtX1Nma2U3Q21ha052VEp3dklFWmFqSjdtcTdwQTR1RDNDYWk0X3ZKTVRRRkhaQ1NJTU5BZ2xlZw?oc=5
-  > Ν. Μιχαηλίδης (Gotion): Έτοιμοι να προσφέρουμε ποιοτικό after sales service στους σταθμούς αποθήκευσης    Energypress
+- **Sigenergy start met verkoop van nieuwe thuisbatterij SigenStor Neo en zakelijke batterij SigenCube - Solar & Storage Magazine** — news.google.com | 2026-12-04 07:37 UTC
+  https://news.google.com/rss/articles/CBMi5gFBVV95cUxONFpCTWdCRThheEpKQkJUZmI4aUJTUVhBeTkxcF8wUW5YOHB5REhZb2RJR2ttSVBITmNTdEJuai00Sld6Y1R6LTZrY09oOVNVZmo0d2wzOC1xVWhqUjB0WnpkTzlydGVJVkZmWWtveVV2VjQ4OGxoZTI1Z1UwQVBva2ROX2h1enhjeDZ2Q0JnMWdLY3RvZHFFeTBUbmdNdUJvUVdvNUVWYVRCb1JpVlYtQU04RmJ0N19OMk5BT1J2bUliUHpIWE1MNlZiQ1NOWTY3eFR5RGtlaTBfTzlpVXcyakZRX0c2UQ?oc=5
+  > Sigenergy start met verkoop van nieuwe thuisbatterij SigenStor Neo en zakelijke batterij SigenCube    Solar & Storage Magazine
+- **Gebundelde thuisbatterijen kunnen vanaf 1 megawatt meedoen aan de capaciteitsmarkt - Solar & Storage Magazine** — news.google.com | 2026-12-04 07:36 UTC
+  https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb3UxQnF1Y1hsOUtQX0M4elZOemZQYTlmNUZVU0FkWkR1N0dtU1k0RV9NejcxUEJqVndNV21VdXpyZVRmc1pVWGhFNDBLU1FIRzg3bmJITC1PNzlsMHBJT0pNVkV1N2VTQ2pxSG9UM2x4VklpMmJQaFhZOHgtcEk5RllkRGNfbW40QTFaRnJFdWw3NkR3emhEaUk1bGtkanYtY1NULURabEROXzNISjlsM2lPQXRYN1JDVERIN1ZpaUo3REhCNC1uQVVDejhFWVp0?oc=5
+  > Gebundelde thuisbatterijen kunnen vanaf 1 megawatt meedoen aan de capaciteitsmarkt    Solar & Storage Magazine
 
-## 亚洲/东南亚（4 条）
+## 亚洲/东南亚（1 条）
 
-- **J&V Energy Commissions 3.77 MW Rooftop Solar Project In Indonesia Under 25-Year Agreement** — solarquarter.com | 2026-12-03 11:42 UTC
-  https://solarquarter.com/2026/12/03/jv-energy-commissions-3-77-mw-rooftop-solar-project-in-indonesia-under-25-year-agreement/
-  > J&V Energy inaugurated a 3.77 MW rooftop solar project in Indonesia with TotalEnergies ENEOS and Diamond International. Under a 25-year leasing agreement, the system will generate 5.31 million kWh annually, avoid 4,410 m
 - **PARCO’s $700 Million Refinery Upgrade Delayed as Shareholder Disagreements Stall Agreement** — energyupdate.com.pk | 2026-12-03 10:59 UTC
   https://www.energyupdate.com.pk/parcos-700-million-refinery-upgrade-delayed-as-shareholder-disagreements-stall-agreement/
   > Pakistan’s largest refinery misses October 24 deadline amid concerns over revised government policy; delay puts modernization investment and 7.5% deemed duty incentive at risk ISLAMABAD: Pakistan’s ambitious $6 billion r
-- **Nama PWP Targets 15.93 GW Of Solar And Wind Capacity In Oman By 2032** — solarquarter.com | 2026-12-03 10:29 UTC
-  https://solarquarter.com/2026/12/03/nama-pwp-targets-15-93-gw-of-solar-and-wind-capacity-in-oman-by-2032/
-  > Oman plans to expand standalone solar and wind capacity from 1.55 GW in 2025 to 15.93 GW by 2032, led by 12.78 GW of solar and 3.15 GW of wind projects. Including round-the-clock renewable projects with battery storage, 
-- **ORIX To Develop 134 MW/548 MWh Energy Storage Plant In Japan with Operations Targeted For 2027** — solarquarter.com | 2026-12-03 07:02 UTC
-  https://solarquarter.com/2026/12/03/orix-to-develop-134-mw-548-mwh-energy-storage-plant-in-japan-with-operations-targeted-for-2027/
-  > ORIX will build Japan’s 134 MW Maibara-Koto Energy Storage Plant in Shiga Prefecture, featuring 548 MWh capacity across 140 lithium-ion battery containers. Construction begins in November 2024, with operations planned fo
 
-## 非洲（1 条）
+## 官方 · 政策/召回（免过滤直击源）（26 条）
 
-- **Search results - African Energy** — news.google.com | 2026-12-02 22:15 UTC
-  https://news.google.com/rss/articles/CBMitAFBVV95cUxONWdRTjZuMGEwQjVJbnZYOXJwalI2NFc2bVk5UFVsN0FPdWhPamZ6YW5iSS1tT2xlWGFpZ01rTThabUdpU3l0ejFrU0U3ellqUW43a1lVSGoxUEtIU2JGRk1USEZrLVJBU0xKdnlvZGduYXJKWThDQk03VGxDS3gzWUJSVDY4Q1Q5ei1XT0wzRkdFSVB5SkNpdXpZc1lBRUFKOHA0c1B5TVE4V0l0cUZrUkdMZUU?oc=5
-  > Search results    African Energy
-
-## 官方 · 政策/召回（免过滤直击源）（28 条）
-
+- **Britain backs super batteries and first pumped hydro in 40 years** — gov.uk | 2026-12-04 07:55 UTC
+  https://www.gov.uk/government/news/britain-backs-super-batteries-and-first-pumped-hydro-in-40-years
+  > First new pumped hydro since 1984 and state-of the art batteries to help Britain store more of its clean, cheap, homegrown power.
+- **Điện lực Quy Nhơn chuẩn bị bảo đảm cấp điện phục vụ Hội nghị ISOM – APEC 2027 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-04 04:10 UTC
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxQcUFVVl9hOHE2UWpaRW54Z0F0dlUxUFRFZDhNdXgtRkI4ejFHaU15dXpiclc2aVBxWWMyanZtc2lXT01UMldJSHNfUEo5VHlpNHhDYnJlLWY0bmw1cGl6VmxVS0RSZWtJUlVVVzZ1X2FxNnNZczJmaUs0bno2Wm1abDVUZDNsTGZNRmsyVEwxTXZzTm96Y21kSzNzSGd6bGtxcGNMWGU1T0w0TGIyVmFTVWJqdWU3UnFrSlJ5THpBVVNUU1BU?oc=5
+  > Điện lực Quy Nhơn chuẩn bị bảo đảm cấp điện phục vụ Hội nghị ISOM – APEC 2027    Tập đoàn Điện lực Việt Nam (EVN)
+- **EVN hướng tới làm chủ các công nghệ chiến lược của ngành Điện - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-04 04:00 UTC
+  https://news.google.com/rss/articles/CBMirwFBVV95cUxOdFZFNkFNYXZ2dXVJSmRyeWoxMHZONzZnX2N1OENFZm1wYWc1azQxdHV3NmtsS1BMUnhuMFAzcDc3WVpUNTl0TERZYUpnNDl1WktJZDRZMVdzblpGUEZtVEVrVjVTcmtZdk1hRWJEU2gtRlc2UUUzanlYTjBWaWt6VXdJQ1gxa1FkUXpXcThlSG1vX2tQYTgtUDVZVjY0d2gyRnQ3YTdpcHczbWNVSWRZ?oc=5
+  > EVN hướng tới làm chủ các công nghệ chiến lược của ngành Điện    Tập đoàn Điện lực Việt Nam (EVN)
+- **Thông tin chung về vận hành hệ thống điện Quốc gia ngày 03/12/2026 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-04 03:24 UTC
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxQZlVGSXRlNDRleVFuaGtPRjltc3ZZMnc0Q3F4VnE1TnBRNkxhaGFyRHBsRHlfU1pMZW5YZHZwaG9sZE0yNGRCNWdKckgzQngxSTNUdG92am5UQnVWSkdfVE91eHlGSDBOOWZDSHIzS0Nab3dRZUFPVEdPZ2ZPaGNQRWQzMmctdVZXN0VPNUpxWDhVZDB4NTk2WmhMeW1GM2JEZkFFNjByblVFQlVpVzBkMEltNnQtdw?oc=5
+  > Thông tin chung về vận hành hệ thống điện Quốc gia ngày 03/12/2026    Tập đoàn Điện lực Việt Nam (EVN)
+- **Có những "mặt trời" không ở trên cao... - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-04 03:22 UTC
+  https://news.google.com/rss/articles/CBMimAFBVV95cUxORnJvTVV2R1oxTllxdFRGMWtpXzJHc0ZTNU96MHpzWmFwOGNfdGVpdWlJU2Y2S1ZhNDU1ckQ3S0ZEREt3Z1dpT3QwdmJVaHBRdGJFTy1DRkxnOUgzaUlBbXl0NVFTOVZYMnBYdF9DTUZCcVRIWWw5RzY0TlBTWXdPTkRXajlQWmVlbktaYXpDUFJaRlYyN2QyZw?oc=5
+  > Có những "mặt trời" không ở trên cao...    Tập đoàn Điện lực Việt Nam (EVN)
+- **Các hoạt động nổi bật trong Tháng tri ân khách hàng EVN năm 2026 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-04 02:41 UTC
+  https://news.google.com/rss/articles/CBMitgFBVV95cUxPQkRqSDBtWjBCZVc2YjBLRGZ4WHhVWUJNZFZYMmREWGpGbUtRVzgyNjNGdGxJMF8tRHoxajcwLVRjbGZ6QXhSWFlBeGl5a1VDUGRZOF9uX0pOR2ZqVkVUODdJNnpmTjJHZ19yZVBQcXlDOENUUHF2QThLT2M5eFZwbHRwMVpwUVlweWphWHNiT2pVcWJDQWpLN1Ficm5hVVFhTVNPajBnbFhtX2dwZFBEa09hYm9sdw?oc=5
+  > Các hoạt động nổi bật trong Tháng tri ân khách hàng EVN năm 2026    Tập đoàn Điện lực Việt Nam (EVN)
+- **FCC Adopts Third Report and Order on Audible Crawl Rule - Federal Communications Commission (.gov)** — news.google.com | 2026-12-03 23:58 UTC
+  https://news.google.com/rss/articles/CBMiiAFBVV95cUxQak5TT2FQbVNpLVNmeTlsLVJfYjdSOGRmRXoyZm5YVS1YcVJJc0JQNVROalJjTDI5cE5kQW1ybThweHZyMkJ5czhKUV96dFotdFJvZ01VTEdxZHhwVmR1T0JxNEhodGlMSGNfZmV6UDE5b1A4elh2dXZqeF8ydFVJdjlPQUxDWW8w?oc=5
+  > FCC Adopts Third Report and Order on Audible Crawl Rule    Federal Communications Commission (.gov)
 - **Ex Parte Documents Received on 12-1-26 - Federal Communications Commission (.gov)** — news.google.com | 2026-12-03 19:35 UTC
   https://news.google.com/rss/articles/CBMickFVX3lxTE5Ba2ctQ3gyUmNJSkZLVl9rUl9zZXJxbkZSeDJ6cmhzZjd2WjA0NjBHVk5hQUUyZlcxaFlXZ25Wa3JwaUZBZjhMdnRUZF85aHUxcVdkaVhFTUVEcFpoZTRxOVl0YThRem9NaTFwam5zQ3o4Zw?oc=5
   > Ex Parte Documents Received on 12-1-26    Federal Communications Commission (.gov)
@@ -235,6 +221,9 @@
 - **Dichiarazione di inammissibilità della proposta di impegni presentata da Enet Energy SA - Arera** — news.google.com | 2026-12-03 16:31 UTC
   https://news.google.com/rss/articles/CBMibkFVX3lxTE95bnpsZW5Ba2o3Tm9QX1lBLXVWU0V3Mm5vVDJTMXdveURoVDFsbU04ZHhHcGw0RTRKellpTHhOTnZEUnNYeEd6LUNuc3dnXy1xLUlPQTBqbDQ0RmpMOUdtaFYtWTNrMlBHMjQwc25B?oc=5
   > Dichiarazione di inammissibilità della proposta di impegni presentata da Enet Energy SA    Arera
+- **Disposizioni per la quantificazione degli oneri non altrimenti recuperabili, sostenuti dagli esercenti la salvaguardia per le forniture ai clienti non disalimentabili, per l’anno 2024 - Arera** — news.google.com | 2026-12-03 16:31 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTFBxYmpBSHROWW5XZEpNSmtla3VnMkUtTVN4WG1GVTlTTVB3aFV3SDA3Q3BRSE1NaF9HeVdzNFNha1dUd09iSnVsd0tqTnNMeV9LeWo5dUswckRyY09OS3N2eVRfdmUzTFNvaEJPSU5R?oc=5
+  > Disposizioni per la quantificazione degli oneri non altrimenti recuperabili, sostenuti dagli esercenti la salvaguardia per le forniture ai clienti non disalimentabili, per l’anno 2024    Arera
 - **Avvio di un’indagine conoscitiva sul grado di copertura dei costi della raccolta differenziata dei rifiuti di imballaggio da parte dei regimi di responsabilità estesa del produttore - Arera** — news.google.com | 2026-12-03 16:31 UTC
   https://news.google.com/rss/articles/CBMibkFVX3lxTE1tNl91eTZvNDJJamVqcEwxaF9FNkJBZmNQZUpwX0gtS1p4Y1dQY055VmpNMGg3a292SGdrVERLTklKanRQRmNVNjdyTGFZZUxvbmN1RVNTLVR3ekZuY0FSWnAyYW11YUdTc1I5NG5B?oc=5
   > Avvio di un’indagine conoscitiva sul grado di copertura dei costi della raccolta differenziata dei rifiuti di imballaggio da parte dei regimi di responsabilità estesa del produttore    Arera
@@ -247,15 +236,9 @@
 - **FCC Announces CSRIC X Meeting on December 18, 2026 - Federal Communications Commission (.gov)** — news.google.com | 2026-12-03 16:15 UTC
   https://news.google.com/rss/articles/CBMigAFBVV95cUxNVG5OdzBXaVRTME9Pb05LalFrX3U1MXA3OVhZWEQ1LWNtdmtQWTM3MWsyaVRCdlhidF96dnRDZTFOOHRPS3l6RDM5TWhzUGhKVF9pbjlaVlZvZFozNEpGRnQzWW0tVW9rcVVVNHdtejBKT0F0NHVYQ0VrNlJ5M1VBdw?oc=5
   > FCC Announces CSRIC X Meeting on December 18, 2026    Federal Communications Commission (.gov)
-- **2026 Application Fee Order - Federal Communications Commission (.gov)** — news.google.com | 2026-12-03 15:50 UTC
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE43YnhzRlItYjBqWEFiSkZnU3podnNIUkdIMG9YNnRpZ0VRMm5pTVUzTUllZEx0eDVzS0w5TGcwaFJiRmgwN1M4eWRyR1FLVFJsakhSTVBlSDRpb3JwOVV6MUdfNlhEQQ?oc=5
-  > 2026 Application Fee Order    Federal Communications Commission (.gov)
 - **Prossime fasi per l’approvvigionamento a mercato della FCR e ulteriori modifiche al TIDE - Arera** — news.google.com | 2026-12-03 15:20 UTC
   https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZZDJmdFlMNXlCaEIyUm1DMElZanBqQzM0RTNfbkxwR0x0aFlZTlhxUVBiaW5ESXM0eDhjUGZRckozZ0s3c1JoU2ZyZEx0NEVybGJtN0ZvMnU0MVBuS05kVTVMbFJUZHhrMGdDaThR?oc=5
   > Prossime fasi per l’approvvigionamento a mercato della FCR e ulteriori modifiche al TIDE    Arera
-- **Phê duyệt Kế hoạch tổng thể phát triển cơ sở hạ tầng điện hạt nhân giai đoạn đến năm 2035 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-03 14:00 UTC
-  https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVF9BNlJFRTJKaEhReWV4cHBtLWVBTG1jbW1LRVNkOFdUcGZUZ0JSY1E5UE4tYUhReU1McXdSSVIxOGJaRUZCZml1eXMzR1pTY2s0MjZ6WFd2X29wU0UxOUlqMjNHei0xdGo5SVRXRkxncDNrYkJ1eWl0aG9ET05pQ2djWkJGQVhUckZCVkRFbXNEV3lETml4QUhXdTA0UUI3bC1ZbHV5SFNRYWlITDZrcDllVS1vLV9aWHZfVTFra3dhaTQyVWNBR3M0Tmt0NFRwZ3ZRMw?oc=5
-  > Phê duyệt Kế hoạch tổng thể phát triển cơ sở hạ tầng điện hạt nhân giai đoạn đến năm 2035    Tập đoàn Điện lực Việt Nam (EVN)
 - **Approvazione delle rendicontazioni dei costi sostenuti, per l’anno 2025, da Acquirente unico S.p.A. - Arera** — news.google.com | 2026-12-03 11:29 UTC
   https://news.google.com/rss/articles/CBMibkFVX3lxTE5wX2p1YUtqdkdvY3pUdE5UUDRQSzJyRXFxTFhkdVZjM1prY2VILWgyemxXTmNDdUlrQ2V4Z0R0MmE1VDY4UzR6VGI5QjNaZFU1aVBJbHgybzJEZkNLc3YwcWtaOUdBM0hEVjZDUlNR?oc=5
   > Approvazione delle rendicontazioni dei costi sostenuti, per l’anno 2025, da Acquirente unico S.p.A.    Arera
@@ -274,45 +257,111 @@
 - **Next generation nuclear project endorsed** — gov.uk | 2026-12-03 10:21 UTC
   https://www.gov.uk/government/news/next-generation-nuclear-project-endorsed
   > Plans developed by X-energy and Centrica for 12 advanced modular reactors in Hartlepool could power 1.5 million homes
-- **Large Load Controllers: Tier 1 Cyber Assessment Framework and associated guidance** — gov.uk | 2026-12-03 09:00 UTC
-  https://www.gov.uk/government/consultations/large-load-controllers-tier-1-cyber-assessment-framework-and-associated-guidance
-  > We're seeking views on a proposed Cyber Assessment Framework (CAF) profile for large electricity load controllers.
-- **EVNSPC khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-03 09:00 UTC
-  https://news.google.com/rss/articles/CBMi0gFBVV95cUxPQXh3c0pfeXBldFY5LWYzeHJzZnByN2dZWjJVOVN5X0VkT0VnUUV5VHFQSEJJUWotN0IzVkN6R3FkWENTR3gxRDZ5RnMxTUNPN0FNZ0pFa2V4aExtMlVwY0d3Vzh5TUk1SUxEeWZiOWtYNllvSmF6OFBKRUdSY2dMaW1CQnJCMzVLWWh0MF9KandfeFhyTHVjeTgtTmJHeVl3ZkVKcmF1NnROUmFwYTE0d3M5ZUE3Y3BUSm9uczJyUi1WYVVJY0cwbWY1bWFqenNRSVE?oc=5
-  > EVNSPC khởi công 3 công trình lưới điện trung hạ thế phục vụ tổ chức Hội nghị APEC 2027    Tập đoàn Điện lực Việt Nam (EVN)
-- **EVN triển khai Tháng tri ân khách hàng - 2026 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-03 07:38 UTC
-  https://news.google.com/rss/articles/CBMilwFBVV95cUxPTnlQWENfOU43dS1zMlR6V0JReDgyNGxySnAyYUhTZjhKdVpuTUtaekw4SlhTVHg1S3FpTVhWSXBCamJuTEF6ZjEtakVETml5d21JS1ZVRFlTNlU1SjdOWWZPLWRUaUhrVWRuOHZYeW9OQWE2OHhOd3JjNGpFLUhaZjdrYUM2VUNhTi1rbEhMWXlNREEtSXZj?oc=5
-  > EVN triển khai Tháng tri ân khách hàng - 2026    Tập đoàn Điện lực Việt Nam (EVN)
-- **Thông tin chung về vận hành hệ thống điện Quốc gia ngày 02/12/2026 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-03 03:19 UTC
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxNS3ktaVUzY3hMU0Rac1l1WjRPMnd2TnZsZjNuWUN3MmdIUlRDNVJHM2dJV0hvVXROZ2JmMkRLRllVRmx6OExHYTVxV1lYclBtRHVYQ0phSEpOUDlsMVZLdGlMZFk2WndUTWRTY1lFSkQwZlJNT05uOXZRdHhMc0Z3d2NPLWtsaVo5RzIzdGJ3c05BeDhsY0k0eldoNU9nalBFRWgzY0RLZGNvcDU0Vlk1Um5UMlBMQQ?oc=5
-  > Thông tin chung về vận hành hệ thống điện Quốc gia ngày 02/12/2026    Tập đoàn Điện lực Việt Nam (EVN)
-- **EVNHANOI quảng bá dịch vụ điện trực tuyến tại Triển lãm ứng dụng công nghệ và thương mại điện tử ngành Công Thương - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-03 02:59 UTC
-  https://news.google.com/rss/articles/CBMi9gFBVV95cUxQU1VyRjRDaFV2SllvNmN4M3hqT05MWTlELV83UVJpbmR6enNfZldKaUR6cXZWdlJHVUpDZElTMWN4MVgzZzNWcE1zajNXVHhHUkRhb0lMaF94WkRVZmE3YmwxMDlhOWRzTTBQYVFIRWxlaUstaVhfeC14X2VUZ2kyM0pCdmhHcXlIQ1ltYW1maE4td0pWLUJVSVhJYndIS2pXUkdPcU1xSGgzMEh5OFFXYTdlZ0tFTkl0RTc3VnFBcUE1alZvQ3RUQWlEVGp6VEprSmNyVW5ENk9oVUYwZFpRYUVMYVA1ektrLWdtcjdjTVlvdW9oM0E?oc=5
-  > EVNHANOI quảng bá dịch vụ điện trực tuyến tại Triển lãm ứng dụng công nghệ và thương mại điện tử ngành Công Thương    Tập đoàn Điện lực Việt Nam (EVN)
-- **Energy Secretary to protect Britain from “broken” energy system** — gov.uk | 2026-12-02 22:30 UTC
-  https://www.gov.uk/government/news/energy-secretary-to-protect-britain-from-broken-energy-system
-  > Energy Secretary opens the Second Reading of the Energy Independence Bill.
-- **DA 26-1275 Released: December 2, 2026 FCC’S PUBLIC SAFETY AND HOMELAND SECURITY BUREAU ANNOUNCES THE PLACEMENT OF CERTAIN COM - Federal Communications Commission (.gov)** — news.google.com | 2026-12-02 22:19 UTC
-  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBpcE85TzRGRlhDQ2RScUlPSkRxSUt3RVB2V0d0NDBQOWVyRjBkVG1hOUZlSzNma2xodE9CTUtCeDhrNEdMM08tSmVDa21JUWpHNWxfSl9zTG5nRi1fclpmVGdPX1Mydk0?oc=5
-  > DA 26-1275 Released: December 2, 2026 FCC’S PUBLIC SAFETY AND HOMELAND SECURITY BUREAU ANNOUNCES THE PLACEMENT OF CERTAIN COM    Federal Communications Commission (.gov)
-- **FCC Announces Conditional Approvals for Certain Devices - Federal Communications Commission (.gov)** — news.google.com | 2026-12-02 19:44 UTC
-  https://news.google.com/rss/articles/CBMiigFBVV95cUxOZzdRcHZ2YkZoM2hMMGFkeDEyeXFLMEpXTUlHblU5Mm8yOG5xaTBBOF9WSVFJdVQwQzlLN21YTFNoTm9LdU1YV19QdDZsNlpQbENUWURPSFZMN3htWW5fdUFzMXdZWFhUZXk4Y3NMUG85M2ktNXM3OGpZSzZ0d0x0WGV5OXBnb3p5UGc?oc=5
-  > FCC Announces Conditional Approvals for Certain Devices    Federal Communications Commission (.gov)
 
 ## Google Alerts · 品类词（60 条）
 
+- **Einigung beim  EEG  2027 vertagt - Solarserver** — google.com | 2026-12-04 10:44 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.solarserver.de/2026/12/04/einigung-beim-eeg-2027-vertagt/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw3kuaqd90kkoDL-P4bSXfwL
+  > Es droht ab Januar eine Förderlücke für die  Photovoltaik  aber auch für neue Windenergieprojekte. Der Bundesverband Erneuerbare Energie (BEE) warnt: ...
+- **Leipziger Photovoltaikforum﻿ -  EEG  2027 unter der Lupe - Erneuerbare Energien** — google.com | 2026-12-04 09:49 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.erneuerbareenergien.de/termine-veranstaltungen/leipziger-photovoltaikforum-eeg-2027-unter-der-lupe&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw1DzAjR9YfaAfbEjMryzLKq
+  > Entdecken Sie die Auswirkungen des  EEG  2027 auf Wind-, Solar- und Bioenergieprojekte ...  Photovoltaik  in Deutschland mit sich. Aufgrund der Novelle des ...
+- **Einspeisevergütung  2027: Unionsfraktion bremst Einigung zur  EEG -Reform - cash-online.de** — google.com | 2026-12-04 09:48 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.cash-online.de/a/einspeiseverguetung-2027-unionsfraktion-bremst-einigung-zur-eeg-reform-732499/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw3__ZuiJdF6byTp1SErSav_
+  > Von einer Abschaffung ist in der Einigung keine Rede. Die Koalition will die  Einspeisevergütung  2027 für kleinere Photovoltaikanlagen ausdrücklich ...
+- **Auf dem Weg in den Markt - Erneuerbare Energien** — google.com | 2026-12-04 09:39 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.erneuerbareenergien.de/energiemarkt/energiemaerkte-weltweit/auf-dem-weg-den-markt&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2-CupJhpqONtpC8hS0nan-
+  > Photovoltaik -Markt im Wandel: Entdecken Sie, wie die Branche sich an neue Herausforderungen anpasst ...  EEG  zusätzlich. „Denn die aktuell ...
+- **PV- Förderung  ab 2027: Sonnett Solar ordnet die aktuelle Lage ein - Presseportal fair-NEWS** — google.com | 2026-12-04 09:30 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.fair-news.de/3838786/pv-foerderung-ab-2027-sonnett-solar-ordnet-die-aktuelle-lage-ein&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw1q2uXPf5GWgmlZRSoLL5FM
+  > Wer aktuell den Bau einer Photovoltaikanlage plant, sieht sich mit einer Förderlandschaft konfrontiert, die sich in den vergangenen Jahren spürbar ...
+- **Finance Ministry backs 75,000-baht  household solar subsidy , Cabinet review set for December 8** — google.com | 2026-12-04 09:17 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.nationthailand.com/news/policy/40074273&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw31dEOhnRg2gGT2P4HdYSWY
+  > The two distribution utilities, however, were required to supply  residential  customers with electricity at 3 baht per kWh for the first 200 units ...
+- **PV- Förderung  ab 2027: Sonnett Solar ordnet die aktuelle Lage ein - businessportal24** — google.com | 2026-12-04 09:15 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://businessportal24.com/de/press-release/pv-forderung-ab-2027-sonnett-solar-ordnet-die-aktuelle-lage-ein&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw24OzNUFpG7_zEsDtNTd2Yc
+  > Auch wenn es keine direkte BAFA- Förderung  mehr für Photovoltaikanlagen gibt, profitieren Betreiberinnen und Betreiber weiterhin von steuerlichen ...
+- **South Africa sets new rules for  rooftop solar  registration - pv magazine India** — google.com | 2026-12-04 09:09 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine-india.com/2026/12/04/south-africa-sets-new-rules-for-rooftop-solar-registration/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0VRWiZqGnSTO9oJkM3Jr8s
+  > ...  rooftop solar . Under the rules, published in the government gazette on November 27 and effective immediately, customers with grid-connected ...
+- **EEG  2027: Regierungsfraktionen einigen sich auf Energiepaket | Bayerischer Bauernverband** — google.com | 2026-12-04 08:28 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.bayerischerbauernverband.de/themen/regierungsfraktionen-einigen-sich-auf-energiepaket&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0J_JjMxc4CjDyU1-8ymhEA
+  > Wichtige Verbesserungen für Biogas,  Photovoltaik  und Windenergie erreicht. 04.12.2026 | Die Regierungsfraktionen von CDU/CSU und SPD haben sich auf ...
+- **DOE ramps up efforts for safe  rooftop solar  power installation | Philippine News Agency** — google.com | 2026-12-04 07:33 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.pna.gov.ph/article/doe-ramps-up-efforts-for-safe-rooftop-solar-power-installation&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3EaIU_2AepmR0vI60i7bj7
+  > MANILA – The Department of Energy (DOE) issued a circular to ensure the safe installation of  rooftop solar  photovoltaic (PV) panels.
+- **New  rooftop solar  regulations: Are homeowners required to register? - YouTube** — google.com | 2026-12-04 06:48 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D1wyjEVZnTNQ&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1gyYUaj1sxzJaJtJB1xlbA
+  > ...  rooftop solar  systems to register with the National Energy Regulator of ...  Bill  Gates: massive AI cyber attacks are inevitable | The Economist.
+- **MEA visits the first  household  under the  residential solar  power program - YouTube** — google.com | 2026-12-04 06:11 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D9GKO7ftNE24&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw243spKw_--KhRPG3NS7A0x
+  > เช้านี้ที่หมอชิต - MEA หรือ การไฟฟ้านครหลวง ลงพื้นที่ติดตามการติดตั้งโซลาร์เซลล์ให้แก่ประชาชนบ้านแรก เมื่อเร็ว ๆ นี้ นายพลพีร์ สุวรรณฉวี ...
+- **DOE ramps up efforts for safe  rooftop solar  power installation By Anna Leah Gonzales MANILA** — google.com | 2026-12-04 05:20 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.facebook.com/pnagovph/posts/doe-ramps-up-efforts-for-safe-rooftop-solar-power-installation-by-anna-leah-gonz/1582214960621619/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1HSY_KZtbR_QhoH4XpiYrl
+  > ...  rooftop solar  photovoltaic (PV) panels. Under Department Circular ...  net metering  guidelines. Under the  net metering  program, consumers may ...
+- **Rules for household solar power scheme under review - Bangkok Post** — google.com | 2026-12-04 04:10 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.bangkokpost.com/thailand/general/3365900/rules-for-household-solar-power-scheme-under-review&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3LpcnWL_95iIUD3CNYNkn0
+  > Rooftop solar  panels installed by ION Energy Corporation. ...  Residential solar  panels · Thailand ...
+- **Interior Ministry Proposes Revised Criteria, Increasing ' Residential Solar '  Subsidy  to 75000 Bah...** — google.com | 2026-12-04 03:42 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D1jVDHNb5rVs&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0HboFfYLlW0icdR5-wLLUm
+  > ...  policy  of giving them away for free. The ... Interior Ministry Proposes Revised Criteria, Increasing ' Residential Solar '  Subsidy  to 75,000 Bah...
+- **J&V Energy completes 3.7 MW  rooftop solar  project in Indonesia with TotalEnergies ENEOS** — google.com | 2026-12-04 03:40 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine-australia.com/press-releases/jv-energy-completes-3-7-mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3JOqZDAW5OLJKT72FzaJLN
+  > J&V Energy Technology Co., Ltd. announces the completion and official inauguration of a 3.77 MW  rooftop solar  ... Privacy  Policy  · Legal Notice.
+- **BLUETTI Launches Elite 30 Mini Power Station - Wisevoter** — google.com | 2026-12-04 03:35 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://wisevoter.com/world/au/2026/12/03/bluetti-elite-30-mini-portable-power-station&ct=ga&cd=CAIyHzJlNmE0NGFjNWNjYzIzOWY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3vgGx-fjzFWVTnnZv11qxF
+  > The vertical-design  portable power station , with 288Wh capacity, is available through the BLUETTI Store at A$349.
+- **NEWS RELEASE: New Subsidies Available for Solar and Storage Installations Through the ...** — google.com | 2026-12-04 03:14 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://governor.hawaii.gov/newsroom/news-release-new-subsidies-available-for-solar-and-storage-installations-through-the-gem-clean-energy-loan-program/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2vf6dbPbHAKQvYuBP0OFIN
+  > Federal solar tax credits for  residential solar  systems expired on ...  rooftop solar  and battery installations. Residential applicants may ...
+- **Incentives!  Residential Solar  to Adjust Criteria, Increasing  Subsidy  to 70000 Baht - YouTube** — google.com | 2026-12-04 02:55 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DrR03KnVelCc&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0EzCh5AtkoMFCCBkhbG6_b
+  > The government emphasizes that it has no  policy  of giving away ...  Residential Solar  to Adjust Criteria, Increasing  Subsidy  to 70,000 Baht.
+- **Rooftop solar  has officially had its biggest year ever, and the new  subsidy  only just begun** — google.com | 2026-12-04 02:09 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://reneweconomy.com.au/rooftop-solar-has-officially-had-its-biggest-year-ever-and-the-new-subsidy-only-just-begun/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2TmlahupfxZ9mcSG79hugb
+  > It's official: Australians have installed more new  rooftop solar  capacity in 2026 than any other year – a record that, with a month to go, ...
+- **Vietnam proposes 5.63 GW  rooftop solar  expansion target by 2027 amid rising power demand** — google.com | 2026-12-04 01:47 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://propnewstime.com/latestnewsstories/NDE2ODI%3D/vietnam-proposes-5-63-gw-rooftop-solar-expansion-target-by-2027-amid-rising-power-demand&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw11AAkzFlruV4jf0v_Mm8iU
+  > Vietnam's Industry and Trade Ministry has proposed assigning  rooftop solar  installation targets to provinces and cities to add 5.63 gigawatts of ...
+- **NERSA introduces new rules for  solar  users - YouTube** — google.com | 2026-12-04 01:36 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3D_GX3QXuR5ow&ct=ga&cd=CAIyHzU3MjY0NTI1NmRlNjk4NWI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0BSMx0mHKvGnk6ReItBo_f
+  > ...  solar  is not a free pass from  regulation . The National Energy Regulator of South Africa has introduced new requirements compelling owners of ...
+- **PM Surya Ghar Muft Bijli Yojana in Karnataka:  Subsidy , Benefits and How to Apply Online** — google.com | 2026-12-04 00:17 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.karnataka.com/govt/pm-surya-ghar-muft-bijli-yojana-in-karnataka/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw23v-KOxJHmjNkEVQKy3mJq
+  > You have not availed any other  rooftop solar subsidy . The system is ... Apply for  net metering . The DISCOM installs the net meter, inspects ...
+- **Rs. 250000 battery  subsidy  set to shake up  rooftop solar  market - Island.lk** — google.com | 2026-12-04 00:01 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://island.lk/rs-250000-battery-subsidy-set-to-shake-up-rooftop-solar-market/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3EuMFEdhfBUjpPqpcI3qeT
+  > A proposed Rs. 3.5 billion government incentive for household solar battery storage could trigger a major shift in the  rooftop solar  industry, opening ...
+- **Enphase's Texas home battery pilot offers $2,100 in  bill  credits | Electrek** — google.com | 2026-12-03 23:32 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://electrek.co/2026/12/03/enphase-texas-home-battery-pilot-offers-2100-in-bill-credits/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0iKRqzQYYIzV6z5xWWefuw
+  > TXU, which is owned by Vistra, offers a $35 monthly  bill  credit per qualifying battery. Homeowners who pair the battery with  rooftop solar  can ...
+- **Spend Your Battery  Rebate  on Quality, Not Extra kWh - Energy Matters** — google.com | 2026-12-03 21:20 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.energymatters.com.au/renewable-news/battery-rebate-quality-not-extra-kwh/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2EW8KjneGInG0g6OQCWmiJ
+  > But the Clean Energy Regulator's (CER) first year of battery inspections tells a different story now – 61% of 3,373 randomly inspected  home  batteries ...
+- **Congress Enacts Bipartisan  Home Battery  Provisions - Wisevoter** — google.com | 2026-12-03 21:10 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://wisevoter.com/world/us/2026/12/03/congress-enacts-home-battery-solar-provisions&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1xX_WX_7fw67e-ZCmY8WNg
+  > Sunrun operates a five gigawatt-hour  home battery  fleet and says the law advances distributed energy participation. ... Legislative  Policy . Dec. 2.
 - **Sunrun Applauds Enactment of the Bipartisan American Affordability and Jobs  Act** — google.com | 2026-12-03 20:21 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://markets.ft.com/data/announce/detail%3Fdockey%3D1330-9889734en-1GU1QFP5NM536HBH133LPOGI55&ct=ga&cd=CAIyHzU3MjY0NTI1NmRlNjk4NWI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2B33Vc49HNTQuVLJiHRG0r
   > The  legislation  includes two important provisions that will accelerate the adoption of  home  ...  home  battery storage,  solar , and  home -to-grid power ...
+- **Rooftop solar  push to bring down power bills for 7.5 lakh BC households in AP | Vijayawada News** — google.com | 2026-12-03 19:58 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://timesofindia.indiatimes.com/city/vijayawada/rooftop-solar-push-to-bring-down-power-bills-for-7-5-lakh-bc-households-in-ap/articleshow/136429085.cms&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw32JSXIoJb7aOgykkg-9ICZ
+  > Rooftop solar  push to bring down power bills for 7.5 lakh BC households in AP ... Under the  net metering  arrangement, excess electricity fed into the ...
+- **Revise rates | Powell Tribune** — google.com | 2026-12-03 18:34 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.powelltribune.com/stories/revise-rates,179253%3F&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw16mqAoiLaYprMzkodvLt5N
+  > ...  net metering tariff , as more fully described below. 1.​BHREC is a member-owned cooperative electric utility providing service in Big Horn ...
 - **Solaranlagen- Förderung : Teuer, ineffizient, für Gutverdiener – und trotzdem richtig** — google.com | 2026-12-03 18:25 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.abendblatt.de/politik/article413844476/eeg-foerderung-teuer-ineffizient-fuer-gutverdiener-und-trotzdem-richtig.html&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2xMoSVbVkfNlZnI_A1bJyR
   > Da sind zum Beispiel die Kosten: Pro Kilowattstunde ist Strom aus kleinen  Photovoltaik -Anlagen teurer als der, der in großen Freiflächenanlagen ...
-- **PM Surya Ghar Muft Bijli Yojana in Karnataka:  Subsidy , Benefits and How to Apply Online** — google.com | 2026-12-03 18:17 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.karnataka.com/govt/pm-surya-ghar-muft-bijli-yojana-in-karnataka/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw23v-KOxJHmjNkEVQKy3mJq
-  > You have a valid  residential  electricity connection. You have not availed any other rooftop  solar subsidy . The system is installed by a vendor ...
 - **Government proposes B70,000 solar  subsidy  for households - The Phuket News** — google.com | 2026-12-03 18:12 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.thephuketnews.com/government-proposes-b70-000-solar-subsidy-for-households-102404.php&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1qMa_q-l0RKQgyZuykLQ0b
   > BANGKOK: The Ministry of Interior has proposed increasing government subsidies for  residential solar  installations to B70,000 or even up to B75 ...
+- **Sustainable Solutions in Düsseldorf: Informationsplattform fürs Handwerk -  Photovoltaik .eu** — google.com | 2026-12-03 18:00 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.photovoltaik.eu/foerderung/sustainable-solutions-duesseldorf-informationsplattform-fuers-handwerk&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2sDWm2NcQGSzBq96r2sdqy
+  > Photovoltaik , Speicher, Elektromobilität und intelligente Energiesysteme müssen zusammengedacht werden. ...  Förderung  · Preise · Hybridgeneratoren ...
+- **Solar Exclusive Launches Pay-Per-Sale Offer for  Residential Solar  Companies** — google.com | 2026-12-03 17:42 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.einpresswire.com/article/960137442/solar-exclusive-launches-pay-per-sale-offer-for-residential-solar-companies&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1s1mjMmheeLuObIv0FBRF_
+  > ...  residential solar  companies. Under the offer, Solar Exclusive's fee is ...  bill -obbb). "Most lead companies get paid whether you close or not ...
 - **Daily News Wrap-Up: Proposed Storage Mandate Could Push  Rooftop Solar  Costs** — google.com | 2026-12-03 17:26 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.mercomindia.com/daily-news-wrap-up-proposed-storage-mandate-could-push-rooftop-solar-costs&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1iJtcyYPISe1B73cuKuexs
   > The central government's proposal to allow states to mandate energy storage for  rooftop solar  installations could increase upfront project costs.
@@ -322,9 +371,6 @@
 - **D.C. residents could soon install  balcony solar  panels - Axios Washington D.C.** — google.com | 2026-12-03 17:22 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.axios.com/local/washington-dc/2026/12/03/balcony-solar-dc-pepco-bills&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2BR423ps6NpCeNUAzE-7i6
   > Balcony solar  has taken off in cities like Berlin. Photo: Alexandra ... Privacy  policy  · Terms of use; Your Privacy Choices. Axios Homepage. Axios ...
-- **Thai Renewable Stocks Reap Benefits as Government Adjusts Subsidies for  Residential  ...** — google.com | 2026-12-03 17:20 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.kaohooninternational.com/markets/596004&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1JpQrsr0rTNl80juouqeiK
-  > Thai renewable stocks rise as the government sets to increase  residential solar  subsidies, boosting industry participation and investor sentiment.
 - **British Gas offers  plug-in solar  kits from £649 - Solarbytes** — google.com | 2026-12-03 17:07 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://solarbytes.info/emea-bytes/british-gas-offers-plug-in-solar-kits-from-649-12863046&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw25ZSuwpSkOhQQpKwgjyccJ
   > Plug-in solar  packages, launched by British Gas, in the UK starting at ... Export payments require a separate approved  tariff  application.
@@ -334,9 +380,6 @@
 - **How Asian Auto Tech Suppliers in Mexico Avoid US  Tariff  Penalties** — google.com | 2026-12-03 16:49 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://mexicobusiness.news/trade-and-investment/news/how-asian-auto-tech-suppliers-mexico-avoid-us-tariff-penalties&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1yvp81XabN-xqcrFZ8kvb2
   > When electronic systems intersect with electric vehicle (EV) powertrains,  battery  management systems, and critical minerals, corporate structure ...
-- **Rooftop Solar  Panel Rules To Change? Centre Proposes Mandatory Battery ... - PUNE PULSE** — google.com | 2026-12-03 16:42 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://mypunepulse.com/rooftop-solar-panel-rules-to-change-centre-proposes-mandatory-battery-storage-from-april-2028-check-who-will-be-affected/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2sYkY1Mq7pFj7QbNy-7T0W
-  > Rooftop Solar  Panel Rules To Change? ... The government has also proposed introducing  net-metering  charges for solar installations exceeding limits ...
 - **UK – social tenants left out of the  plug-in solar  rollout - pv Europe** — google.com | 2026-12-03 16:35 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.pveurope.eu/installation/uk-social-tenants-left-out-plug-solar-rollout&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2hiVLbDwBwsn6AMwy88z9v
   > UK – social tenants left out of the  plug-in solar  rollout. 12/03/2026. Plenty of windows in these hillside terraces in Brighton, but few roofs for ...
@@ -349,9 +392,6 @@
 - **BEE und BDEW dringen auf schnelle Verabschiedung von  EEG -Novelle und Netzpaket** — google.com | 2026-12-03 16:07 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine.de/2026/12/03/bee-und-bdew-dringen-auf-schnelle-verabschiedung-von-eeg-novelle-und-netzpaket/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw1WqiAQWaogSoKQXeRyb08j
   > Eine weitere Verschiebung der abschließenden Beratungen in Bundestag und Bundesrat würde vor allem die  Photovoltaik -Branche hart treffen. Sandra ...
-- **Dutch group sues government over abrupt end of solar  net metering  - NL Times** — google.com | 2026-12-03 16:04 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://nltimes.nl/2026/12/03/dutch-group-sues-government-abrupt-end-solar-net-metering&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0eCIJ0wFS032IAqlAJTq9x
-  > The  net metering  scheme, nearly two decades old, has allowed households to offset electricity generated by  rooftop solar  panels and fed into the grid ...
 - **CATL and Octopus Want Trucking Fleets to Stop Buying Batteries - CleanTechnica** — google.com | 2026-12-03 15:55 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://cleantechnica.com/2026/12/03/catl-octopus-trucking-fleets-battery-swapping/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2IafSGYQiZJdXH_QZGZiQ2
   > Skip to content. CleanTechnica · Clean Energy · Solar Energy · Wind Energy ·  Energy Storage  ... The carrier would pay a  tariff  for  battery  access and ...
@@ -364,18 +404,9 @@
 - **Yswhsta's 300W  Portable Power Station  Is Now $123 at Walmart - Men's Journal** — google.com | 2026-12-03 15:02 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.mensjournal.com/shopping/yswhsta-300w-portable-power-station-walmart&ct=ga&cd=CAIyHzJlNmE0NGFjNWNjYzIzOWY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3wUFkHWe6wlhHDXmAIgNAD
   > If you buy something via one of our links, we may earn a commission. HOWEASY  Portable Power Station  300W， Solar Generator  222Wh | 110V Pure Sine ...
-- **Solar Exclusive Launches Pay-Per-Sale Offer for  Residential Solar  Companies - EIN News** — google.com | 2026-12-03 14:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.einnews.com/pr_news/960137442/solar-exclusive-launches-pay-per-sale-offer-for-residential-solar-companies&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2zVw66VTLrBqHyISBJResy
-  > ...  residential solar  companies. Under the offer, Solar Exclusive's fee is ...  Policy  · Privacy  Policy ; Cookie Settings. © 1995-2026 Newsmatics Inc ...
 - **Stamatelopulos: Kraftwerksausschreibung verfehlt ihr Ziel - energate messenger** — google.com | 2026-12-03 14:29 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.energate-messenger.de/news/269388/stamatelopulos-kraftwerksausschreibung-verfehlt-ihr-ziel&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2SunkCu7oGFJmK7AIvU2y5
   > Berlin - SPD-Politikerin Scheer verkündet in ihrer Fraktion eine Einigung zur  EEG -Reform. Danach bleibt es bei der  Förderung  für kleine PV-Anlagen, ...
-- **Vietnam targets 5.6 GW of new  rooftop solar  by end of 2027 - pv magazine Global** — google.com | 2026-12-03 14:01 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine.com/2026/12/03/vietnam-targets-5-6-gw-of-new-rooftop-solar-by-end-of-2027/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1RvG36eqrsT3NG36QH4jI5
-  > Markets &  Policy  ... Vietnam's Ministry of Industry and Trade (MOIT) has proposed allocating specific targets for new  rooftop solar  capacity to each of ...
-- **REnergo wins SECI's 5.5 MW  rooftop solar  auction - Renewable Watch** — google.com | 2026-12-03 13:53 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://renewablewatch.in/news/renergo-wins-secis-55-mw-rooftop-solar-auction-12862314&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0srX1hsBZosda0vhBVx1lp
-  > Furthermore, the scope includes designing, installing and commissioning the  rooftop solar  systems, obtaining  net metering  approvals, and carrying out ...
 - **Positive Pre-Feasibility Study Results from Globex's  Battery  Hill Manganese Royalty Project** — google.com | 2026-12-03 13:43 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.bnnbloomberg.ca/press-releases/2026/12/03/positive-pre-feasibility-study-results-from-globexs-battery-hill-manganese-royalty-project/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1AGvESWsw0Aorw7QLT80AE
   > ...  Battery  Hill manganese project near Woodstock, New Brunswick where ...  Trade War . Show Shows sub sections. Shows. Shows · The Street · The Open ...
@@ -388,18 +419,12 @@
 - **Gemeinschaftliche Gebäudeversorgung in Hildesheim für fast 800 Mieter - Solarserver** — google.com | 2026-12-03 13:20 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.solarserver.de/2026/12/03/gemeinschaftliche-gebaeudeversorgung-kwg-hildesheim-marcley/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2q4OkhaHh66E1pKvk6-gIo
   > Solarserver / Energiekommune / Gemeinschaftliche Gebäudeversorgung /  Mieterstrom  /  Photovoltaik  / Wirtschaft ... Er ist zudem nicht auf eine  Förderung  ...
-- **Ministry calls for substantial investment in new  rooftop solar  capacity** — google.com | 2026-12-03 13:12 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://vietnamnet.vn/en/rooftop-solar-capacity-vnd67-56-trillion-needed-by-end-of-2027-2579116.html&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1gQYSfheY3XQjvN0sMuk5_
-  > Rooftop solar  capacity of 5630 MW needs VND67.56 trillion by end of 2027, as MOIT asks to replace mandatory targets with strive-to-achieve goals.
 - **Häggenschwil SG: Keine  Förderung  mehr für neue Solaranlagen ab 2027 - Nau.ch** — google.com | 2026-12-03 13:04 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.nau.ch/ort/region-st-gallen/haggenschwil-sg-keine-forderung-mehr-fur-neue-solaranlagen-ab-2027-67209660&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2ue8x2CNehkfAT4ZDey9uU
   > Ab 2027 fällt der Beitrag an Photovoltaikanlagen weg, jener für die Gebäudehülle steigt auf 30 Prozent. Trina Solar Eine  Solaranlage  in der Sonne ( ...
 - **BYD delays 300000-unit Hungary EV plant start to 2027 amid EU compliance review** — google.com | 2026-12-03 12:56 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://mlq.ai/news/byd-delays-300000-unit-hungary-ev-plant-start-to-2027-amid-eu-compliance-review/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3XUyyJ_KtofDMHq6KurBzI
   > ...  tariff  on  battery  electric vehicles imported from China. ...  energy storage  initiatives and BYD's Budapest R&D center. Companies ...
-- **UP households can install  rooftop solar  for Rs 5,000 under PM Surya Ghar scheme, get ...** — google.com | 2026-12-03 12:56 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://timesofindia.indiatimes.com/city/meerut/up-households-can-install-rooftop-solar-for-rs-5000-under-pm-surya-ghar-scheme-get-subsidy-of-up-to-rs-1-08-lakh/articleshow/136419090.cms&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2DR9J0w29Yrs46q4dFoaZd
-  > ...  rooftop solar  ... If a system produces more than the household consumes, the surplus is adjusted against the electricity  bill  under  net metering .
 - **Belco legal challenge dropped against  Home  Affairs - The Royal Gazette** — google.com | 2026-12-03 12:10 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.royalgazette.com/court/news/article/20261203/belco-legal-challenge-dropped-against-home-affairs/&ct=ga&cd=CAIyHzU3MjY0NTI1NmRlNjk4NWI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3euBUwMIgtz4Sasx6sSTJc
   > An injunction by Belco blocking  legislation  for electricity  regulation  from going before Parliament was set aside yesterday by the Supreme Court.
@@ -412,78 +437,48 @@
 - **Einspeisevergütung : Was der Förder-Erhalt für private  Photovoltaik  bedeutet - Spiegel** — google.com | 2026-12-03 12:02 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.spiegel.de/wirtschaft/einspeiseverguetung-was-der-foerder-erhalt-fuer-private-photovoltaik-bedeutet-a-4e870891-8630-498f-98f0-4c33d0f019b1%3Fcontext%3Dissue&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw00_aVGY-HOcqtps7OQal2-
   > Erst sollte die  Einspeisevergütung  für private Photovoltaikanlagen wegfallen, nun bleibt sie vorerst doch.
-- **Einigung bei Solarförderung in Sicht - Immobilien Zeitung** — google.com | 2026-12-03 11:02 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.iz.de/politik/news/-einigung-bei-solarfoerderung-in-sicht-2000051113&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw3Lr4bdM3JLPmhh4Ys-l6Vb
-  > ...  Einspeisevergütung  bleibt vorerst, aber die anzuschließende Leistung erhält einen Deckel ... Spie prüft für 300 Bima-Gebäude Potenzial für  Photovoltaik .
-- **Families priced out of  rooftop solar  could benefit from new financing push in the Philippines** — google.com | 2026-12-03 10:25 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/families-priced-rooftop-solar-could-100100472.html&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1Brc2n7C4iwOVH0aHtssAj
-  > LandBank plans to introduce its SunPower Loan for  residential solar  systems in the first quarter of 2027, according to The Manila Times. The ...
 - **Landlords restrict  plug-in solar  across 170,000 British homes despite legalization - Yahoo** — google.com | 2026-12-03 09:19 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.yahoo.com/news/world/articles/landlords-restrict-plug-solar-across-025500050.html&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw26HubDfH8AxOZ8KXwqDSP-
   > When properties with no published  policy  allowing plug-in ... A U.K.  plug-in solar  kit pairs panels with batteries to help renters lower bills.
-- **UP Discoms Propose No Power  Tariff  Hike for 2027-28 - Construction World** — google.com | 2026-12-03 07:51 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/up-discoms-propose-no-power-tariff-hike-for-2027-28/101374&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1amCafFY5LgPzBN3V2nP1-
-  > The petitions were submitted to the Uttar Pradesh Electricity Regulatory Commission (UPERC), which will make the final decision on the  tariff  ...
-- **Solar Subsidy  Applications Close on December 15 - The Live Nagpur** — google.com | 2026-12-03 07:32 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://thelivenagpur.com/2026/12/02/solar-subsidy-applications-close-on-december-15/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1fV6nrDmeB5MBNkYMEn0dE
-  > The scheme is aimed at encouraging households to generate electricity through rooftop  solar  installations.  Solar  panels meet a  household's  daytime ...
-- **Australian  Home Battery  Quote Comparison: 18 kWh GoodWe System Quoted at AU$11,190** — google.com | 2026-12-03 06:06 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://news.metal.com/en/newscontent/AXFYYPDS57HNKVZPSLA5F4MPAKW6MBIPV6JMK7I-australian-home-battery-quote-comparison-18-kwh-goodwe-system-quoted-at-au11190&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1ly5tZ81QEKCvdHC6OTqg9
-  > Australian  Home Battery  Quote Comparison: 18 kWh GoodWe System Quoted at AU$11,190 ... An Australian homeowner with solar panels sought advice on Reddit ...
-- **How Could Safe-Harbored Equipment Extend Zeo Energy's (NASDAQ:ZEO)  Residential  ... - Kalkine** — google.com | 2026-12-03 05:57 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://kalkine.com.au/news/energy/how-could-safe-harbored-equipment-extend-zeo-energys-nasdaqzeo-residential-solar-tax-credit-window-to-2030&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3WGafabQH3-gArc4v_AQBN
-  > How Could Safe-Harbored Equipment Extend Zeo Energy's (NASDAQ:ZEO)  Residential Solar  Tax Credit Window to 2030?
-- **Solar  panel owners could earn thousands tax-free under UK trading allowances** — google.com | 2026-12-03 05:43 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/solar-panel-owners-could-earn-032500392.html&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1lam-9Y5XklrrmT7DeDytm
-  > ...  household's  electricity use and requires the panels to be on or near the  home . ... Your  Solar Tax Credit  Expires December 31, 2025, but Here's How to ...
-- **Rooftop Solar  Projects To Enhance Rec Centers' Sustainability | Park Authority** — google.com | 2026-12-03 05:27 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.fairfaxcounty.gov/parks/park-news/2026/rooftop-solar-projects-rec-center-sustainability&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3h7XTVg6gwcEaYRWEtEdcx
-  > The Fairfax County Park Authority will soon begin construction on  rooftop solar  arrays at Mount Vernon, Oakmont and South Run Rec Centers that, ...
-- **Agile Energy Issues Urgent  Solar Rebate  Warning - Tech Business News** — google.com | 2026-12-03 05:01 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.techbusinessnews.com.au/news/agile-energy-issues-urgent-solar-rebate-warning/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1qrYTlFLeVxQ7cRKtcjhy2
-  > Recent failures and financial difficulties involving businesses including Macarthur  Solar , Redflow, RedEarth  Energy Storage  and ZEN Energy have ...
-- **J&V Energy Completes 3.77MW  Rooftop Solar  Project in Indonesia with TotalEnergies ENEOS** — google.com | 2026-12-03 04:37 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.prnewswire.com/apac/news-releases/jv-energy-completes-3-77mw-rooftop-solar-project-in-indonesia-with-totalenergies-eneos-302956263.html&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Gd-rDOg4JNXjMytJCqvF6
-  > (TWSE: 6869) ("J&V Energy" or the "Group") today announced the completion and official inauguration of a 3.77MW  rooftop solar  photovoltaic (PV) ...
-- **Landlords restrict  plug-in solar  across 170,000 British homes despite legalization** — google.com | 2026-12-03 03:00 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.thecooldown.com/green-home/britain-plug-in-solar-landlord-restrictions/&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw12tfgd2-c1XqGoZfLOg5gd
-  > Plug-in solar  is legal throughout Great Britain and could save ... When properties with no published  policy  allowing plug-in panels are ...
-- **British Gas launches  plug-in solar  kits for UK households - pv magazine Global** — google.com | 2026-12-03 01:51 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine.com/2026/12/02/british-gas-launches-plug-in-solar-kits-for-uk-households/&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1fv5bakC9R1z3Ajri0Qwxn
-  > Utility offering  plug-in solar  kit including panels, microinverter, cables and mounting equipment. The launch follows regulations coming into ...
-- **Home battery  owners urge prospective buyers to look beyond equipment specs before committing** — google.com | 2026-12-03 01:07 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://shopping.yahoo.com/home-garden/home-improvement/articles/home-battery-owners-urge-prospective-004000957.html&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2slBftaUMTfT5HaHfazyMz
-  > A  home battery  can keep essentials running during a power outage, but one shopper's search highlighted another important consideration: the ...
-- **Homeowner quoted $7,383 for battery learns another shopper got twice the storage for less** — google.com | 2026-12-03 01:00 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.thecooldown.com/green-home/australia-home-battery-quote-price-comparison/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2DGxEsiFfGitkDu0W31oRg
-  > An Australian homeowner questioned a $7383  home battery  quote, and other shoppers shared local prices for larger systems that cost considerably ...
-- **EEG -Reform: Bundespolitik trifft regionales Handwerk in Pyrbaum - openPR** — google.com | 2026-12-03 00:59 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.openpr.de/news/1333054/EEG-Reform-Bundespolitik-trifft-regionales-Handwerk-in-Pyrbaum.html&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw000T9GfEb7suTjt4iBWk1K
-  > (openPR) Die Bundestagsabgeordneten Susanne Hierl und Ralph Edelhäußer zu Gast bei AMPERIOS – im Mittelpunkt stehen die Zukunft der  Photovoltaik , ...
-- **Livium Receives A$546k R&D  Rebate  for VSPC - The Globe and Mail** — google.com | 2026-12-02 22:49 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.theglobeandmail.com/investing/markets/markets-news/Tipranks/9109758/livium-receives-a546k-rd-rebate-for-vspc/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2xsPvTSUq75F_TIMGNRPpM
-  > ...  solar  panel recycling and black mass processing. Livium received A$546,000 in FY26 R&D tax  incentive  rebates on 1 December 2026 for VSPC. VSPC's ...
-- **Solar  scheme may raise  subsidy  to 70000 baht - Bangkok Post** — google.com | 2026-12-02 22:48 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.bangkokpost.com/thailand/general/3365339/solar-scheme-may-raise-subsidy-to-70000-baht&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1DF_aeEoEqgLgb0SIz2IDs
-  > Finance Minister Ekniti Nitithanprapas has expressed support for revising the conditions of the government's  household solar  rooftop scheme to ...
-- **Nulleinspeisung  Balkonkraftwerk  2026: Anker, Maxxicharge und Solakon im Vergleich** — google.com | 2026-12-02 22:45 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.ruhr24.de/kaufberatung/nulleinspeisung-balkonkraftwerk-anker-cc-maxxicharge-solakon-speicher-vergleich-check-94513979.html&ct=ga&cd=CAIyHzZmOTY5ZTJjN2RkYmI4MjU6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3jrwt4qb3ERjSWWsOVSqeu
-  > Das Grundprinzip ist überall gleich: Messung → Übertragung →  Regelung  → Anpassung. Ein Messgerät erfasst den aktuellen Stromverbrauch in deinem ...
-- **Case Studies | Agridata Ltd: a self-funded pathway to net zero - SEAI** — google.com | 2026-12-02 22:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.seai.ie/case-studies/agridata-ltd-pathway-net-zero&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2G8A6iwJWDWIO4s8qkd_9u
-  > In 2020 the focus was on energy generation: A 6 kW rooftop  solar  PV array (20 panels) and 15 kWh of battery storage performed well from day one. A 6 ...
-- **Aussies Race to Beat Four-Week  Rebate  Cut for  Solar , Batteries, Heat Pumps** — google.com | 2026-12-02 22:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.miragenews.com/aussies-race-to-beat-four-week-rebate-cut-for-1787516/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0np51HHFao7o-SUV5BvY1E
-  > ...  solar  panels falling by around 20% and battery rebates dropping by approximately 16% per kWh. An average  home  installing a 10kW  solar  system, a ...
-- **Portable power stations offer  solar  option without connecting to  home's  electrical system** — google.com | 2026-12-02 21:52 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.wbng.com/2026/12/02/portable-power-stations-offer-solar-option-without-connecting-homes-electrical-system/&ct=ga&cd=CAIyHzU3MjY0NTI1NmRlNjk4NWI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3E7E3O2q1v98SeYPkkEzUE
-  > Some people are using portable power stations to run devices without connecting a  solar  panel to a  home's  electrical system, separate from the ...
-- **Warren Buffett's NV Energy fought to change  rooftop solar  rates in Las Vegas | Dealroom.co** — google.com | 2026-12-02 21:36 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/feed/warren-buffett-s-nv-energy-fought-to-change-rooftop-solar-rates-in-las-vegas&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3GLKxsGcBZAtkZDFAsvh98
-  > Warren Buffett bought NV Energy, a Nevada utility, and then fought to change the rate paid to  rooftop solar  customers in Las Vegas.
 
-## Google Alerts · 重点公司（40 条）
+## Google Alerts · 重点公司（41 条）
 
+- **Mehr Leistung, mehr Flexibilität:  Jackery  präsentiert die Zukunft der Energiespeicherung für ...** — google.com | 2026-12-04 09:26 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.netzwelt.de/news/261721-mehr-leistung-mehr-flexibilitaet-jackery-praesentiert-zukunft-energiespeicherung-privathaushalte.html&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw12QWQOtsLe5PlUnTrBmNSt
+  > Jackery  stellt auf der Sustainable Solutions Messe in Düsseldorf neue Solarspeicher vor, die nachträglich verbunden und als ein System genutzt ...
+- **Test – Station électrique portable  Jackery  Explorer 2000 v2 et panneau solaire SolarSaga 100W** — google.com | 2026-12-04 09:07 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://vonguru.fr/2026/12/04/test-station-electrique-portable-jackery-explorer-2000-v2-et-panneau-solaire-solarsaga-100w/&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw28Zd6yMnyHV-Qu3i0mtaBv
+  > On découvre aujourd'hui pour la première fois la marque  Jackery  autour de son pack solaire Explorer 2000 V2 et son panneau pliable 100W !
+- **Vodafone: Tests mit stromsparendem 5G RedCap für Smart Meter und Sensoren** — google.com | 2026-12-04 07:02 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://stadt-bremerhaven.de/vodafone-tests-mit-stromsparendem-5g-redcap-fuer-smart-meter-und-sensoren/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1lJ_FKpGf6zIryMH3pUebU
+  > EcoFlow  Smart Meter Dual CT | Stromüberwachung, Zwei unabhängige CT-Sensoren, Ausgangsleistung angepasst, STREAM...
+- **Battery  price crunch claims new casualties, as another two companies go into liquidation** — google.com | 2026-12-04 06:53 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://reneweconomy.com.au/battery-price-crunch-claims-new-casualties-as-another-two-companies-go-into-liquidation/&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2VS1QRb6HOLHfcSx4K1mJY
+  > It had a discount deal for  Tesla Powerwall  3 batteries with CBA for a period of time, and was a third-party installer for the Bunnings 'Power Your ...
+- **36氪出海洞察：AI时代出海竞争为何要从商业基础设施切入？** — google.com | 2026-12-04 04:24 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://eu.36kr.com/zh/p/4097315111191556&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3eJ_9yKf-KntGH0tAi8K_8
+  > 以移动储能品牌正浩 EcoFlow  为例，其在北美市场主打家庭备电和户外用电场景，在日本市场则侧重防灾应急需求。在全球化过程中，正浩 EcoFlow  根据不同地区的 ...
+- **笑顔と本気が同居した初開催のシクロクロスレース。「九州クロス」芦屋大会 | Bicycle Club - FUNQ** — google.com | 2026-12-04 03:15 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.funq.jp/bicycle-club/article/1102875/&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw2nADmjUyrVHBELkj7LhQYY
+  > さらに会場の快適さを支えた Jackery のポータブル電源についてもレポートする。 初開催で142名。「九州クロス」が ...
+- **EcoFlow's  1024Wh power station is $80 off at Amazon | TechRadar** — google.com | 2026-12-04 01:50 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.techradar.com/pro/ecoflow-delta-3-classic-deal-save-usd80-on-1-024wh-backup-power-for-your-home-office&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0kADIStdndSx8y3iFW9BtM
+  > The  EcoFlow  Delta 3 Classic could keep your business connected is the power goes out this winter, and it's currently $479.
+- **California homeowner discovers potential problem with lucrative  battery  export strategy** — google.com | 2026-12-04 01:28 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://shopping.yahoo.com/home-garden/home-improvement/articles/california-homeowner-discovers-potential-problem-011100980.html&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0vq9vWLjMcEKgiRO2uma_G
+  > In the post on Reddit's r/Powerwall community, the homeowner described a  Tesla Powerwall  paired with solar panels and said Pacific Gas and ...
+- **Двом жителькам Луцька погодили компенсації за пошкоджене внаслідок російської агресії майно** — google.com | 2026-12-04 00:16 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://volyninfa.com.ua/news/2026/12/03/432158/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw15QeP3ZoSGW1CF-WPtzMaP
+  > У Луцьку на  EcoFlow  для закладів освіти спрямують п'ять мільйонів гривень. Новини партнерiв. загрузка... Вам також може бути цікавим. Волинь • Новини ...
+- **Trois-Rivières V2X Experience: Test Bidirectional Charging with Your Own Electric Vehicle** — google.com | 2026-12-04 00:11 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://roulezelectrique.com/trois-rivieres-v2x-experience-test-bidirectional-charging-with-your-own-electric-vehicle/&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2fvWZD3Z9P3Jx_Nf38TaPd
+  > ...  Sigenergy  system in Canada, featuring 23 batteries. It's enough to impress even those who think they've seen it all when it comes to battery ...
+- **EcoFlow's  expanded 572Wh RIVER 3 Plus power station is down at $319 low (Reg. $399)** — google.com | 2026-12-03 22:01 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://9to5toys.com/2026/12/03/ecoflow-expanded-572wh-river-3-plus-power-station/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0hWyxdJx4sd-Wt_Lvut7bN
+  > While  EcoFlow  currently has a Cyber Week Sale running, as well as pre-order deals for the new RIVER 260 Gen4 and RIVER 520 Gen4 units, its official ...
+- **Jackery  HomePower 3600 Plus: Why Backup Power Is a Smart Home Investment** — google.com | 2026-12-03 21:12 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.swaggermagazine.com/culture/living/jackery-homepower-3600-plus-why-backup-power-is-a-smart-home-investment/&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw3c7HAV-vJAAUZbc-yofWiz
+  > Jackery  also uses a lithium iron phosphate (LiFePO4) battery rated for 6,000 charge cycles while retaining at least 70% of its original capacity, ...
 - **У Луцьку терміново звернулися до батьків школярів: що сталося - Волинь 24** — google.com | 2026-12-03 20:06 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://volyn24.com/news/252485-u-lucku-terminovo-zvernulysia-do-batkiv-shkoliariv-scho-stalosia&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3sXz5RvhVFQSMHnfpBdtQP
   > У Луцькій громаді передбачили 5 мільйонів гривень на закупівлю зарядних станцій  EcoFlow  для закладів освіти, щоб забезпечити безперервність ...
@@ -523,6 +518,9 @@
 - **Marstek  Expands Balcony Storage Into Three-Phase Home Systems - News and Statistics** — google.com | 2026-12-03 16:03 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.indexbox.io/blog/marstek-expands-balcony-storage-into-three-phase-home-systems/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw3GYgol38hKaemYRfbjVvCy
   > Marstek  unveiled a SmartBox option bringing its balcony storage into three-phase whole-home use with up to 10.8 kW output and 30 kWh, ...
+- **З бюджету Луцької громади виділили п'ять мільйонів на придбання  EcoFlow  для закладів освіти** — google.com | 2026-12-03 16:02 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ukr.net/news/details/lutsk/120806759.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0V-D3Q6tDTrdy0RcJJsygO
+  > Під час позачергового засідання виконавчого комітету, у середу, 2 грудня, перерозподілили 5 мільйонів гривень на придбання  EcoFlow  для закладів.
 - **Marstek 将阳台储能扩展至三相家庭系统 - IndexBox** — google.com | 2026-12-03 15:55 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.indexbox.io/zh-hans/blog/marstek-expands-balcony-storage-into-three-phase-home-systems/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2Y6MHB-XxfqHGyKLXfEP3M
   > Marstek 推出SmartBox方案，将其阳台储能扩展至三相全屋应用，输出功率最高10.8 kW、容量30 kWh，同时发布面向光伏改造的Venus G系列，并介绍欧洲销售增长与 ...
@@ -538,21 +536,18 @@
 - **Marstek  amplía su almacenamiento para balcones a los sistemas trifásicos del hogar** — google.com | 2026-12-03 15:00 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.indexbox.io/es/blog/marstek-expands-balcony-storage-into-three-phase-home-systems/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw3A1UsK2inQGVdZOYaMZsq1
   > Marstek  presentó una opción SmartBox que lleva su almacenamiento para balcones al uso trifásico de toda la vivienda, con hasta 10,8 kW de potencia ...
+- **【Amazonブラックフライデー】 EcoFlow  RAPID Pro モバイルバッテリー 27650mAh ... - AppBank** — google.com | 2026-12-03 13:52 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.appbank.net/2026/12/03/iphone-news/3188145.php&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0JL2hgeVCKu78BHsrr_70o
+  > Amazonブラックフライデーで、 EcoFlow  RAPID Pro モバイルバッテリー 27650mAh 300W ブラックが、参考価格19400円から48%オフの9999円(9401円引き)になっ ...
 - **【Amazonブラックフライデー】 EcoFlow  RAPID モバイルバッテリー 25000mAhのシルバーが ...** — google.com | 2026-12-03 13:22 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.appbank.net/2026/12/03/iphone-news/3188101.php&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0K0a-uqFxyUlMCWD2G8NTx
   > Amazonブラックフライデーで、 EcoFlow の大容量モバイルバッテリー「 EcoFlow  RAPID モバイルバッテリー 25000mAh」のシルバーとブラックがセール対象になっ ...
 - **Einde salderingsregeling zet stroommarkt op scherp: 'Het risico wordt onderschat'** — google.com | 2026-12-03 12:44 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://solarmagazine.nl/nieuws-zonne-energie/i45496/einde-salderingsregeling-zet-stroommarkt-op-scherp-het-risico-wordt-onderschat&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2lCLm2X0SY1lPwHjx3f9l8
   > Sigenergy  · libra ·  Sigenergy  · libra · FOX · nl.goodwe.com · solarwatt.nl. © Barbara Kerkhof © Martin Bergsma | Dreamstime.co.
-- **正浩 EcoFlow 亮相2026上海国际电力展，持续拓展储能应用场景 - 凤凰网科技** — google.com | 2026-12-03 12:32 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://tech.ifeng.com/c/8yYjcccrLMS&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2VIEIIWNn4wu0iRMiiZrIN
-  > 德4系列作为正浩 EcoFlow 面向大容量专业现场用电需求的便携储能产品,支持市电、太阳能及车载补能等多种补能方式,并在行业内首创冰箱长续航模式与应急模式, ...
 - **Sigenergy  impulsa la transición energética en España con soluciones residenciales, C&I y a ...** — google.com | 2026-12-03 12:11 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://markets.ft.com/data/announce/detail%3Fdockey%3D1330-9889136es-7LG00UJI7302QF1TRIDQCIDQ50&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2dNhuzKBVLdVoEijeF6nAz
   > Sigenergy  también presenta SigenStack, un sistema modular de almacenamiento energético para aplicaciones comerciales e industriales diseñado para ...
-- **【Amazonブラックフライデー】 EcoFlow  RAPID モバイルバッテリー 25000mAh 170W（ブラック ...** — google.com | 2026-12-03 11:52 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.appbank.net/2026/12/03/iphone-news/3187610.php&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1_JbHpAYQX3wWOwUwi2D0o
-  > Amazonブラックフライデーで、 EcoFlow  RAPID モバイルバッテリー 25000mAh 170Wのブラックが5999円で販売されています。過去価格の8490円から2491円の値引き ...
 - **Sigenergy  optimiert Heim- und Balkonspeicher gemeinsam - pv magazine Deutschland** — google.com | 2026-12-03 11:26 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine.de/2026/12/02/sigenergy-optimiert-heim-und-balkonspeicher-gemeinsam/&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2RQddK2lHzrTHkJW5b87O1
   > gemeinsame Steuerung von Balkon- und Heimspeicher Quelle:  Sigenergy . Werbung.  Sigenergy  bietet ab sofort eine Lösung an, bei der Haushalte den ...
@@ -565,61 +560,30 @@
 - **Madison World secures new business mandates worth over Rs 350 crore in last quarter** — google.com | 2026-12-03 10:35 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.socialsamosa.com/industry-updates/madison-world-business-mandates-worth-over-rs-350-crore-last-quarter-12862844&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2_U1tPyXhqvAqcwzEOvGzZ
   > The group secured accounts including Havells, Milton, Invesco, Goa Tourism, AMFI, HCL,  Sigenergy  and Duroflex across media, performance, ...
-- **Ice storm sends homeowner scrambling for affordable alternatives to  Tesla Powerwall** — google.com | 2026-12-03 10:23 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://shopping.yahoo.com/home-garden/home-improvement/articles/ice-storm-sends-homeowner-scrambling-091900295.html&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw3p04ReJpN2lCi0oPlIA1_o
-  > ...  Powerwall  forum to ask about alternatives to  Tesla's  flagship  battery  backup product. Here's what to know. In the thread, the original poster wrote ...
-- **Zendure  kerstactie 2026: tot 43% korting op thuisbatterijen - Draadbreuk.nl** — google.com | 2026-12-03 10:02 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://draadbreuk.nl/smart/zendure-kerstactie-thuisbatterij-korting/&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw0LfNg3uAy2Y9OrsNoGM6hz
-  > Zendure  geeft van 8 december tot 4 januari tot 43 procent korting op SolarFlow-thuisbatterijen. Welke deal past bij jouw huis?
 - **Три найкращі зарядні станції 2026 року: результати тестування моделей (фото)** — google.com | 2026-12-03 10:01 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://1news.com.ua/tsikave/try-najkrashhi-zaryadni-stantsiyi-2026-roku-rezultaty-testuvannya-modelej-foto.html&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw13lBzTypxKWFvpqg9PrqI6
   > Jackery  Solar Generator Kit 2000 являє собою комплект автономного живлення, який поєднує портативну зарядну станцію серії  Jackery  Explorer 2000 та ...
 - **Sigenergy 在RE+ 2026展会上展示全新家庭能源创新成果，彰显其对北美市场的长期承诺** — google.com | 2026-12-03 09:16 UTC
   https://www.google.com/url?rct=j&sa=t&url=https://www.moomoo.com/hans/news/post/1006516058/sigenergy-showcases-new-home-energy-innovation-at-re-2026-underscoring&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2uxprovFla_PZS-veJjKrZ
   > LASVEGAS, Dec. 03, 2026 (GLOBE NEWSWIRE) --  Sigenergy , a leading energy innovator, is unveiling its latest home energy innovations at RE+ 2026, ...
-- **What Do Homeowners Love About  Sigenergy ? | Real Installer Feedback from North America** — google.com | 2026-12-03 08:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DcpGoFQsfQ-Q&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw3mcnvGyUe0NhJCNoiLBf1_
-  > What do homeowners love most about  Sigenergy ? ⚡ Hear directly from our installer partners as they share real customer feedback, from reliable ...
-- **IKEA-radiatorknop met Matter is uit in België | Tech | HLN.be** — google.com | 2026-12-03 06:30 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.hln.be/tech/ikea-radiatorknop-met-matter-is-uit-in-belgie~ab3675373/&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw1hDXXbMCgi1m_pS2-iGsDX
-  > Een kwart van de jongeren heeft geen zichtrekening op zijn 18de verjaardag: wat houdt ouders tegen? Review: de  Zendure  SolarFlow-thuisbatterijen zijn ...
-- **Sigenergy  Showcases New Home Energy Innovation at RE+ 2026, Underscoring Its Long ...** — google.com | 2026-12-03 06:30 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/sigenergy-showcases-home-energy-innovation-055000496.html&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw0zoSRqn4Irfj_DKAIXcE7U
-  > LAS VEGAS, Dec. 03, 2026 (GLOBE NEWSWIRE) --  Sigenergy , a leading energy innovator, is unveiling its latest home energy innovations at RE+ 2026, ...
-- **Start of Day Message - The Manila Times** — google.com | 2026-12-03 06:22 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.manilatimes.net/2026/12/03/tmt-newswire/globenewswire/start-of-day-message/2482680/amp&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw0r0XsZy4U1Ak7pZ_FHmI2c
-  > Sigenergy  Showcases New Home Energy Innovation at RE+ 2026, Underscoring Its Long-Term Commitment to North America · Jefferson Capital Announces ...
-- **Sigenergy  unveils five-in-one home energy storage at RE+ 2026 as it deepens North America push** — google.com | 2026-12-03 06:09 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/feed/sigenergy-unveils-five-in-one-home-energy-storage-at-re-2026-as-it-deepens-north-america-push&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2lRYXonAEqdXjfWi8SSFSw
-  > Sigenergy  operates in over 120 countries. It ranked first globally in residential energy storage by MWh shipments in the first half of 2026, according ...
-- **This Power Station Ran My Fridge for 66 HOURS! - YouTube** — google.com | 2026-12-03 03:30 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DKBuxM3p6Twc&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2VUWXjh1BVlJd00qnq16Xl
-  > ...  EcoFlow  DELTA 3800 Gen4 is an impressive home backup power ... ⚡  EcoFlow  DELTA 3800 Gen4: https://bit.ly/48abppr ⚡  EcoFlow  on Amazon ...
-- **Tesla Powerwall  owner frustrated as battery sits at 99% and refuses to power home during day** — google.com | 2026-12-03 02:18 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://shopping.yahoo.com/home-garden/home-improvement/articles/tesla-powerwall-owner-frustrated-battery-014000658.html&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw05IeUHXjGeqWvz6qbO_xYw
-  > For households weighing similar equipment, whole-home batteries can address grid instability and time-of-use electricity prices, while leases can ...
-- **S.Korea rolls out EV tax credits, temporary  battery  leasing plan to counter Chinese rivals** — google.com | 2026-12-02 22:23 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.kedglobal.com/electric-vehicles/newsView/ked202612020009&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1VF8jSP6NYth-XvouWUoYX
-  > # Tesla  #Ministry of Land Infrastructure and Transport #autonomous ... Korea plans half-price EVs by separating  battery  ownership; Hyundai Motor to lead ...
-- **Найкращі зарядні станції 2026 року: топ 3 моделі за результатами тестів - MY.UA** — google.com | 2026-12-02 22:03 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://my.ua/uk/news/cluster/2026-12-02-naikrashchi-zariadni-stantsiyi-2026-roku-top-3-modeli-za-rezultatami-testiv&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw3dyP1iXmBE-X9Kzg0eBrSs
-  > Jackery  Solar Generator Kit 2000.  Jackery  Explorer 2000 Plus. Фото: zdnet.com.  Jackery  Solar Generator Kit 2000 являє собою комплект автономного ...
 
 ## ⚠️ 信源健康
 
 **抓取失败（请检查地址是否变更）：**
 - https://ceenergynews.com/feed/  （<unknown>:47:2: mismatched tag）
+- https://solarquarter.com/feed/  （<unknown>:2:39: junk after document element）
 - Growatt / Sungrow / AlphaESS / Enphase / SolarEdge / Hoymiles / Deye / BYD battery…）  （<unknown>:2:0: syntax error）
 
-**窗口内 0 条（正常情况居多，连续多日为 0 才需要检查）：** 60 个源
+**窗口内 0 条（正常情况居多，连续多日为 0 才需要检查）：** 63 个源
+- https://www.pv-magazine.com/feed/
 - https://news.google.com/rss/search?q=solar+OR+battery+storage&gl=SE&hl=sv&ceid=SE:sv
+- https://www.heise.de/rss/heise-atom.xml
 - https://news.google.com/rss/search?q=site%3Abundesnetzagentur.de&hl=de&gl=DE&ceid=DE:de
 - https://news.google.com/rss/search?q=site%3Akfw.de%20Speicher%20OR%20Photovoltaik&hl=de
 - https://news.google.com/rss/search?q=site%3Acurrent-news.co.uk
 - https://news.google.com/rss/search?q=site%3Asolarpowerportal.co.uk
 - https://news.google.com/rss/search?q=site:energylivenews.com+%28energy+storage%29&hl=en&gl=GB&ceid=GB:en
 - https://www.energyireland.ie/feed/
-- https://news.google.com/rss/search?q=site%3Areneweconomy.com.au
 - https://news.google.com/rss/search?q=site%3Aonestepoffthegrid.com.au
 - https://news.google.com/rss/search?q=site%3Awa.gov.au%20battery&hl=en
 - https://www.utilitydive.com/feeds/news/
@@ -630,9 +594,7 @@
 - https://wysokienapiecie.pl/feed/
 - https://www.lechodusolaire.fr/feed/
 - https://news.google.com/rss/search?q=site%3Aeconomie.gouv.fr%20%C3%A9nergie&hl=fr
-- https://www.solareb2b.it/feed/
 - https://news.google.com/rss/search?q=site:staffettaonline.com+%28accumulo+energetico%29&hl=it&gl=IT&ceid=IT:it
-- https://news.google.com/rss/search?q=energieopslag&hl=nl&gl=NL&ceid=NL:nl
 - https://energeia.nl/feed/
 - https://news.google.com/rss/search?q=site%3Arijksoverheid.nl%20energie&hl=nl
 - https://news.google.com/rss/search?q=site%3Avlaamsenutsregulator.be&hl=nl
@@ -644,11 +606,14 @@
 - https://news.google.com/rss/search?q=site%3Aee-news.ch
 - https://news.google.com/rss/search?q=site:bulletin.ch+%28energy+storage%29&hl=en&gl=CH&ceid=CH:en
 - https://news.google.com/rss/search?q=site%3Aesti.admin.ch&hl=de&gl=CH&ceid=CH:de
+- https://news.google.com/rss/search?q=site:energypress.gr+%28%CE%B1%CF%80%CE%BF%CE%B8%CE%AE%CE%BA%CE%B5%CF%85%CF%83%CE%B7+%CE%B5%CE%BD%CE%AD%CF%81%CE%B3%CE%B5%CE%B9%CE%B1%CF%82%29&hl=el&gl=GR&ceid=GR:el
 - https://news.google.com/rss/search?q=site:theinvestor.vn+%28l%C6%B0u+tr%E1%BB%AF+n%C4%83ng+l%C6%B0%E1%BB%A3ng%29&hl=vi&gl=VN&ceid=VN:vi
 - https://news.google.com/rss/search?q=site:vietnamenergy.vn+%28l%C6%B0u+tr%E1%BB%AF+n%C4%83ng+l%C6%B0%E1%BB%A3ng%29&hl=vi&gl=VN&ceid=VN:vi
 - https://news.google.com/rss/search?q=site:asian-power.com+%28energy+storage%29&hl=en&gl=PH&ceid=PH:en
 - https://news.google.com/rss/search?q=site:petromindo.com+%28penyimpanan+energi%29&hl=id&gl=ID&ceid=ID:id
+- https://news.google.com/rss/search?q=site:africa-energy.com+%28energy+storage%29&hl=en&gl=ZA&ceid=ZA:en
 - https://news.google.com/rss/search?q=site:esi-africa.com+%28energy+storage%29&hl=en&gl=ZA&ceid=ZA:en
+- https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=department-for-energy-security-and-net-zero
 - https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS
 - https://news.google.com/rss/search?q=site%3Asolarpowereurope.org&hl=en&gl=US&ceid=US:en
 - https://ease-storage.eu/feed/
@@ -663,6 +628,7 @@
 - https://news.google.com/rss/search?q=site%3Aea.govt.nz&hl=en&gl=NZ&ceid=NZ:en
 - https://news.google.com/rss/search?q=site%3Aerc.gov.ph&hl=en&gl=PH&ceid=PH:en
 - https://www.google.com/alerts/feeds/02133493801194607926/16146918729223398949
+- https://www.google.com/alerts/feeds/02133493801194607926/1004553277147796504
 - https://www.google.com/alerts/feeds/02133493801194607926/1004553277147795483
 - https://www.google.com/alerts/feeds/02133493801194607926/2201882766421477719
 - https://www.google.com/alerts/feeds/02133493801194607926/2201882766421475997
