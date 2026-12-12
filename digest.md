@@ -1,639 +1,507 @@
-# 每日储能情报 · 候选清单 | 2026-12-11
+# 每日储能情报 · 候选清单 | 2026-12-12
 
-- 生成时间（UTC）：2026-12-11 11:38
+- 生成时间（UTC）：2026-12-12 11:54
 - 抓取窗口：过去 26 小时
-- 原始条目：5317 条 → 过滤去重后：**187 条**
+- 原始条目：5556 条 → 过滤去重后：**144 条**
 
 > 用途：将本文件交给 Claude（energy-storage-intel skill）分类、评级并生成中文简报。
 
-## 全球行业媒体 · 汇聚节点（36 条）
+## 全球行业媒体 · 汇聚节点（20 条）
 
+- **Zinc Five will Produktion und Vertrieb von Batteriespeichern in Europa stärken** — pv-magazine.de | 2026-12-11 16:16 UTC
+  https://www.pv-magazine.de/2026/12/11/zinc-five-will-produktion-und-vertrieb-von-batteriespeichern-in-europa-staerken/
+  > In Kooperation mit dem Auftragsfertiger Hanza will der US-amerikanische Anbieter von Nickel-Zink-Batteriesystemen in Finnland eine Fertigung aufbauen. Vertrieb, Logistik und Kundenbetreuung soll die Europa-Zentrale in Mü
+- **La UE riforma le tariffe della rete elettrica e le regole di connessione** — pv-magazine.it | 2026-12-11 15:20 UTC
+  https://www.pv-magazine.it/2026/12/11/eu-reforms-electricity-grid-tariffs-and-connection-rules/
+  > Le ministre e i ministri dell'Energia hanno concordato di rivedere gli oneri di rete elettrica e le regole di connessione, consentendo tariffe mirate per i grandi consumatori, dando priorità ai progetti pronti per la con
+- **CATL inaugurates 6.9 GWh battery plant in Indonesia, confirms LFP cell production for ESS** — ess-news.com | 2026-12-11 15:00 UTC
+  https://www.ess-news.com/2026/12/11/catl-inaugurates-6-9-gwh-battery-plant-in-indonesia-confirms-lfp-cell-production-for-ess/
+  > The facility will expand to 15 GWh of annual capacity and support energy storage deployment under Indonesia's 100 GW solar program. 
+ The post  CATL inaugurates 6.9 GWh battery plant in Indonesia, confirms LFP cell produ
+- **Soaring gas turbine costs and grid bottlenecks accelerate VPP adoption** — pv-magazine-usa.com | 2026-12-11 14:53 UTC
+  https://pv-magazine-usa.com/2026/12/11/soaring-gas-turbine-costs-and-grid-bottlenecks-accelerate-vpp-adoption/
+  > At an RMI event hosted by Jigar Shah, managing director Mark Dyson argued that surging electricity demand favors solar, storage, and flexible loads, provided U.S. utilities and regulators modernize planning, tariffs, and
+- **E-Auto mit Stromtarif und Handelsbonus** — pv-magazine.de | 2026-12-11 14:51 UTC
+  https://www.pv-magazine.de/2026/12/11/e-auto-mit-stromtarif-und-handelsbonus/
+  > Mit bidirektionalen Fahrzeugen am Strommarkt zu handeln, bringt E-Autofahrern schon jetzt finanzielle Vorteile, jedoch nicht, wenn sie gleichzeitig eine Photovoltaikanlage haben. Um Arbitragegeschäfte und die Solarstrome
+- **EU ministers back cost cap on battery storage grid charges** — ess-news.com | 2026-12-11 14:36 UTC
+  https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/
+  > EU governments have backed capping grid fees for battery storage at the costs it creates, while dropping a European Commission plan to tax electricity no higher than natural gas. 
+ The post  EU ministers back cost cap on
+- **Rendre l’énergie solaire accessible aux plus modestes** — pv-magazine.fr | 2026-12-11 14:30 UTC
+  https://www.pv-magazine.fr/2026/12/11/rendre-lenergie-solaire-accessible-aux-plus-modestes/
+  > À l’occasion d’Energaïa, l’association Sol Solidaire a dévoilé les six lauréats de son appel à projets 2026. Portées par cinq bailleurs sociaux, ces opérations d’autoconsommation collective bénéficieront d’une e
+- **Rystad forecasts 159 GW of new battery storage and 462 GW of solar in 2027** — pv-magazine-usa.com | 2026-12-11 14:29 UTC
+  https://pv-magazine-usa.com/2026/12/11/rystad-forecasts-159-gw-of-new-battery-storage-and-462-gw-of-solar-in-2027/
+  > Rystad Energy says it expects 159 GW of new battery storage and 462 GW of solar capacity additions worldwide in 2027, while rising battery penetration reshapes electricity price patterns and data centers drive two-thirds
+- **RETC expands solar product certification capabilities under Nationally Recognized Testing Laboratory status** — pv-magazine-usa.com | 2026-12-11 13:36 UTC
+  https://pv-magazine-usa.com/2026/12/11/retc-expands-solar-product-certification-capabilities-under-nationally-recognized-testing-laboratory-status/
+  > OSHA recognition as a Nationally Recognized Testing Laboratory enables RETC to certify qualifying solar equipment for North America while pairing safety compliance with beyond-certification reliability testing.
+- **La Residencia de Mayores de Amposta pone en marcha un autoconsumo fotovoltaico de 122 kW mediante un PPA** — pv-magazine.es | 2026-12-11 13:13 UTC
+  https://www.pv-magazine.es/2026/12/11/la-residencia-de-mayores-de-amposta-pone-en-marcha-un-autoconsumo-fotovoltaico-de-122-kw-mediante-un-ppa/
+  > La Residencia de Mayores de Amposta ha puesto en marcha una instalación fotovoltaica en la cubierta del edificio mediante un contrato PPA y en modalidad de autoconsumo sin excedentes. La planta está formada por 240 módul
+- **SolarEdge présente un nouvel optimiseur de puissance destiné au C&I** — pv-magazine.fr | 2026-12-11 13:00 UTC
+  https://www.pv-magazine.fr/2026/12/11/solaredge-presente-un-nouvel-optimiseur-de-puissance-destine-au-ci/
+  > Avec un suivi indépendant du point de puissance maximale pour chaque module solaire, l’optimiseur de puissance Duo de SolarEdge allie un meilleur rendement et plus de sécurité.
+- **Brazil tax exemptions could cut battery storage costs by 23.5%** — ess-news.com | 2026-12-11 12:55 UTC
+  https://www.ess-news.com/2026/12/11/brazil-tax-exemptions-could-cut-battery-storage-costs-by-23-5/
+  > Brazilian consultancy Greener estimates that exempting battery energy storage systems (BESS) from ICMS and PIS/Cofins taxes could reduce their capital costs by 23.5% by 2030 compared with a scenario retaining current tax
+- **Australia ROUND-UP: NSW tender results, Frontier’s financing close and Vertis invests AU$400m in distributed energy** — pv-tech.org | 2026-12-11 12:29 UTC
+  https://www.pv-tech.org/australia-solar-roundup-nsw-awards-1-8gw-pv-bess-tender/
+  > News round-up of the Australian solar market with tender results from NSW awarding 1.8GW solar PV, Frontier Energy's financial close on Waroona solar-plus-storage project and Vertis Energy distributed energy partnership.
+- **Alberta outlook leans on gas as data centers drive demand to 2050** — pv-magazine-usa.com | 2026-12-11 12:25 UTC
+  https://pv-magazine-usa.com/2026/12/11/alberta-outlook-leans-on-gas-as-data-centers-drive-demand-to-2050/
+  > The Alberta grid operator says it expects gas-fired generation to meet much of the Canadian province's data center-driven demand growth through 2050, while solar and battery storage each reach about 3 GW in its reference
+- **Finaler Countdown für Batterie-Investitionen mit Bestandsschutz** — pv-magazine.de | 2026-12-11 12:02 UTC
+  https://www.pv-magazine.de/2026/12/11/finaler-countdown-fuer-batterie-investitionen-mit-bestandsschutz/
+  > Der Countdown zur Erfüllung der Anforderungen für die finale Investitionsentscheidung (FID) für große Batteriespeicherprojekte läuft. Doch noch sind viele Fragen offen, die sich voraussichtlich erst mit der Veröffentlich
 - **BESS-as-a-Service als Finanzierungsmodell für Co-Location und Repowering** — pv-magazine.de | 2026-12-11 11:09 UTC
   https://www.pv-magazine.de/2026/12/11/bess-as-a-service-als-finanzierungsmodell-fuer-co-location-und-repowering/
   > Der Engpass für Batteriespeicher an Solar- und Windparks ist selten die Technik, sondern die Frage, wer Investition, Betrieb und Ersatzteilrisiko über 10 bis 15 Jahre trägt. BESS-as-a-Service verlagert genau diese Lasten
+- **A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute - Reuters** — news.google.com | 2026-12-11 10:51 UTC
+  https://news.google.com/rss/articles/CBMiwgFBVV95cUxOVmtDQUZaZFJ6NW9QRGd4bnBaYXRUZHBvMmk2ZVc4Y215MFBBOHR1QU05WlBxWnhuaEV5UWNjVEkyYndPaGdnWG1lWTVfelIwN0hJSzk3SXpRcjJERVI1N3hsTkhkYWVHQlo3RjV2dlg4WU4zTHlNZkdTeU12cDVpQ2VNaW5qWjJWUzdTX0xGUWthcEc3VnQwWThRSnFRdFZDMkFnQVdncjJNWnRRODRLdTVrM24xOE55ekN2eFA3blJDZw?oc=5
+  > A $6 Indian whisky outsells every Scotch. It's now caught in India-UK tariff dispute    Reuters
 - **New York Power Authority targets 2.8GW of new battery storage in draft strategic plan** — energy-storage.news | 2026-12-11 10:46 UTC
   https://www.energy-storage.news/new-york-power-authority-targets-2-8gw-of-new-battery-storage-in-draft-strategic-plan/
   > The New York Power Authority (NYPA) has published a draft of its 2027-28 Renewables Strategic Plan for public consultation.
 - **Uniper und Flower unterzeichnen virtuellen FPA für 96 Megawatt Speicherleistung** — pv-magazine.de | 2026-12-11 10:42 UTC
   https://www.pv-magazine.de/2026/12/11/uniper-und-flower-unterzeichnen-virtuellen-fpa-fuer-96-megawatt-speicherleistung/
   > Der Vertrag zur Nutzung der Flexibilität aus den Batteriespeichern von Flower in Deutschland hat eine Laufzeit von sieben Jahren. Er startet im April 2028.
-- **Qair signs CATL battery supply deals for Polish projects** — bestmag.co.uk | 2026-12-11 10:42 UTC
-  https://www.bestmag.co.uk/qair-signs-polish-supply-deal-with-catl/
-  > Qair has signed battery supply contracts with CATL for two projects in Poland, with combined grid connection capacity of 200MW and storage capacity of more than 800MWh. The projects, in Kowala and Radkowice, were awarded
-- **EU ministers back cost cap on battery storage grid charges** — ess-news.com | 2026-12-11 10:36 UTC
-  https://www.ess-news.com/2026/12/11/eu-ministers-back-cost-cap-on-battery-storage-grid-charges/
-  > EU governments have backed capping grid fees for battery storage at the costs it creates, while dropping a European Commission plan to tax electricity no higher than natural gas. 
- The post  EU ministers back cost cap on
 - **AMEA Power secures US$326 million for 1.5 GWh Egypt BESS portfolio** — ess-news.com | 2026-12-11 10:00 UTC
   https://www.ess-news.com/2026/12/11/amea-power-secures-us326-million-for-1-5-gwh-egypt-bess-portfolio/
   > Two standalone battery storage projects totalling 750 MW /1,500MWh in Egypt have secured financing ahead of planned 2027 commissioning. 
  The post  AMEA Power secures US$326 million for 1.5 GWh Egypt BESS portfolio  appe
-- **UK heat pump installations show signs of recovery in third quarter** — pv-magazine.com | 2026-12-11 09:07 UTC
-  https://www.pv-magazine.com/2026/12/11/uk-heat-pump-installations-show-signs-of-recovery-in-third-quarter/
-  > Government quarterly statistics point to a return to 2025 volumes, but year-to-date retrofit installations still trail record set during previous year. Subsidy support continues to be the key driver of adoption.  
- The p
-- **56 gli avvisi di bandi, gare e incentivi per fotovoltaico BESS e CER in agenda** — pv-magazine.it | 2026-12-11 09:00 UTC
-  https://www.pv-magazine.it/2026/12/11/56-gli-avvisi-di-bandi-gare-e-incentivi-per-fotovoltaico-bess-e-cer-in-agenda/
-  > Dalla concessione CER Valnerina da 12,83 milioni ai 15 milioni del bando LIFE e agli investimenti per autoconsumo: 11 le nuove opportunità e 45 quelle ancora aperte. Per chi si vuole preparare in anticipo, ci sono inoltr
-- **Peru approves distributed generation rules for systems up to 200 kW** — pv-magazine.com | 2026-12-11 08:45 UTC
-  https://www.pv-magazine.com/2026/12/11/peru-approves-distributed-generation-rules-for-systems-up-to-200-kw/
-  > The Peruvian government has approved regulations for small-scale distributed generation, establishing net billing for surplus electricity fed into the grid, allowing shared generation systems and setting a 180-day deadli
-- **Calcium and strontium can improve sodium-ion battery performance** — pv-magazine.com | 2026-12-11 08:44 UTC
-  https://www.pv-magazine.com/2026/12/11/calcium-and-strontium-can-improve-sodium-ion-battery-performance/
-  > Japanese researchers have found that calcium and strontium doping can improve the environmental stability and electrochemical performance of layered iron-manganese oxide cathodes for sodium-ion batteries. Calcium enhance
-- **Voltfang und GAIA planen Co-Location-Batteriespeicher für 500 Megawatt Photovoltaik-Leistung** — pv-magazine.de | 2026-12-11 08:30 UTC
-  https://www.pv-magazine.de/2026/12/11/voltfang-und-gaia-planen-co-location-batteriespeicher-fuer-500-megawatt-photovoltaik-leistung/
-  > Die beiden Unternehmen wollen bestehende und in Planung befindliche Solarparks mit Batteriespeichern ausstatten. Auch Co-Location für Windparks sowie Stand-alone-Speicher sind in Planung.
-- **Coal India wins 2.54 GWh storage project** — ess-news.com | 2026-12-11 08:30 UTC
-  https://www.ess-news.com/2026/12/11/coal-india-wins-2-54-gwh-storage-project/
-  > Coal India has won a 975 MW solar project paired with 2,540 MWh of battery storage at Pugal Solar Park in the Indian state of Rajasthan. 
- The post  Coal India wins 2.54 GWh storage project  appeared first on  Energy Sto
-- **Saft signs 200MWh battery storage supply deal in Japan with RS Asset Advisors** — energy-storage.news | 2026-12-11 08:19 UTC
-  https://www.energy-storage.news/saft-signs-200mwh-battery-storage-supply-deal-in-japan-with-rs-asset-advisors/
-  > Battery manufacturer and system integrator Saft will supply battery energy storage system (BESS) equipment for two projects in Japan totalling 100MW/200MWh.
-- **Pressure mounts on China TOPCon cell prices as year-end demand fades and costs ease** — pv-magazine.com | 2026-12-11 08:11 UTC
-  https://www.pv-magazine.com/2026/12/11/pressure-mounts-on-china-topcon-cell-prices-as-year-end-demand-fades-and-costs-ease/
-  > In a new weekly update for  pv magazine , OPIS, a Dow Jones company, provides a quick look at the main price trends in the global PV industry. 
- The post  Pressure mounts on China TOPCon cell prices as year-end demand fa
-- **pv magazine highlight top innovation für Ziehl: Mehr Gewerbe-Photovoltaik am begrenzten Netzanschluss** — pv-magazine.de | 2026-12-11 08:03 UTC
-  https://www.pv-magazine.de/2026/12/11/pv-magazine-highlight-top-innovation-fuer-ziehl-mehr-gewerbe-photovoltaik-am-begrenzten-netzanschluss/
-  > Die Energieflussrelais von Ziehl überwachen die Einspeiseleistung am Netzanschlusspunkt und können bei Überschreitung des vereinbarten Limits eine schnelle Abschaltung auslösen. Die neue Generation ist auch für Mittelspa
-- **Australia cuts home battery program by AUD 3.2 billion** — ess-news.com | 2026-12-11 07:45 UTC
-  https://www.ess-news.com/2026/12/11/australia-cuts-home-battery-program-by-aud-3-2-billion/
-  > Australia's federal government will reduce funding for its Cheaper Home Batteries Program by AUD 3.2 billion ($2.08 billion) over five years, with changes to rebate levels and eligibility taking effect from March 2027. 
 
-- **Hornachos licita un proyecto fotovoltaico con baterías de 61 kW / 100 kWh en el pabellón municipal** — pv-magazine.es | 2026-12-11 06:55 UTC
-  https://www.pv-magazine.es/2026/12/11/hornachos-licita-un-proyecto-fotovoltaico-con-baterias-de-61-kw-100-kwh-en-el-pabellon-municipal/
-  > El Ayuntamiento de Hornachos ha publicado la licitación para la instalación de un sistema fotovoltaico de autoconsumo colectivo en el polideportivo municipal, en el marco del Plan Provincial de Autoconsumos Colectivos en
-- **CATL opens 6.9GWh battery cell factory in Indonesia serving EV and BESS markets** — energy-storage.news | 2026-12-11 06:50 UTC
-  https://www.energy-storage.news/catl-opens-6-9gwh-battery-cell-factory-in-indonesia-serving-ev-and-bess-markets/
-  > CATL has inaugurated a cell manufacturing plant in Indonesia, with a ceremony attended by the Southeast Asian country’s president, Prabowo Subianto.
-- **Plug-in solar and battery national framework on the table in early 2027** — pv-magazine-australia.com | 2026-12-11 06:03 UTC
-  https://www.pv-magazine-australia.com/2026/12/11/plug-in-solar-and-battery-national-framework-on-the-table-in-early-2027/
-  > State and federal energy and climate ministers have agreed 'as soon as possible' to the development of a national framework for the safe deployment of plug-in consumer energy resources.
-- **VPP of 5,000 orchestrated home batteries delivers 48 MWh to support WA grid** — pv-magazine-australia.com | 2026-12-11 02:38 UTC
-  https://www.pv-magazine-australia.com/2026/12/11/vpp-of-5000-orchestrated-home-batteries-delivers-48-mwh-to-support-wa-grid/
-  > On 8 December, AEMO called into action Western Australia clean energy company Plico's virtual power plant to support the grid during an evening summer peak.
-- **Magnetic Mirror Fusion Energy Group Achieves Milestone, Touts DOE Certification** — powermag.com | 2026-12-10 17:08 UTC
-  https://www.powermag.com/magnetic-mirror-fusion-energy-group-achieves-milestone-touts-doe-certification/
-  > A Wisconsin-based fusion energy company said its work has received U.S. Dept. of Energy (DOE) certification for the company’s technology. Realta Fusion, a magnetic mirror fusion energy group, on December 9 said it achiev
-- **Solar and storage suppliers pledge quantum-resistant security for cloud, remote connections** — ess-news.com | 2026-12-10 16:23 UTC
-  https://www.ess-news.com/2026/12/10/solar-and-storage-suppliers-pledge-quantum-resistant-security-for-cloud-remote-connections/
-  > Powernaut, AlphaESS, SolaX Power and five more companies signed a joint pledge to protect the links between energy assets, manufacturers’ clouds and operators, as AI breakthroughs challenge and expose encryption, cryptog
-- **EU targets BESS inverters in push to cut high-risk dependencies** — ess-news.com | 2026-12-10 16:00 UTC
-  https://www.ess-news.com/2026/12/10/eu-targets-bess-inverters-in-push-to-cut-high-risk-dependencies/
-  > The European Commission says EU dependency on battery storage inverters has reached 60%, putting them among the first targets of its DiversifyEU package, with lithium batteries on its list of further priority areas. 
- Th
-- **La UE reduce a 500 millones el presupuesto de su nueva subasta de hidrógeno** — pv-magazine.es | 2026-12-10 14:58 UTC
-  https://www.pv-magazine.es/2026/12/10/la-ue-reduce-a-500-millones-el-presupuesto-de-su-nueva-subasta-de-hidrogeno/
-  > La Comisión Europea reduce a €500 millones la dotación de la cuarta subasta del Banco Europeo del Hidrógeno, frente a los €1.300 millones de la convocatoria anterior, para financiar nuevos proyectos de producción de hidr
-- **Alcampo incorpora 725 kWp de autoconsumo fotovoltaico en su hipermercado de Oiartzun** — pv-magazine.es | 2026-12-10 13:37 UTC
-  https://www.pv-magazine.es/2026/12/10/alcampo-incorpora-725-kwp-de-autoconsumo-fotovoltaico-en-su-hipermercado-de-oiartzun/
-  > La instalación sobre marquesina, la primera de Alcampo en el País Vasco, ha sido ejecutada por Helexia y producirá 725 MWh anuales, equivalentes aproximadamente al 28 % de la demanda eléctrica del establecimiento, según 
-- **Building energy equity in VPP models** — pv-magazine-usa.com | 2026-12-10 13:35 UTC
-  https://pv-magazine-usa.com/2026/12/10/building-energy-equity-in-vpp-models/
-  > Three approaches to integrating equity components in virtual power plant models located in New Orleans, New York and Puerto Rico.
-- **Enphase and WeaveGrid partner to introduce new virtual power plant options** — pv-magazine-usa.com | 2026-12-10 11:56 UTC
-  https://pv-magazine-usa.com/2026/12/10/enphase-and-weavegrid-partner-to-introduce-new-virtual-power-plant-options/
-  > The two companies are expanding upon their collaboration in Maine’s Small Battery Program, joining forces to offer more capacity to help utilities address load growth and new options for owners of eligible Enphase batter
-- **Octopus, DTEK receive EC approval for Ukraine solar and storage JV** — pv-tech.org | 2026-12-10 11:39 UTC
-  https://www.pv-tech.org/octopus-energy-detek-ec-approval-solar-storage-jv-ukraine/
-  > The UK’s Octopus Energy and its Ukrainian counterpart, DTEK, have received EC approval for a programme to deliver rooftop solar and battery storage systems to businesses and public institutions in the war-torn country.
-- **Photovoltaik auf dem Dach – warum die Gebäudeversicherung oft hinterherhinkt** — pv-magazine.de | 2026-12-10 11:19 UTC
-  https://www.pv-magazine.de/2026/12/10/photovoltaik-auf-dem-dach-warum-die-gebaeudeversicherung-oft-hinterherhinkt/
-  > Auf deutschen Wohngebäuden entstehen weiterhin in großem Tempo neue Solaranlagen. Was oft zu kurz kommt, ist die Frage, ob die Wohngebäudeversicherung die Anlage überhaupt trägt – und welche Lücken bleiben, wenn sie es t
-- **Peimar spiega nuova partnership con AlphaESS per il mercato italiano** — pv-magazine.it | 2026-12-10 11:17 UTC
-  https://www.pv-magazine.it/2026/12/10/peimar-spiega-nuova-partnership-con-alphaess-per-il-mercato-italiano/
-  > L'accordo prevede l'esclusiva per il canale della distribuzione elettrica in Italia.  pv magazine Italia  ne ha parlato con la società bresciana per capire l'evoluzione della sua strategia commerciale.
-- **L’Asis Salerno cerca proposte in project financing per impianti fotovoltaici in autoconsumo** — pv-magazine.it | 2026-12-10 11:10 UTC
-  https://www.pv-magazine.it/2026/12/10/lasis-salerno-cerca-proposte-in-project-financing-per-impianti-fotovoltaici-in-autoconsumo/
-  > Il gestore del servizio idrico integrato ha pubblicato un avviso esplorativo per una concessione dalla durata massima di otto anni. Le proposte vanno inviate entro il 1° febbraio 2027.
-- **[En direct d’Energaïa] EcoFlow déploie sa gamme de batteries résidentielles Ocean 2 en France** — pv-magazine.fr | 2026-12-10 11:00 UTC
-  https://www.pv-magazine.fr/2026/12/10/en-direct-denergaia-ecoflow-deploie-sa-gamme-de-batteries-residentielles-ocean-2-en-france/
-  > Présentée à Energaïa, la gamme Ocean 2 d'EcoFlow mise sur la modularité, le secours électrique en cas de coupure du réseau et l'optimisation des consommations grâce au pilotage intelligent de la batterie. Elle intègre ég
-- **EU nimmt Photovoltaik-Wechselrichter ins Visier – Risikoreiche Abhängigkeiten sollen verringert werden** — pv-magazine.de | 2026-12-10 10:37 UTC
-  https://www.pv-magazine.de/2026/12/10/eu-nimmt-photovoltaik-wechselrichter-ins-visier-risikoreiche-abhaengigkeiten-sollen-verringert-werden/
-  > Die Europäische Kommission hat Wechselrichter als eine von zwei Lieferketten benannt, in denen im Rahmen ihres neuen „DiversifyEU“-Pakets schneller gehandelt werden muss. Sie verwies dabei auf die hohe Abhängigkeit von 8
-- **BYD sodium-ion system passes large-scale fire test** — bestmag.co.uk | 2026-12-10 10:12 UTC
-  https://www.bestmag.co.uk/byd-passes-sodium-ion-battery-fire-test/
-  > BYD says its Magic Cube sodium-ion energy storage system has passed a large-scale fire test under the UL 9540A-2026 method, according to news outlet CNEVPost. The company claims it is the first sodium-ion storage product
-- **AMEA Power closes financing for Egypt’s first standalone battery storage projects** — energy-storage.news | 2026-12-10 10:08 UTC
-  https://www.energy-storage.news/amea-power-closes-financing-for-egypts-first-standalone-battery-storage-projects/
-  > Developer AMEA Power has secured US$326 million in financing for two large-scale battery projects in Egypt, the North African country’s first.
-- **World Bank backs US$1 billion financing for Indian solar, battery storage** — pv-tech.org | 2026-12-10 09:41 UTC
-  https://www.pv-tech.org/world-bank-backs-us1-billion-financing-indian-solar-storage/
-  > The World Bank is to provide US$1 billion in loan guarantees to India’s National Bank for Financing Infrastructure and Development to support solar and battery storage projects.
+## 德语生态（9 条）
 
-## 德语生态（11 条）
-
+- **Asteroid Institute findet rund 6200 Asteroiden-Kandidaten in Rubin-Daten** — heise.de | 2026-12-12 09:26 UTC
+  https://www.heise.de/news/Asteroid-Institute-findet-rund-6200-Asteroiden-Kandidaten-in-Rubin-Daten-11558416.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
+  > Die Software THOR hat in Aufnahmen des Rubin Observatory rund 6200 mögliche neue Objekte im Sonnensystem aufgespürt – zusätzlich zu bisherigen Funden.
+- **Neue Stromzange für PV mit CAT III 1500 V von Voltcraft** — solarserver.de | 2026-12-11 13:00 UTC
+  https://www.solarserver.de/2026/12/11/stromzange-fuer-pv/
+  > Voltcraft stellt mit der VC-791 eine Stromzange für Photovoltaik-Installateure vor. Sie kombiniert elektrische Messfunktionen mit einer Wärmebildkamera und erfasst nach Herstellerangaben Oberschwingungen bis zur 25. Ordn
+- **Uniper sichert sich 96 MW Batterieflexibilität von Flower** — solarserver.de | 2026-12-11 12:30 UTC
+  https://www.solarserver.de/2026/12/11/uniper-sichert-sich-96-mw-batterieflexibilitaet-von-flower/
+  > Uniper und Flower haben einen siebenjährigen Vertrag über Batterieflexibilität in Deutschland geschlossen. Ab dem 1. April 2028 erhält Uniper Zugang zu 96 Megawatt flexibler Leistung aus dem deutschen Batteriespeicherpor
+- **photovoltaik 10/2026 als PDF - photovoltaik.eu** — news.google.com | 2026-12-11 11:01 UTC
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxQNVFockM5WXZZUHNfWjF2cG1Xc1lJOUV6R01mTU1oVmYyZ21DdGt1Y0lRQzdob3FfVXMxMHNrVXZaS0tnbG5kT21lYTB0VS15U01ISW9KdUlfcmdDdjVsZk1KRFlaMjdJU0NhNi1vN3BqM3NhdDVndDdhb09JNHY2M3M1VzdrUQ?oc=5
+  > photovoltaik 10/2026 als PDF    photovoltaik.eu
+- **Industriekunden﻿ - Wie Batteriespeicher optimal performen - photovoltaik.eu** — news.google.com | 2026-12-11 10:59 UTC
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxNYThZRHJ1SnRSXzFoX2U5dVZQYlRfa2x0OFlPcHRQempCeGo2NXptZ096dUdXYnhkZmZRcExMMmJxZG1aYTVEYXc4Y2g2X0RaRUVlWENiN2tHdjZIQm9RNTlDWkl5cVFOWkZQcnJ6NnJQRTMyM29uV2thRDdnSXQ2UG5jd1VLSmFNMGZTcXd2Y2tWbUdrS3BHOEVhRzY?oc=5
+  > Industriekunden﻿ - Wie Batteriespeicher optimal performen    photovoltaik.eu
+- **Künstliche Intelligenz﻿ - Die Age﻿nten des G﻿utachters - Photovoltaik.eu** — news.google.com | 2026-12-11 10:58 UTC
+  https://news.google.com/rss/articles/CBMijwFBVV95cUxNZDZiNHZnQV9MMTkwRWU2QlZwNVdfQk1meTVkM0JheFpVTEx6bG9NeHlSVUV3YjNNbWd5aW1xQXVCVjVzRDgyaVRXb29LXzh0bzJSdkhNVzJmOHVQSW5QYWlxM0swclZZR0NkVWMxbUtnblp2aUV2MnFOQUZZWF9YaGQ3S2dnR3IyUEFwOXhmZw?oc=5
+  > Künstliche Intelligenz﻿ - Die Age﻿nten des G﻿utachters    Photovoltaik.eu
 - **Heft 10-2026 - photovoltaik.eu** — news.google.com | 2026-12-11 10:55 UTC
   https://news.google.com/rss/articles/CBMiZEFVX3lxTE9yd0RJcjhaRXo5emVHcFN0d3VnbUVSQzE1WTA3YmtnWGd4RjI5ek43a2E2dENDNTdwajh0cHB5WXF5TTRacVN6QjBiQTBIdy1VTWlzamdjeDdZOU11TlJBUHVmVHg?oc=5
   > Heft 10-2026    photovoltaik.eu
-- **Große Speicher - photovoltaik.eu** — news.google.com | 2026-12-11 10:55 UTC
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE5La25NcWhVRmNNRHZTczJRVmprdFNOcXJDVE10cXFudmJoTHBxczh1bkNfc1VBbXpWUGRwd19ld2FaQTFKMk5lVXZnS0lmeDM1LTVlWjUwdjFmSlNZdDVVU0VOal9JQnpM?oc=5
-  > Große Speicher    photovoltaik.eu
 - **EAG-Novelle in Österreich verlagert PV-Förderung auf Speicher** — solarserver.de | 2026-12-11 10:00 UTC
   https://www.solarserver.de/2026/12/11/eag-novelle-in-oesterreich-rueckt-speicher-in-den-foerderfokus/
   > Österreichs Nationalrat hat die EAG-Novelle am 10. Dezember beschlossen. Ab 2027 sollen auch Batteriespeicher für bestehende Photovoltaikanlagen und multifunktionale PV-Anlagen eine Förderung erhalten können.   Grafik: a
 - **Wartung von Solarparks effizient automatisieren - Photovoltaik.eu** — news.google.com | 2026-12-11 10:00 UTC
   https://news.google.com/rss/articles/CBMiiwFBVV95cUxNc1N6MkZlTzktRTUxT01nVEpVU0ZWYWotS1V4QzZKLUo1UEVIdGkzSGEzSFpFSnQ0ak8yRjE4a0Nad0JrZ055M1A1eVRrWkJ5TW92SlVreVpzbWh2UG5qTWVKdC1YOGp6T1ZSUWZXcFYzM0U4VHRvdWZlZE9QU1JnRVBqY2RzTnplTUdV?oc=5
   > Wartung von Solarparks effizient automatisieren    Photovoltaik.eu
-- **Elektromarke LiveWire ist insolvent: Notabschaltung bei Harley** — heise.de | 2026-12-11 09:44 UTC
-  https://www.heise.de/news/Stromausfall-Harley-Davidsons-Elektromarke-LiveWire-meldet-Insolvenz-an-11557492.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-  > LiveWire, die E-Motorrad-Sparte von Harley-Davidson, ist insolvent. Rückrufe und Reparaturen übernimmt der Konzern bis 10 Millionen Dollar, Garantien nicht.
-- **GAIA und Voltfang planen Batteriespeicher für Solarpark** — solarserver.de | 2026-12-11 09:00 UTC
-  https://www.solarserver.de/2026/12/11/batteriespeicher-fuer-solarpark-mit-5-mw-geplant/
-  > Ein bestehender Solarpark soll einen Batteriespeicher mit 5 MW Leistung und 10 MWh Speicherkapazität erhalten. Die Nachrüstung ist das erste Projekt eines Rahmenvertrags, der auch Speicher an Windparks und eigenständige 
-- **Auslegungssache 174: Wikipedia in der Verantwortung?** — heise.de | 2026-12-11 05:10 UTC
-  https://www.heise.de/hintergrund/Auslegungssache-174-Wikipedia-in-der-Verantwortung-11556375.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag
-  > Die Wikipedia feiert ihren 25. Geburtstag. Im c't-Podcast erklärt Wikimedia-Justiziarin Saskia Ostendorff, warum ein Urteil aus Portugal sie umtreibt.
-- **Bundestag verabschiedet EEG und Netzpaket - Photovoltaik.eu** — news.google.com | 2026-12-10 19:30 UTC
-  https://news.google.com/rss/articles/CBMihwFBVV95cUxPVUhiNENNZUkyS0docEFBakhDZ0FWLS00ZFBuUjFNTUp0VDIzV1hGSGwxSkt0c09UVlk5VHpvMUoxRF9mUGVxQzM1cWVobWkzRkVmU0dIZXd0bTNBOFYyMmVvVUw4c1I3YTFFVFBMWXVJY3hvVDlfYXBHREZjT0p4QVVBamZZTmM?oc=5
-  > Bundestag verabschiedet EEG und Netzpaket    Photovoltaik.eu
-- **Genera 2026: Rekordbesuch und klare Forderungen an die Energiepolitik - Photovoltaik.eu** — news.google.com | 2026-12-10 14:00 UTC
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxQRnE1THBwYXUxWk0wbC11Nl9SUzAzV1pNZ1FtSXE0TFRILXBZMS1oS3NTV3BLTWZUSXdzczZvVEpFWHQwMHcwZDR6aEdpcjVXNkFneHB2b2F1TFVlYnlDeF9rRWoxc0ZxSDFIb1RxaC1MUVN0U1FiTXpRMmZVeWRtRmlCTjcxOWFoRkhCSnlPZUZWSXdkN0tlY2treDViTnUxRXNiUjhrVQ?oc=5
-  > Genera 2026: Rekordbesuch und klare Forderungen an die Energiepolitik    Photovoltaik.eu
-- **JA Solar bietet Back-Contact-Solarmodule mit bis zu 25,5 Prozent Wirkungsgrad an** — solarserver.de | 2026-12-10 12:00 UTC
-  https://www.solarserver.de/2026/12/10/ja-solar-back-contact-solarmodule-mit-bis-zu-510-w/
-  > JA Solar nimmt in Europa Bestellungen für seine neuen Back-Contact-Photovoltaikmodule der Serie HyperGen Pro an. Das Glas-Folien-Modul erreicht nach Herstellerangaben bis zu 510 Watt und 25,5 Prozent Wirkungsgrad. Die Gl
-- **FP-Lux-Fonds übernimmt 103-MW-Batteriespeicherprojekt von Trianel** — solarserver.de | 2026-12-10 11:00 UTC
-  https://www.solarserver.de/2026/12/10/fonds-kauft-batteriespeicherprojekt-von-trianel/
-  > Der FP Lux European Battery Storage Fonds hat ein baureifes Batteriespeicherprojekt in der Samtgemeinde Dörpen im Emsland übernommen. Der Batteriespeicher soll 103 Megawatt Leistung und zunächst 309 Megawattstunden Speic
-
-## 澳新（2 条）
-
-- **Battery Rebate Cut By $3.2 Billion, EV Discount Survives** — solarquotes.com.au | 2026-12-11 01:27 UTC
-  https://www.solarquotes.com.au/blog/battery-rebate-cut-budget/
-  > The federal battery rebate is being cut. The mid-year budget update from the government will see $3.2 bn removed from the Cheaper Home Batteries Program over five years, commencing in 2027-28. Energy Minister Chris Bowen
-- **Home battery rebate slashed by $3.2 billion as Labor returns focus to smaller systems - Renew Economy** — news.google.com | 2026-12-10 23:07 UTC
-  https://news.google.com/rss/articles/CBMiswFBVV95cUxPRzdZWjJZUUZ5QzJlZEs5OWMtbkpzT2s2TUNuZUtaWXFhaldON21VbTcwLUNtYWtHREhlMDV0Um9vVGpCTmZKd21INW0tUTZ2Nk1xZVI0b1VVc2tleDJDaHpzTWNVUW5QZEZaQTZfbEMzYzc2ZjlzeFdId1hQZHlDUEJDa214R2R3SHF4OWJUOGgxNmpnWnEwbktGQ2hqbUZDcWtGd1JTOENxd29wckplLU03RdIBuAFBVV95cUxORUkxaVc3U0JCa3p4SXBzWW9qdjRiSHY3Q3M5V1J2UnpwMS1kQndiaGdVcl93RVRQR0tWcmpJcmRhYWd3akJyOW03OHRYd3NqNU56Z21nbkZwZ0RKelQ1aHYzdlZCX1U5RjRzWVBkRmdFYVl1ejllV0dVWDl1MWFYaW5IeW9yd2poYzBGUHNHaEYxdndzY3lodEMxM0g0UkdWd213VjFnWW1DUE16NlBteTZPVTc0TXF0?oc=5
-  > Home battery rebate slashed by $3.2 billion as Labor returns focus to smaller systems    Renew Economy
 
 ## 美国（1 条）
 
-- **Virtual power plants may finally take off under new permitting law** — canarymedia.com | 2026-12-11 08:30 UTC
-  https://www.canarymedia.com/articles/virtual-power-plants/vpps-new-permitting-law
-  > Most of the excitement — and anger — over the  new energy permitting law has focused on how it will change the rules for major infrastructure like transmission lines, solar and wind farms, and gas plants and pipelines.  
+- **Residential solar is down in the US, but a rebound could be coming** — canarymedia.com | 2026-12-11 17:19 UTC
+  https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound
+  > This analysis and news roundup come from the Canary Media Weekly newsletter.   Sign up to get it every Friday.  It’s been a tough year for residential solar in the U.S.  The industry has faced challenge after challenge s
 
-## 法国/南欧/荷波（4 条）
+## 法国/南欧/荷波（1 条）
 
-- **La reforma del mercado europeo de carbono amenaza con perder credibilidad a partir de 2030** — elperiodicodelaenergia.com | 2026-12-11 07:10 UTC
-  https://elperiodicodelaenergia.com/la-reforma-del-mercado-europeo-de-carbono-amenaza-con-perder-credibilidad-a-partir-de-2030/
-  > A corto plazo, el plan de reforma del mercado de emisiones resulta adecuado para reforzar la posición de la industria en un contexto económico internacional complicado y concederle algo más de tiempo para iniciar su tran
-- **Las células solares de perovskita y silicio baten un récord de eficiencia del 35,5%, pero el gran reto es llevarlo a la industria** — elperiodicodelaenergia.com | 2026-12-11 07:10 UTC
-  https://elperiodicodelaenergia.com/las-celulas-solares-de-perovskita-y-silicio-baten-un-record-de-eficiencia-del-35-5-pero-el-gran-reto-es-llevarlo-a-la-industria/
-  > Los expertos advierten de que el verdadero desafío será trasladar los resultados del laboratorio a las fábricas sin perder rendimiento.
-- **Juanma Moreno niega una "imposición" de Vox sobre la eliminación de impuestos 'verdes' y critica la "demagogia" de la izquierda** — elperiodicodelaenergia.com | 2026-12-10 15:37 UTC
-  https://elperiodicodelaenergia.com/juanma-moreno-niega-imposicion-de-vox-sobre-eliminacion-de-impuestos-verdes-y-critica-la-demagogia-de-la-izquierda/
-  > El presidente de la Junta de Andalucía ha negado "imposición" de Vox para la eliminación, a través de enmiendas a los Presupuestos andaluces de 2027.
-- **El hub de almacenamiento de Sungrow Renewables en Castellón avanza con las aprobaciones ambientales** — elperiodicodelaenergia.com | 2026-12-10 13:46 UTC
-  https://elperiodicodelaenergia.com/el-hub-de-almacenamiento-de-sungrow-renewables-en-castellon-avanza-con-las-aprobaciones-ambientales/
-  > Sungrow Renewables continúa avanzando en el desarrollo de su macrohub de almacenamiento energético mediante baterías independientes en Castellón.
+- **Comment la France a frôlé le blackout le 7 décembre à cause d’une mauvaise prévision météo** — revolution-energetique.com | 2026-12-12 06:08 UTC
+  https://www.revolution-energetique.com/actus/comment-la-france-a-frole-le-blackout-le-7-decembre-a-cause-dune-mauvaise-prevision-meteo/
+  > Lundi 7 décembre, un brouillard que les modèles météo n’avaient pas vu venir a fait grimper la consommation française de plus de 7 GW au-dessus […] 
+ L’article  Comment la France a frôlé le blackout le 7 décembre à cause
 
-## 希腊（1 条）
+## 荷比卢/北欧/东欧（1 条）
 
-- **Παντούλας (GoodWe): Πολλές οι εφαρμογές των μπαταριών - Κρίσιμη η κυβερνοασφάλεια - Energypress** — news.google.com | 2026-12-11 05:28 UTC
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxOaVlOXzJhTlc2eGNoUWRvellvZlJLd0lObVFPVzRfbVhBSmdLR1NCMnR2SVQ3ZG1NV3dxRGZSeHRCTUh2SDdJU2hSQVUtQmYxbmZreDZSOTdWc3dRTmR0NkdhWGY1dllPQXFXdElmdnNYbXdrY0tOR05aZXE5cE9OSEc5WUc5cGVkLWM0c2dHSE95UnFZb2tOWTZ6dkxZbnd6MS1jMDJ5Yw?oc=5
-  > Παντούλας (GoodWe): Πολλές οι εφαρμογές των μπαταριών - Κρίσιμη η κυβερνοασφάλεια    Energypress
+- **‘Teruggave dubbele energiebelasting op thuisbatterij mag niet afhangen van je energieleverancier’ - Solar & Storage Magazine** — news.google.com | 2026-12-12 05:32 UTC
+  https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMUdWQUluZHpVbks3Z0VGNjU1Y1FaYUdxNFh5Q0Y3QU1NaGFTbk9TSV80NjNRUjd3NE1CWVlmTUR5RnIzUXB1bWRFelpNOWZ2aF9DR3JYMURKREI2Vk1yQjB5SmFnSkppeTFnaXd1dlNKUEN2eG56dDYybzlFeHhzZ0cyRjFQUEV5cjc0SmhmcXBmUHRNUTk2WndMeDVRUHlJcFNMNF9pdkE2QS1lS0NGdEE2OUs1VHh1Nlh1Y1pzUFZtVHBDeEYyYXJpOWJ6c2EwMDRNS3lKa2t0Qk01YmZNSEZn?oc=5
+  > ‘Teruggave dubbele energiebelasting op thuisbatterij mag niet afhangen van je energieleverancier’    Solar & Storage Magazine
 
-## 亚洲/东南亚（5 条）
+## 亚洲/东南亚（1 条）
 
-- **Octopus Energy Acquires Majority Stake In Flock Energy To Launch India’s Largest Consumer-Led Virtual Power Plant** — solarquarter.com | 2026-12-11 07:54 UTC
-  https://solarquarter.com/2026/12/11/octopus-energy-acquires-majority-stake-in-flock-energy-to-launch-indias-largest-consumer-led-virtual-power-plant/
-  > Octopus Energy has acquired a majority stake in India’s Flock Energy to advance smart, affordable electricity use and support renewable integration. The companies plan to launch India’s largest consumer-led virtual power
-- **LONGi to Launch Next-Generation LONGi eHome for Residential Solar and Storage in Pakistan** — energyupdate.com.pk | 2026-12-11 07:17 UTC
-  https://www.energyupdate.com.pk/longi-to-launch-next-generation-longi-ehome-for-residential-solar-and-storage-in-pakistan/
-  > LAHORE, Pakistan, 10 December 2026 — LONGi announced that it will soon launch the next generation of the LONGi eHome Residential Energy Solution in Pakistan. Featuring products and services updated in response to market 
-- **OX2 Begins Construction Of 1,100 MWh Battery Energy Storage Projects In Finland** — solarquarter.com | 2026-12-11 07:07 UTC
-  https://solarquarter.com/2026/12/11/ox2-begins-construction-of-1100-mwh-battery-energy-storage-projects-in-finland/
-  > OX2 will build Finland’s largest industrial-scale battery storage projects, totaling 275 MW/1,100 MWh, in Isojoki and Halsua alongside wind farms. Construction starts in 2027, with operations expected in 2029. Statkraft 
-- **DEWA Selects Masdar For 3,200 MW Solar And 1,600 MW BESS Project At Record-Low Tariff of 2.485 US Cents/kWh** — solarquarter.com | 2026-12-11 06:44 UTC
-  https://solarquarter.com/2026/12/11/dewa-selects-masdar-for-3200-mw-solar-and-1600-mw-bess-project-at-record-low-tariff-of-2-485-us-cents-kwh/
-  > DEWA selected Masdar as preferred bidder for the seventh phase of Dubai’s Mohammed bin Rashid Al Maktoum Solar Park, a US$2.98 billion integrated solar PV and battery storage project. Expanded to 3,200 MW solar capacity 
-- **Terra Firma And Vector Logistics Expand Solar And Battery Storage Capacity To 4.6 MW In South Africa** — solarquarter.com | 2026-12-11 05:44 UTC
-  https://solarquarter.com/2026/12/11/terra-firma-and-vector-logistics-expand-solar-and-battery-storage-capacity-to-4-6-mw-in-south-africa/
-  > Terra Firma and Vector Logistics are expanding solar and battery systems at cold-chain facilities in Cape Town and Durban, with completion expected in early 2027. The projects will raise Vector’s renewable capacity to 4.
+- **Govt Plans Tax Incentives for EVs, 3,000 Charging Stations by 2030 Under New Auto Policy** — energyupdate.com.pk | 2026-12-12 08:06 UTC
+  https://www.energyupdate.com.pk/govt-plans-tax-incentives-for-evs-3000-charging-stations-by-2030-under-new-auto-policy/
+  > ISLAMABAD: The government is planning to introduce tax incentives for electric vehicles (EVs), tighten localisation requirements for automakers and establish 3,000 EV charging stations by June 2030 under the proposed Aut
 
-## 官方 · 政策/召回（免过滤直击源）（22 条）
+## 官方 · 政策/召回（免过滤直击源）（15 条）
 
-- **EVN cập nhật quy định mới, tháo gỡ vướng mắc trong công tác đấu thầu - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 09:26 UTC
-  https://news.google.com/rss/articles/CBMitwFBVV95cUxPRVN3eVdfSzJyZDZNWkxLWnZPV1ZwdHctVlh4SS1UQWh5bk9pOEsxTm5HYl9vcGdlbko0WndWOHRPaEdMOE9NUHBoSEFXR29ZZVFWQ0VoUEktWEViSlpsazZrN1JyTnJQRFd1WUt2dG84dFI4ODgxNXZSVXluUkczaFB4OV81cWFmdllrMmdYMnBZSktrTVdxMkludk92NlZFY2J6OEJBZXU5YjQ1VmRhb2RzWnQ3SE0?oc=5
-  > EVN cập nhật quy định mới, tháo gỡ vướng mắc trong công tác đấu thầu    Tập đoàn Điện lực Việt Nam (EVN)
-- **Tổng giám đốc EVN Nguyễn Anh Tuấn kiểm tra công trường Nhà máy Nhiệt điện Quảng Trạch 1 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 07:06 UTC
-  https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTEFsbjVYRlM5bUE4UUtXcVZqRDM0QnZzUDV4eEp6MFd4Ri1xX2pCOU8zcmVZM05oN0NTd2FSbHljbHVlQnNEUXFibzNLY3Q3WjZmc19KRG1JN3Z1clhrVThDMEpIRmtiTHlBS0NrNWQzX0NyaVJRMGNYcHV0a0p0aWdSX2c1Vks5YUN0b0VyUWhna19pdjYwaDdMbWM4ekZ0NkFtX2dRT1ppWkpJcExBNDFjMEhxVFRPZktUV0JoN0EwNFFhSm14YWxjS3RmMi1xLUE?oc=5
-  > Tổng giám đốc EVN Nguyễn Anh Tuấn kiểm tra công trường Nhà máy Nhiệt điện Quảng Trạch 1    Tập đoàn Điện lực Việt Nam (EVN)
-- **47 cán bộ EVN tham gia đào tạo về bình đẳng giới trong quản trị hiện đại và chuyển đổi số - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 05:23 UTC
-  https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdVJrMVZJTmsxZVZiRUhGMklKQ3hoa0N2U3FMM2ltY05tcjMxZDYzTDNWcHhqTnFiTVZ5dzI5ajdMSDBGT1hOTjRRLXNCdnFmNzVJWmFKdWFlNnl2N2tmX2ZSRWhaSnB0MUFTUTdjcEZxY1FycDd6cTlXeFFEVG5wOVZMY0tZYWF6NUZDeXQ1ZHFoT0U0dDZFUWIwR2xjbEhibTJQT09UeE9aelZGTmZHWE15WE95bjhmZGNLQlBZV0xPLXBEYTcweFRWaTBfYnZGaXdpRlNR?oc=5
-  > 47 cán bộ EVN tham gia đào tạo về bình đẳng giới trong quản trị hiện đại và chuyển đổi số    Tập đoàn Điện lực Việt Nam (EVN)
-- **Chủ tịch Hội đồng thành viên EVN Đặng Hoàng An tiếp và làm việc với Phó Trợ lý Bộ trưởng Thương mại Hoa Kỳ - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 04:43 UTC
-  https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRV9JTGtNZVN5bkZKTnA2MFM2YWh2TkttSHRyZEdVTE5nMVNQejhmdUthYXNCNG1IU3dCWUFaQ0g0ZmU2SGp2MnplMUwyTkIzdFZDMTFEUEdKVTlyWjlyVkxCbElTSl9PYlg1RGlTakxHWnduZHRDVU9rVXJ1SWxCakg4YnRwQlNQXzUyUVFBbU9EZk9rOWxfeEdhYlI5RUx0MTg1VDJXVEdSeExvRTJLRGdzVVF3UkZ4bjJGbFgxMDhhN05TWnBvWXkzc3UyQ1liREZSZ2pqa3J6MWRjYmMyNFFHdktVRTJZOS1v?oc=5
-  > Chủ tịch Hội đồng thành viên EVN Đặng Hoàng An tiếp và làm việc với Phó Trợ lý Bộ trưởng Thương mại Hoa Kỳ    Tập đoàn Điện lực Việt Nam (EVN)
-- **Gắn biển Trạm biến áp 220kV Hải Hậu và đường dây đấu nối - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 04:24 UTC
-  https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOFVVV01aNFNzZU5VN1ZRRE9oRF9BbHB3QUxpVFA5eUNwdTJ6LWlCYjhRX3VvNDB3R3F1dXh1VV83a2JOLW1lTFlDTTJZa1RSck1GWEJkVnZDcEgtY2VqOWNHbFcxa2h3dHRPTDQ4TzI5bU9BOEN6SmtqTmRBejEySFU5ZEZIMU14WXZGWWNWVW5MNjZqSWI1NUNhUjdwdjNGT1VJMlNKNjQ?oc=5
-  > Gắn biển Trạm biến áp 220kV Hải Hậu và đường dây đấu nối    Tập đoàn Điện lực Việt Nam (EVN)
-- **Data centres to bring new power and pay their own way under NSW reforms - NSW Climate and Energy Action** — news.google.com | 2026-12-11 03:51 UTC
-  https://news.google.com/rss/articles/CBMipgFBVV95cUxQOXI2OTRta2RTMUFLN01ob2dPWGp6Qmk1SjBGWVZjOEg3cGxqMHpqOTlPVFR2M18wLWdsbnhzZzNRblM0aHZYSEF5enRvUjY3a29ReU1CTnhFWlVpM1pnSlpmOGpJeDdjenhJR2diU29Ubkd3VTRXTzN1bm0wT3J2SmNBc2I5UFFpV1lTQkhjUTlwRHgydUtpNDEtbWN3QXVfMG9FdlB3?oc=5
-  > Data centres to bring new power and pay their own way under NSW reforms    NSW Climate and Energy Action
-- **Thông tin chung về vận hành hệ thống điện Quốc gia ngày 10/12/2026 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 03:26 UTC
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxOUlZSMEIyZDVWU3N6Y2pLT0dOWTctZzczWEI3VThpZUEzVFdVMkFVYXdtaUI3ekJleE9pbnQ3d1hVRzVhRVNRZ0JSQVdVME0tZFZ3Q3JST1UtMTFSUHJIbEVxNWtvSzdVTV9Ia3VFYnh6bmgzQ21ma2EtaTFjWTBHWmdOTW9vMjJWMlF1UWgxcm41LXVydHN0Uk9aNkN2X0xLSnl4Ynk3aXRaNXdaUVpNdWRkeF9wZw?oc=5
-  > Thông tin chung về vận hành hệ thống điện Quốc gia ngày 10/12/2026    Tập đoàn Điện lực Việt Nam (EVN)
-- **EVN tập huấn, phổ biến quy chế nội bộ mới ban hành đợt 5 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 02:19 UTC
-  https://news.google.com/rss/articles/CBMipwFBVV95cUxPeDM4a3RlTWliZHhhZWdJU2hFSUw3bUM5S2llT0RaR0h5Uko2cnNxZ2J2WF96aEdLdkVzU3JBRFVQWlI0cU5yZ3pMSVU0NG0waHdUbGpOLVRkV3UxdGVxS2NIcFNpaFBFMng4WGUtTV9VcmpXYmJRSFBxa3U1dVFHNzZDQ1NwSGp2c09JalNhZFNzbXFmcmZnQ3g0blNUUjZWUXVkSFNudw?oc=5
-  > EVN tập huấn, phổ biến quy chế nội bộ mới ban hành đợt 5    Tập đoàn Điện lực Việt Nam (EVN)
-- **Record keeping and voluntary audits - Clean Energy Regulator** — news.google.com | 2026-12-11 01:43 UTC
-  https://news.google.com/rss/articles/CBMirwFBVV95cUxQaEVCYno0cmRnYWZYOUdQaTh2QnJPUlh0cVBBNE5ZdW1iUElYSDJOSno4VDYzckVfdXp2WFNhT29HSE5ieGxMSWlkLTB6NEFIMzl5UHF4Zk5qUTJjbWlxaGZQZXkxRnVDa1M2eFcyQmR4TjFkSjF5VFB0X0dKVFNxVTZtZTZZYlQwUy1HWmN2T1MwUG9zSlJQdE9mQmpYZWZHbG8wQng0akgzcU5LYzhF?oc=5
-  > Record keeping and voluntary audits    Clean Energy Regulator
-- **Sunshine Notice | December 2026 Commission Meeting - Federal Energy Regulatory Commission (.gov)** — news.google.com | 2026-12-10 22:56 UTC
-  https://news.google.com/rss/articles/CBMijwFBVV95cUxPaGh2VThxcWE2d1R4YU1DLWZtS1NGeWVUQ3JIbF9UX3UzVjNPakcwM3p4RVpVZThfQ0dzUmZDUUlaZ0x1QzhYVmh6aDYxMUVyTERMLWV6VnhIdkpFWUJJRGM4V2tTNS1VQ044Y2VjRGZYUV9BUDlJTExhSTJyVnVENjQwYXZXYWV5M3lMZERXOA?oc=5
-  > Sunshine Notice | December 2026 Commission Meeting    Federal Energy Regulatory Commission (.gov)
-- **FCC Launches Proceeding to Prepare 7 GHz Band for Auction - Federal Communications Commission (.gov)** — news.google.com | 2026-12-10 22:48 UTC
-  https://news.google.com/rss/articles/CBMihgFBVV95cUxNelNIenBDcnhpbTVXWnp5b0ZMSVc0QUJRZDh2WjhpVWM3VmRqM1lXek9ub24xS2M5S3lRTEJONHEyaVd3clRBaG1GbHBmQjZkdkZ2b1lsTUIyYmJjWGxQTU4tRlBieGtXcFNXSjJPSTF3UVhkNGZLRU03aGNkRWh3aXRkekFsZw?oc=5
-  > FCC Launches Proceeding to Prepare 7 GHz Band for Auction    Federal Communications Commission (.gov)
-- **Sustainable changes to provide ongoing support for Labor's successful Cheaper Home Batteries - DCCEEW** — news.google.com | 2026-12-10 22:36 UTC
-  https://news.google.com/rss/articles/CBMi0gFBVV95cUxNeWFPZG5paDNucWlzVXEtcGk4MDZRWjJkM2xvYXU5bEVKamFjVzFhanc0c2tlekh2eHZrQnM5TEZHOVFLWWoxcTVLZGhlLUhsZ3VrbHhoV0RpZ2R0Z3REeHRqNkQxUjhseVdhUmtyZ2dYSnpqazIwWFVOa0FLd3VDU0NaWUNrM3FlX216eGhJeDRrbUgyYl9SV3Y0dUZwbjhYZWhqR0d0dk42U01DNzF3azVnTWJSQmNZMXJ1amJVNklubFpDU1lBZkw1SVB5dEtMUkE?oc=5
-  > Sustainable changes to provide ongoing support for Labor's successful Cheaper Home Batteries    DCCEEW
-- **FCC To Hold Open Commission Meeting Thursday, December 17, 2026 - Federal Communications Commission (.gov)** — news.google.com | 2026-12-10 22:34 UTC
-  https://news.google.com/rss/articles/CBMikAFBVV95cUxNdzR5ekhEVGVtVEFZZnkzellMSnU0Y3JDYTQwQ3lheHFPc1pDUldQMnV5eU1NYUFGeFBCNUxDVUFFUC1Wc1B6NkpScnk0bFoyOVVpMF9iQVN5dE84MDZleU9CN3BlNWtFWUdsTzFqdUcxS1RtQ1ZnM3ZjQ1B3QUVpOFVJUHRSMExUWHltTjRfekQ?oc=5
-  > FCC To Hold Open Commission Meeting Thursday, December 17, 2026    Federal Communications Commission (.gov)
-- **Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) - Federal Energy Regulatory Commission (.gov)** — news.google.com | 2026-12-10 18:46 UTC
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxQRmlyVmVRZEpxVUpLSzNPclpnTU1fVGNrZnQtY29wMThsSjc4WUZwcHRsSGRYalJmY0k1Ni1tdTVLT0cyb24zNFdYOEg2UGh5NjI4STBiWk1nVjdzNFNZaHNDMlRUOHFBY1pad2RTXy1nblp3bDBlN0N1QUdWaE0xNHVNTzBlUkUzNld2Ug?oc=5
-  > Bipartisan American Affordability and Jobs Act of 2026 (BAAJA)    Federal Energy Regulatory Commission (.gov)
-- **EEG und Netzpaket im Bundestag verabschiedet** — solarwirtschaft.de | 2026-12-10 13:25 UTC
-  https://www.solarwirtschaft.de/2026/12/10/eeg-und-netzpaket-im-bundestag-verabschiedet-2/
-  > Carsten Körnig, Hauptgeschäftsführer des Bundesverbandes Solar- & Batteriewirtschaft (BSB), erklärt zur heutigen Verabschiedung von EEG und Netzpaket durch den Bundestag: 
-The post  EEG und Netzpaket im Bundestag verabsc
-- **Các nguồn điện và công nghệ năng lượng ưu tiên đầu tư thay thế, bổ sung giai đoạn 2026 - 2030 - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-10 12:11 UTC
-  https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRWpEUnBubk9neW0zRkFqaHJsYU5Wekp1QTd2RlAzSzkzUmVDR1RMMTlBZnJ3ZHJ0eXlFWWpSSGpZaS1ldFdteWZScjJoeUN2Y3dSVEJpVEt6X3FwcXAzVWJpdjZFNDNHVGZnVlR6VDRFMUdGVGJxNUFqRTZxWVRsRVhrR1RaelowUE1UdnRqVlNZT2QxeU10bm9laF9PNllobUw5ZkJRYldFRzBjRVlmRkNBZV80ZUJXVTV0eDFMWUp0NGxvNldTaDh5UmROcUJzQXJFLWZn?oc=5
-  > Các nguồn điện và công nghệ năng lượng ưu tiên đầu tư thay thế, bổ sung giai đoạn 2026 - 2030    Tập đoàn Điện lực Việt Nam (EVN)
-- **Energy Resilience Strategy** — gov.uk | 2026-12-10 12:00 UTC
-  https://www.gov.uk/government/publications/energy-resilience-strategy
-  > The government’s long-term plan to anticipate, prevent and recover from disruptions, building a more resilient energy system.
-- **EVN ghi dấu ấn tại giải thưởng báo chí truyên truyền về sử dụng năng lượng tiết kiệm và hiệu quả - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-10 11:30 UTC
-  https://news.google.com/rss/articles/CBMi5gFBVV95cUxNbEJEU3ZIYkJ2M3kwbGZTZDlyU2g5TWo3YmFlbUEtX2UtQ0FTS05fTngxdUFCU2czU1hCV0hYWFRYZDJvM0hNTXhGMVhZSi1zVGI1OG9tM3lYaWRNeTgwTEkxME9jaVBkTXI2S3M1dENvenRHSTFsbU1uTU1oQjBWaVRoU0dkUld2Wi02bjJxXy1GZjlyTTJ6azdNQ3BYRGFsVGliUzgtMENabG1xbTR3SEJnajdQR0NNaC1QbXZ3WVI2TlJqeDVrZ3c3dThDc19lX2swUW5UMGotX3NoZ01HLUQzZ2ZzUQ?oc=5
-  > EVN ghi dấu ấn tại giải thưởng báo chí truyên truyền về sử dụng năng lượng tiết kiệm và hiệu quả    Tập đoàn Điện lực Việt Nam (EVN)
-- **Thư khen của Tổng giám đốc EVN gửi anh Trần Ngọc Khởi – nhân viên Điện lực Đức Cơ - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-10 11:22 UTC
-  https://news.google.com/rss/articles/CBMiygFBVV95cUxQcVpieEVIZllUT2FMYWdmdl9wR0FGZlMybm95by1KSjRkZnhvdkZ2OXZmV1QxMUpBb2xfQ0VTMGlLQUZQMjZBZlhQV3dTTkRfN21NYzdNdmdJSzVsWUZoamE3a2xhU3MwWFIyMVpfSFdJNGdhbWJJRjdPUngxdGt5MllvT0RRYkJrVWMyYkh0bnZSaEJxTmYtNVNnVHMxOEZGTXVhTGZrdms2UVY5eF9veHFJR00zNy1jZGJ6SEV4Y25XRWJxZlFLMHNR?oc=5
-  > Thư khen của Tổng giám đốc EVN gửi anh Trần Ngọc Khởi – nhân viên Điện lực Đức Cơ    Tập đoàn Điện lực Việt Nam (EVN)
-- **The North Seas Energy Cooperation advance on regional offshore wind deployment - Energy** — news.google.com | 2026-12-10 11:10 UTC
-  https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzJmOXRPZVZ0UkVTNHJONXhCQVlCSS1EcEhUUnpKOFNCRzJHTXVvM2NubHBibUUtWUZRX2pJUTdfOVl6ZmM0ckxBR1lEZnZPR2NKNmgxb0M2bUhkNVQ2OGpTMDRrbUdkRmM3b3BFODdMLXQ5WTE0a2N0QXBFeEx3UEJTSzFWejRpazNIbVpHSy1MWTM2d3JFc2c0amRvZ0ZiZXRBM3JYd1MzTEhTbEEzaVhUSjNIa2pnWmc?oc=5
-  > The North Seas Energy Cooperation advance on regional offshore wind deployment    Energy
-- **Nhân viên Điện lực Đức Cơ sơ cứu kịp thời cho cháu bé bị sốt cao co giật - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-10 10:31 UTC
-  https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZDZFZkZ5X1N4ZDFxbTBXejRlVkNNWDEyUEViakotZUJqaVpMZ19tcFh0ejJuMFBySkhvSFJSai03am1xSXB6endQQzlQUlpOYnF1VmwxZmR5TU5VcHZ4OUhKVGVvSnlUeU03Mk5JeFhma1diaWpSamhXTVFEU2hmMTR1czhmWTJkVkVwQ2MyU3JQM0hveWlDVzBvUFRQNERRYVNSMWRiWWliejJRNy1pQURvTUkxOFN3a04zaVY2MFQ?oc=5
-  > Nhân viên Điện lực Đức Cơ sơ cứu kịp thời cho cháu bé bị sốt cao co giật    Tập đoàn Điện lực Việt Nam (EVN)
-- **DESNZ monitoring and evaluation framework** — gov.uk | 2026-12-10 10:14 UTC
-  https://www.gov.uk/government/publications/desnz-monitoring-and-evaluation-framework
-  > The framework sets out the department's approach to robust and proportionate monitoring and evaluation that informs strategic decisions and delivery.
+- **Công ty Điện lực Huế tổ chức Lễ kỷ niệm 50 năm Ngày thành lập - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-12 09:29 UTC
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxPMzZvMEliaU1zLUczTTJ6WmVXRTc2YVQwTlVIcEk3dXV6MWdINTFfbm03cGktZ0JxTDRTUUdqTzJ0NExINGJuelNMdUEzVTR1TGxHNXJ2OGphSEQ3ZldvV1hCV1p4Q003TUxKNWZOLW83VmI1VUQwT1kza0o0UVVqc09xYVBTdzBXTU5JSTZDWHdwcVlES1hOZk84bGI3SGpMdVdiMkdRVnhzMDBPN2xGWQ?oc=5
+  > Công ty Điện lực Huế tổ chức Lễ kỷ niệm 50 năm Ngày thành lập    Tập đoàn Điện lực Việt Nam (EVN)
+- **Người EVN hiến máu tình nguyện: Cho đi và kết nối - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-12 08:43 UTC
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxPTlRaT1VSREtURlhrOXQyTXBEa2RUMnBMejJhVURGM1JxWWtKbzNTQTBMSFJORkFsMEtDRS1CLVNJd0xVMUZGdU9LeW5jbTltRFoxOVFnbFBEUFRqRDBjbTNzaTBiOTJlQm1PbllOdFIzTk5XbEplMWxpRHk0ZWxIUTBFTjZqT3NEUlJNeHZNa3ladjVwUWc4N1UwLUo5alk?oc=5
+  > Người EVN hiến máu tình nguyện: Cho đi và kết nối    Tập đoàn Điện lực Việt Nam (EVN)
+- **Estensione della regolazione in materia di certificazione e separazione contabile al settore dell’idrogeno. Orientamenti dell'Autorità - Arera** — news.google.com | 2026-12-11 22:59 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTFBWRzR6MlpDNnRQT2xVZVlLSC1PTURPNDhpZkNhMHh6UklEbnRqeklKU0pjYWJZWGtYbHBEWFdUQlkzUnd4ekg2XzRQaGVqRTZ6aDkxOHZlU0g2QTZobUtGQ3FDdVd1OFRJN2ctNWp3?oc=5
+  > Estensione della regolazione in materia di certificazione e separazione contabile al settore dell’idrogeno. Orientamenti dell'Autorità    Arera
+- **FCC Announces Comment Due Dates for Eliminating Accessibility Barriers Rulemakin - Federal Communications Commission (.gov)** — news.google.com | 2026-12-11 21:05 UTC
+  https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ0gydTlxbEpoaUFlNmkzZ1hkYWh4QkhRMVZ1MTlXYmtNRXJOUFRWVWYxM1hIbVpnUG4xcUI1aTZ3WFJLSDVNcHU2RmVpSlJqbDlhTlRUZEtWY2lYX3IwUVNieXpnaG8yckp3YUlXaG1XcEYtTVVEMU5XNHE4dGd6Qm9sc2gydF9aUmlUWjNXblZzcHh0SEFwazlmOWkzSGc2cHlUdGg2OFpCODZNdlljQ1lfNi1vb0xidDdMT2NFWk5TMU4x?oc=5
+  > FCC Announces Comment Due Dates for Eliminating Accessibility Barriers Rulemakin    Federal Communications Commission (.gov)
+- **Determinazione delle premialità relative al meccanismo di incentivazione correlata ai benefici degli interventi sulle reti di distribuzione dell’energia elettrica, per gli interventi completati al 31 dicembre 2025 - Arera** — news.google.com | 2026-12-11 16:31 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE1pMzY1Qk9JT0I3TFFhRDNYY1VER2xFc1hHb3oyUmNMU1dZS3lraUNuMmlzU0VXWWsyVDdHMXJhRmd2UkZPWVBMTkoyWlNnTlRuS2xZdmFnZHY3a29LaUlNcHlROUY1RFF5S1ZZaV9R?oc=5
+  > Determinazione delle premialità relative al meccanismo di incentivazione correlata ai benefici degli interventi sulle reti di distribuzione dell’energia elettrica, per gli interventi completati al 31 dicembre 2025    Are
+- **Osservazioni riguardanti il valore di rimborso da riconoscere agli Enti locali per le porzioni di rete di distribuzione del gas naturale di loro proprietà, per i comuni dell’Atem Vicenza 4 – Valli dell’Agno e del Chiampo - Arera** — news.google.com | 2026-12-11 16:31 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTFA1NkUtT05kT1ZIdXcxckdqdmU0OHNoVEZBM3BySkNEZ0doRHJqZXI0dWFwWVRfNG9ZTXhkclNVTG5zbE5Sb0x6aHNqYjVzMXYtU0VTeHhqdEpDMERlTXpJOUZib29adkMwTnh0VTFR?oc=5
+  > Osservazioni riguardanti il valore di rimborso da riconoscere agli Enti locali per le porzioni di rete di distribuzione del gas naturale di loro proprietà, per i comuni dell’Atem Vicenza 4 – Valli dell’Agno e del Chiampo
+- **Prime valutazioni e richiesta di integrazioni sugli scenari dei piani di sviluppo 2027 delle reti energetiche - Arera** — news.google.com | 2026-12-11 16:31 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE1ycUJkblBVVkxLX3B0OU9jOHp4MFRvN1E0Q19pdUhMQUQwdTRsT0RqYkVSWXZvWFpNektYQzhzUVQ3TVdFb25JcjV1R3VRT0ZhQmc5SU5Mc21zMXZQbkYyNkk3eE9KSVItMURwQWtn?oc=5
+  > Prime valutazioni e richiesta di integrazioni sugli scenari dei piani di sviluppo 2027 delle reti energetiche    Arera
+- **Điện mặt trời mái nhà bán điện dư: Chủ đầu tư cần lưu ý gì về kết nối giám sát, điều khiển và nghiệm thu? - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 14:35 UTC
+  https://news.google.com/rss/articles/CBMi5gFBVV95cUxQdW5RUWdCU2JNWFRCSV9YZEhOX3hmQ0ViVFFhTGFZVzhOdnRIUllaUkNYck9BS1NDMlowXzdfQnliNllQM3NrcFE2R25HRjB2bEdQODBjZWIzdHpicy1zUE1aLVBpUTEyMEVQRlNlbW1naFJwWThoZE1NMG1kUjFYemVkdVdHZnBvbnJTTE5lcFBhSjRTZ1BIUkRpNXRRZzl3Z0ZpdGs1WGY3bWJJdVdVRjRPUlhZdUc4d0syRExQeUg4U2FiWmdpNkl3eXJDdW41bGVZTnVWbnE0dzI5T2M5Y2tXQU5RUQ?oc=5
+  > Điện mặt trời mái nhà bán điện dư: Chủ đầu tư cần lưu ý gì về kết nối giám sát, điều khiển và nghiệm thu?    Tập đoàn Điện lực Việt Nam (EVN)
+- **Individuazione del mix teorico di acquisto per la definizione del costo di riferimento dell’energia elettrica ai fini, del calcolo dei conguagli dell’annualità 2029, secondo quanto previsto dal metodo tariffario idrico MTI-4 - Arera** — news.google.com | 2026-12-11 14:10 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTFBCMEhBYXlTQlROU2NHaUNaUkg4UzJZVjNQX1YtMDJtbE5FaXpoWUxXdHI1RGRpX2lSWTdzM0FodzQzVHBNX1hXU1ZaS0xTYjA1cG9UWWNoRjhrSUoxRUd2OWtQdWU4TXVWT2VXa2lR?oc=5
+  > Individuazione del mix teorico di acquisto per la definizione del costo di riferimento dell’energia elettrica ai fini, del calcolo dei conguagli dell’annualità 2029, secondo quanto previsto dal metodo tariffario idrico M
+- **Disposizioni in merito alla messa a disposizione dei dati anagrafici, storici e funzionali nell’ambito del nuovo processo di cambio fornitore nel settore elettrico - Arera** — news.google.com | 2026-12-11 14:05 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE1XOVZaUi1kYi0ycjJWblNaMU9jNDJoclF2SHJJQ0V3VHpYUXhBRnVNUHlhSzVWN1dua25nbE11TXJqUmt6LTdFTjNYVGRoWi1NMS1kOV9DVjA0QkZUZUp4TWh4VjNqVnJMaU5STjJn?oc=5
+  > Disposizioni in merito alla messa a disposizione dei dati anagrafici, storici e funzionali nell’ambito del nuovo processo di cambio fornitore nel settore elettrico    Arera
+- **Erogazione del servizio di dispacciamento nei sistemi elettrici isolati - Arera** — news.google.com | 2026-12-11 14:00 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE1ZS1I2QkdWZGtHbTIxcF8yR0x3MWszTHFha1QzYlVsR3F6MFk4T0xXd3pHOXdwWGk1bWZhbFFYR0FLWXRaUmpLTlJrY3RwaExWbnl5T3hXMGYxS2hFcTNFM092a2pNdmhCd2tOZlBn?oc=5
+  > Erogazione del servizio di dispacciamento nei sistemi elettrici isolati    Arera
+- **Appello della sentenza del TAR Lombardia, Sezione Quinta, 20 novembre 2026, n. 5264, di annullamento della deliberazione dell'Autorità 39/2023/S/gas - Arera** — news.google.com | 2026-12-11 13:55 UTC
+  https://news.google.com/rss/articles/CBMibkFVX3lxTE9BQTR0cWJXNU1GWUdyVC1xcnNTd0JaRjhuN2RmamVtdVVaODVqZ2xsZHB1Y0tucUY1cUFaRXVuem9CZnAtbnM0RGlMYjJUYzg0N0JmNFZkR1FIb2p2MGxFQThVZXFiWTJsRDVOR093?oc=5
+  > Appello della sentenza del TAR Lombardia, Sezione Quinta, 20 novembre 2026, n. 5264, di annullamento della deliberazione dell'Autorità 39/2023/S/gas    Arera
+- **Công ty Thủy điện Hòa Bình: 47 đơn vị máu hưởng ứng Tuần lễ hồng EVN - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 10:58 UTC
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxOcEZOeG5CUWszNUNuanN1bk9sU1pKTlB5eXlERF91WlZicUdDdGlvUktXLXpqY25OY2VxQ0dvUm9BcDJlcDJYblV0UEhjcFV2eGJKTE0zOEF1SkZhQUtkaFpVMEk4Y25tV0RpRGZGU1ZLOTR6XzMzellFYTdpU2FDcThCbWZWWXNIbzdTcG5icVljbUZNU0tHc3Z3alEwLTBOZFhtUnJHZ0hPVzhQTm1zc2F3cjFZVW9XaGc?oc=5
+  > Công ty Thủy điện Hòa Bình: 47 đơn vị máu hưởng ứng Tuần lễ hồng EVN    Tập đoàn Điện lực Việt Nam (EVN)
+- **Tuần lễ hồng EVN lần thứ XII: 119 đơn vị máu được tiếp nhận tại Sơn La - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 10:38 UTC
+  https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW05SzBXYzVkYWp2a0EtZUhWWGEtdzZkdlZ5VTVEV3VqQzNaa2x2VmRkMElBa0wtNGxpWjdhUm9DQmxoQWFneWZIMzA5UnhlWXl4R1E3M1laMXh1S3JyN1U4NEVUVnhIeUhSMERDYmJzcThFeDY4MjVhbWdfeUJsSXY2aFloWUpYRUJXOHlpa1Z0NkRXWHpLZ3Zob2Y1cDBYek1Pcy0xazBhbnpPOFB0UTg1NlIyQWtqRGRoTA?oc=5
+  > Tuần lễ hồng EVN lần thứ XII: 119 đơn vị máu được tiếp nhận tại Sơn La    Tập đoàn Điện lực Việt Nam (EVN)
+- **EVNSPC tri ân khách hàng tại 8 tỉnh thành khu vực phía Nam - Tập đoàn Điện lực Việt Nam (EVN)** — news.google.com | 2026-12-11 10:24 UTC
+  https://news.google.com/rss/articles/CBMirgFBVV95cUxQaXNfM2w4MXJWeFQ4MmZSWjZUZEJBODd2THpjLWVDbVhSV1pUXzVvdnJ6aDhNZXJ6Smk5bE54YlQ3WEt1WWIwdUpKTUVLNmRXRWxLVktsNmRVTnpCeXVPdm1QaHZjTHRTZzZhV191WUVSM1NjZTcxUlh0ODZGTWNjd1NfMTd6dWEzdnA0VUFBalo0Wk5feFlzejF0S250QkVrZ3QxdWRqYnJZTjYxWWc?oc=5
+  > EVNSPC tri ân khách hàng tại 8 tỉnh thành khu vực phía Nam    Tập đoàn Điện lực Việt Nam (EVN)
 
 ## Google Alerts · 品类词（60 条）
 
-- **1. Solarstrom im Hühnerauslauf: Das bedeutet das neue  EEG  für Geflügelhalter** — google.com | 2026-12-11 10:35 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.gefluegelnews.de/article/1-solarstrom-im-huhnerauslauf-das-bedeutet-das-neue-eeg-fur-geflugelhalter&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0rCkZ0IiAjFT8qS5grzr-q
-  > Der Bundestag hat das Erneuerbare-Energien-Gesetz ( EEG ) 2027 und das Netzpaket verabschiedet. ...  Photovoltaik  auf dem Stalldach:  Vergütung  für kleine ...
-- **EQS-News: PNE begrüßt die Verabschiedung der  EEG -Novelle und des ... - Börse Frankfurt** — google.com | 2026-12-11 09:12 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://live.deutsche-boerse.com/nachrichten/EQS-News-PNE-begruesst-die-Verabschiedung-der-EEG-Novelle-und-des-Netzpakets-und-fordert-schnelle-Umsetzung-0b5a1e00-e169-4fb8-8842-8bcbf7a1b30b&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2EJmTkFyT-rt8TFv11HPZd
-  > Nur dann können wir weiterhin in die Entwicklung neuer Windenergie-,  Photovoltaik - und Speicherprojekte investieren und unseren Beitrag zu einer ...
-- **Taskforce mit neuem Positionspapier zur Energiewende im Gebäude | ZDH** — google.com | 2026-12-11 09:03 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.zdh.de/themen-und-positionen/klimahandwerk/taskforce-gebaeudetechnik/taskforce-mit-neuem-positionspapier-zur-energiewende-im-gebaeude/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2IGei1MijcWO4RUnRNZ0re
-  > Die Taskforce Gebäudetechnik benennt in einem neuen Positionspapier den Handlungsbedarf bei  Förderung , Energieberatung,  Photovoltaik , ...
-- **DGS-News vom 11. Dezember 2026:  EEG  2027, Wärmewende,  Photovoltaik  und Energiemarkt** — google.com | 2026-12-11 08:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://w3.windmesse.de/windenergie/news/50082-eeg-2027-photovoltaik-warmewende-energiemarkt-co-speicherung&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw3omrkdM4P7XNT3OBUkBq7D
-  > Die DGS-News vom 11. Dezember 2026 informieren über den Bundestagsbeschluss zum  EEG  2027, Wärmepumpen und Nahwärmenetze,  Photovoltaik  im Schatten, ...
-- **"Mit dem Erhalt der  Einspeisevergütung  wird eine Chance vertan" - klimareporter°** — google.com | 2026-12-11 08:21 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://klimareporter.de/strom/mit-dem-erhalt-der-einspeiseverguetung-wird-eine-chance-vertan&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2rj05sTdhqO4AUiGZNvDub
-  > Über die Effizienz einer  Solaranlage  entscheidet heutzutage die Eigenverbrauchsquote – die  Einspeisevergütung  trägt nur einen kleinen Teil zur ...
-- **প্রধানমন্ত্রীকে অনুসরণ করে নিজের বাড়িতে সৌরবিদ্যুৎ স্থাপন করেছি: বিদ্যুৎমন্ত্রী - YouTube** — google.com | 2026-12-11 08:12 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DeE_VhZ_NfuY&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1oyaXiGFhh4YtP0ocSKRzz
-  > ...  Rooftop Solar  | Somoy TV About Somoy TV Somoy TV is a privately owned and one of the most popular news and current affairs ...
-- **EEG  2027: Bündnis kritisiert Einspeisegrenze für Dach-PV - Solarserver** — google.com | 2026-12-11 07:35 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.solarserver.de/2026/12/11/eeg-2027-kritik-an-einspeisegrenze-fuer-dachanlagen/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0SwXdiMOvNdT9NGpNHucpe
-  > EEG  2027: Bündnis kritisiert Einspeisegrenze für Dach-PV. 11.12.2026 / Solarserver / Bürgerenergie /  EEG  /  Photovoltaik  / Windenergie. Eine junge ...
-- **Austria shifts renewable energy subsidies toward battery storage - pv magazine Global** — google.com | 2026-12-11 07:31 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine.com/2026/12/11/austria-shifts-renewable-energy-subsidies-toward-battery-storage/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0g591XQOh7GxcM7OvcMBr4
-  > If you want to cooperate with us and would like to reuse some of our content, please contact: editors@pv-magazine.com. More about.  Energy Storage  ...
-- **The six things you need to know about the government's budget cuts - ABC News** — google.com | 2026-12-11 06:58 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-11/myefo-mid-year-budget-federal-government-jim-chalmers-ndis/107488432&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1y45WAbYB9NBJgFmOde3a2
-  > The government's mid-year budget update has landed, with cuts to the NDIS,  home battery subsidy  and public service spending among the big headlines.
-- **Luck has run out: Chalmers urged to find more money after budget reset** — google.com | 2026-12-11 06:50 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.smh.com.au/politics/federal/ndis-infrastructure-axed-in-13b-savings-blitz-as-deficits-swell-and-spending-climbs-20261211-p61lkl.html&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3_i7d9-ZAjZ6Sn0dzYYejR
-  > The savings rely largely on deferring spending, reining in further blowouts in the NDIS and a  home battery subsidy  ...  policy  was not currently being ...
-- **DEWA Selects Masdar For 3,200 MW Solar And 1,600 MW BESS Project At Record ... - SolarQuarter** — google.com | 2026-12-11 06:45 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://solarquarter.com/2026/12/11/dewa-selects-masdar-for-3200-mw-solar-and-1600-mw-bess-project-at-record-low-tariff-of-2-485-us-cents-kwh/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Ypoi3uexhhVulNlYajgBb
-  > ...  Tariff  of 2.485 US Cents/kWh ... The seventh phase is one of the world's largest integrated solar photovoltaic (PV) and  battery energy storage  system ( ...
-- **Terra Firma and Vector Logistics expand solar PV and  battery  storage programme to Cape ...** — google.com | 2026-12-11 06:06 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.greenbuildingafrica.co.za/terra-firma-and-vector-logistics-expand-solar-pv-and-battery-storage-programme-to-cape-town-and-durban-depots/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3w8bqByOp_grC3mJgHYttQ
-  > Steep electricity  tariff  increases have made it essential for operators to manage their power supply and related costs more strategically. For ...
-- **US Solar Capacity Surpasses 300 GW with 10.4 GW Added in Q3 2026 - Mercom India** — google.com | 2026-12-11 06:02 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.mercomindia.com/us-solar-capacity-surpasses-300-gw-with-10-4-gw-added-in-q3-2026&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1T6CKqMi-56x84z5l2FIgU
-  > BESCOM Declares Winners of 500 MW  Distributed Solar  Projects Auction ... Maharashtra Industrial Unit Cuts Power Costs with  Rooftop Solar  and Storage.
-- **Rooftop Solar  Reaches 720,000 Households Under PM Surya Ghar - Construction World** — google.com | 2026-12-11 06:00 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/rooftop-solar-reaches-720000-households-under-pm-surya-ghar/101864&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2-gHvWuSbiiDDsSKOfKAZ7
-  > Rooftop solar  systems have been installed at 720,000 households across India under the PM Surya Ghar Muft Bijli Yojana, Union Minister for New and ...
-- **ANALYSIS |  Rooftop solar  gains ground, but metros split on letting households sell power back** — google.com | 2026-12-11 05:56 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://insidepolitic.co.za/analysis-rooftop-solar-gains-ground-but-metros-split-on-letting-households-sell-power-back-2/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1Nkkd3hXG27-kYigO8yvLw
-  > South Africa's metros are embracing  rooftop solar , but where you live could determine whether your excess electricity becomes  bill  credits, cash, or ...
-- **Costco's $489M  tariff  refunds go to lower prices, not checks - Nacionale** — google.com | 2026-12-11 05:53 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.nacionale.com/en/articles/will-costco-members-get-tariff-refunds-lower-prices-not-checks-q1-2027&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2q4St1SouCFbzx_o7y0_Ps
-  > Costco won't mail members  tariff  refund checks. It says most of its $489 million in IEEPA refunds will fund lower prices through February.
-- **Proposal to Help Bahrainis Install  Rooftop Solar  Panels - News of Bahrain** — google.com | 2026-12-11 05:53 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.newsofbahrain.com/en/article/proposal-to-help-bahrainis-install-rooftop-solar-panels&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1O9S7qGA_43CiLLxKauCS0
-  > Households and businesses can already generate their own electricity under the  net metering  scheme, feeding surplus power into the national grid to ...
-- **Energy ministers back rollout of plug-in  solar  and batteries in Australia "as soon as possible"** — google.com | 2026-12-11 05:26 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://reneweconomy.com.au/energy-ministers-back-rollout-of-plug-in-solar-and-batteries-in-australia-as-soon-as-possible/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Tdr6FyShU-EhdJZ76N2cl
-  > The announcement came on the same day as the federal government announced that the  home  battery  rebate  scheme would be shortened and tightened, and ...
-- **Is the  home  battery  rebate  ending? It is cut from March 2027 and closes at the start of 2030** — google.com | 2026-12-11 05:09 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.nacionale.com/en/articles/is-home-battery-rebate-ending-cheaper-home-batteries-cut-myefo-march-2027-how-much&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3POjw0_aH-LYN_VU4ro9eu
-  > The mid-year budget update takes $3.2 billion out of the Cheaper  Home  Batteries program. Bigger batteries lose the most, and the scheme now ends a ...
-- **Battery subsidies have been slashed. Here's how much you'll lose - AFR** — google.com | 2026-12-11 05:01 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.afr.com/policy/energy-and-climate/battery-subsidies-have-been-slashed-here-s-how-much-you-ll-lose-20261211-p61lmv&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw26ywvIbOkpE0K9yTE05tkv
-  > ...  Policy  · Energy & Climate ·  Home battery . Print article. Battery subsidies ...  subsidy  program. Energy Minister Chris Bowen unveiled new rules on ...
-- **Nepal Invites Applications For 50–500 kW  Solar  Rooftop and Battery Storage Projects With ...** — google.com | 2026-12-11 04:59 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://solarquarter.com/2026/12/11/nepal-invites-applications-for-50-500-kw-solar-rooftop-and-battery-storage-projects-with-50-subsidy/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3nkh4qPjzM7Z0F8WNAI7sB
-  > ...  solar  photovoltaic (PV) systems integrated with Battery  Energy Storage  Systems (BESS) for commercial and industrial (C&I) entities. The initiative ...
-- **Sunny days propel  rooftop solar  to fresh generation records in Australia's biggest state grid** — google.com | 2026-12-11 04:55 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://reneweconomy.com.au/sunny-days-propel-rooftop-solar-to-fresh-generation-records-in-australias-biggest-state-grid/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2OKdPYMOYVmaiQ7wO1wLcp
-  > At about 12.30pm,  rooftop solar  was supplying 44.8% of NSW's demand ... Get up to a 40c/kWh* Feed-in  Tariff . between 5:30pm-9:30pm EVERY DAY ...
-- **Trump's  Solar  Tariffs Are Here. 7 Ways to Keep a Rooftop System From Costing More** — google.com | 2026-12-11 04:51 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.moneytalksnews.com/trumps-solar-tariffs-are-here-ways-to-keep-a-rooftop-system-from-costing-more/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3vAyor7zPog-X4f1EZtO1W
-  > The 2025 budget law signed by President Donald Trump ended the 30% federal  tax credit  for homeowners, which the IRS says is not available for systems ...
-- **Federal Government Sets Aside $7 Billion for Snowy Hydro 2.0 in Mid-Year Budget Update** — google.com | 2026-12-11 04:49 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://wisevoter.com/world/au/2026/12/11/federal-government-snowy-hydro-funding-myefo&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2gBfbenJ1Ap33G8ubm-uOe
-  > The government cut $3.2 billion from the Cheaper  Home Battery  scheme  subsidy  and ended the Port Augusta solar thermal project to help fund the ...
-- **Labor Cuts  Home Battery  Rebate Budget by 3.2 Billion Dollars - Suaralandak.co.id** — google.com | 2026-12-11 04:31 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.suaralandak.co.id/en/labor-cuts-home-battery-rebate&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0qybVtpkvmZIF9U4HRxEsq
-  > According to the government, the revised  policy  will better align with its original intent. ...  home battery  industry in Australia, and Australian ...
-- **Bruce County residents oppose  battery  storage project - CTV News** — google.com | 2026-12-11 04:27 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/london/video/2026/12/10/bruce-county-residents-oppose-battery-storage-project/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw07hE7KzeWCDEGaXGnFzrzH
-  > ...  Trade War  · Download Our App. Show Atlantic sub sections. Atlantic. Atlantic ...  tariff  threat. 07:00 · December 10, 2026 at 5:28p.m. EST. Ontario ...
-- **Myefo was never going to break Australia's cost-of-living crisis – but does that mean Jim ...** — google.com | 2026-12-11 04:06 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.theguardian.com/australia-news/2026/dec/11/myefo-inflation-jim-chalmers-mid-year-budget-cost-of-living-australia&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1Y3hSANnT4TcEJfza7a5nZ
-  > “The most positive message I can come up with: at least fiscal  policy  is no longer making the situation worse,” he says. ...  home battery subsidy  ...
-- **Australia Cuts  Home Battery  Subsidies From April 2027 - Suaralandak.co.id** — google.com | 2026-12-11 03:49 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.suaralandak.co.id/en/australia-cuts-battery-subsidies&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Dpxw3O9Xr7UmqdWH6nyz0
-  > He pointed to Australia's rapid deployment of  residential energy storage  compared with international markets. "The speed and scale of battery ...
-- **SMM PV Flash | Indonesia Plans to Allow Year-Round Applications for  Rooftop Solar  Projects** — google.com | 2026-12-11 03:32 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://news.metal.com/newscontent/WFSX55ZNERXY6V4WSP6E7Y4OYFM6XQ5HTBZS3BY-smm-pv-flash-indonesia-plans-to-allow-year-round-applications-for-rooftop-solar-projects&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2VDd1z2F4W_IorFc5TNZuW
-  > ...  rooftop solar  installations, supporting the development of Indonesia's  distributed solar  market. Data Source Statement: Except for publicly ...
-- **The  home battery  rebate is being cut. Here's what you need to know - Finder** — google.com | 2026-12-11 03:17 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.finder.com.au/news/federal-home-battery-rebate-cut-budget-update&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1RRyzqR5PfmcQxGa-jmOM0
-  > The  home battery  rebate scheme is set to become less generous, with the government announcing major changes in its mid-year budget update.
-- **Climate First Bank Surpasses $500 Million in  Residential Solar  Installations Financed ...** — google.com | 2026-12-11 03:04 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.finanznachrichten.de/nachrichten-2026-12/70359013-climate-first-bank-surpasses-dollar-500-million-in-residential-solar-installations-financed-continuing-torrid-expansion-as-fastest-growing-new-bank-in-the-200.htm&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2jRLKOg2nTWBgPESfEvp__
-  > Residential Solar  Installations Spike Nearly 40% over 2024Climate First Bank Founder: "Our growth is common sense: with homeowners facing ...
-- **Home battery  rebate slashed by $3.2 billion as Labor returns focus to smaller systems** — google.com | 2026-12-11 02:55 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://reneweconomy.com.au/home-battery-rebate-slashed-by-3-2-billion-as-labor-returns-focus-to-smaller-systems/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3CyHly8aDZqYJlX8u3wlT3
-  > Home battery  rebate slashed by $3.2 billion as Labor returns focus to smaller systems ...  policy  with its “original intent.” Among the key ...
-- **Project delays anchor Budget savings ... but not everyone happy - Australian Conveyancer** — google.com | 2026-12-11 02:49 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.australianconveyancer.com.au/article/projevt-delays-anchor-multi-billion-dollar-budget-cuts/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1X9hlrQTWCRWmbUrzNHvNm
-  > The update promises net savings of $13.2 billion over five years, with NDIS price caps frozen and  home battery  subsidies scaled back to tackle ...
-- **Budget in decline despite major cuts to NDIS,  home battery  scheme and public service** — google.com | 2026-12-11 02:34 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://7news.com.au/politics/budget-bottom-line-improves-treasurer-outlines-major-cuts-to-ndis-home-battery-scheme-and-public-service-c-23283660&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2UQmnZm00OMunXeMHHfkxG
-  > Home battery  subsidies get $3.2 billion haircut. The Cheaper Home Batteries program has been wildly popular with Australians, but will be cut by ...
-- **Nationalrat: Grünes Licht für Strompreiskrisenmechanismus, Industriestrom und ...** — google.com | 2026-12-11 02:24 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.parlament.gv.at/aktuelles/pk/jahr_2026/pk1226&ct=ga&cd=CAIyGjYyMGQzNjkyMjI0NzkyMDE6Y29tOmRlOlVT&usg=AOvVaw3-9kAqgi8DURBapm_XxhR0
-  > Die  Förderung  der  Stromspeicher , das Aussetzen der Erneuerbaren-Förderpauschale und die erreichte Senkung der Abwicklungskosten sah Hammerl positiv.
-- **Bundestag beschließt neue Regeln für Wind- und Solarstrom - Focus Plus** — google.com | 2026-12-11 02:16 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.focusplus.de/politik/bundestag-beschliesst-neue-regeln-fuer-wind-solarstrom-20844&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2G8ddYlntotqoVTOEBINrQ
-  > ...  Solaranlage . Weitere Infos zu diesem Bild anzeigen. Windräder sind am ... Wirtschaftsministerin Katherina Reiche (CDU) wollte weniger  Förderung  und mehr ...
-- **Federal Battery  Rebate  Cuts 2027: What Changes and When - Energy Matters** — google.com | 2026-12-11 01:51 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.energymatters.com.au/renewable-news/federal-battery-rebate-cuts-2027/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0-Sp40XS4wTv3hZ5BzeyIA
-  > Most buyers assign the certificates to their retailer or installer in exchange for a discount. Enter your postcode to see the  solar , battery and EV ...
-- **Australia Unveils AU$26.6 Billion Savings Plan As Economy Slows - BusinessToday** — google.com | 2026-12-11 01:45 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.businesstoday.com.my/2026/12/11/australia-unveils-au26-6-billion-savings-plan-as-economy-slows/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1Gh4auXDQG-sxXPk1mTB_y
-  > ...  home  buyers by reducing incentives for property investors. It ... The government will also overhaul a  household solar  battery  subsidy  ...
-- **DEWA selects Masdar for 3,200 MW solar and 1,600 MW BESS project | Power Peak Digest** — google.com | 2026-12-11 01:42 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://powerpeakdigest.com/dewa-masdar-3200mw-solar-1600mw-bess-dubai/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3wtTkOlgy0hCImNsiJ4bFO
-  > ...  battery energy storage  system (BESS) under the independent power ... DEWA said Masdar's bid of 2.485 US cents per kWh is a world-record  tariff  for a PV ...
-- **Battery  Rebate  Cut By $3.2 Billion, EV Discount Survives - SolarQuotes** — google.com | 2026-12-11 01:32 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.solarquotes.com.au/blog/battery-rebate-cut-budget/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3XiP-mh14tdjeFDXiAwDoe
-  > The federal government will slash the battery  rebate  from March onwards, but the EV  tax credit  is untouched. Here's how it will work.
-- **Model estimates 41.8% of urban  rooftop solar  potential is economic - Bioengineer.org** — google.com | 2026-12-11 01:29 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://bioengineer.org/model-estimates-41-8-of-urban-rooftop-solar-potential-is-economic/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1Rw2Kem7uXfKllqgOxXO7T
-  > Following  policy  conditions drawn from a previous study of China, the ... Model estimates 41.8% of urban  rooftop solar  potential is economic.
-- **Billions to be clawed back in inflation-busting Budget - Australian Conveyancer** — google.com | 2026-12-11 01:28 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.australianconveyancer.com.au/article/billions-to-be-clawed-back-in-inflation-busting-budget/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Kaop9LERSbl_y4TrUiuxd
-  > The  home battery subsidy  program will be scaled back as technology prices fall and household uptake grows. A FREEZE on NDIS payments, scaling back ...
-- **Nepra allows Rs20.85bn quarterly  tariff  adjustment recovery - Business Recorder** — google.com | 2026-12-11 00:22 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.brecorder.com/news/40453093/nepra-allows-rs2085bn-quarterly-tariff-adjustment-recovery&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0FVlaQoO3h5q8XnuQEFgpV
-  > It also takes into account distributed  battery energy storage  systems (BESS) of 6,000 megawatt-hours (MWh) in the base case, with a sensitivity ...
-- **Alabama lawmaker proposes  plug-in solar  legislation to lower power bills** — google.com | 2026-12-10 23:56 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://abc3340.com/news/alabama-legislature/alabama-lawmaker-proposes-plug-in-solar-legislation-to-lower-power-bills&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1cYdoiSbAZk2m0-GZpVZ3X
-  > ...  balcony solar , some people call it  plug-in solar .” Unlike larger rooftop solar installations,  plug-in solar  systems could provide an alternative ...
-- **Photovoltaik  (PV) | Regierung MV** — google.com | 2026-12-10 23:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://land-mv.de/seite/photovoltaik-pv&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw12QqfLJVpoazekQpynOB9a
-  > Die Änderung des Gesetzes für den Ausbau erneuerbarer Energien ( EEG ) durch die Bundesregierung im Jahre 2022 sieht für die Zeit ab 2024 einen deutlich ...
-- **Good while it lasted: $3.2B cut to  home battery  program - Energy Source & Distribution** — google.com | 2026-12-10 23:34 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://esdnews.com.au/good-while-it-lasted-3-2b-cut-to-home-battery-program/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw06Q8goGnkgcFlIcQ5fSQu_
-  > Good while it lasted: $3.2B cut to  home battery  program ... The Australian Government has announced a $3.2 billion cut to the Cheaper Home Batteries ...
-- **Federal politics live: Treasurer hands down 'biggest-ever net saving' in mid-year budget** — google.com | 2026-12-10 23:31 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3N1lfxGxNxC_3Vg0f1S_TQ
-  > Labor is setting its sights on its very popular Cheaper  Home Battery  Scheme for savings in this year's budget update. The federal government expects ...
-- **Cambodia looks to  rooftop solar  to power green transition - Khmer Times** — google.com | 2026-12-10 23:22 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.khmertimeskh.com/502071109/cambodia-looks-to-rooftop-solar-to-power-green-transition/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2_D_iXTVTPzRz395_XH6cP
-  > ...  rooftop solar  installations through government-backed  subsidy  programmes. Jammu and Kashmir has achieved 55.24% of its target under India's Prime ...
-- **Shopaholic Labor promises to return some items to 'save' for future - AFR** — google.com | 2026-12-10 23:01 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.afr.com/politics/federal/labor-s-budget-gambles-on-hope-over-four-years-of-spending-experience-20261211-p61lgv&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw22sNw9zJinnjaH4aIK1JM7
-  > ...  home battery  subsidies and the public service. Treasurer Jim Chalmers has faced immense pressure about the level of government spending since ...
-- **NDIS, infrastructure wound back in $13b savings blitz as deficits swell and spending climbs** — google.com | 2026-12-10 23:01 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.theage.com.au/politics/federal/ndis-infrastructure-axed-in-13b-savings-blitz-as-deficits-swell-and-spending-climbs-20261211-p61lkl.html&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2ORLXYZeqccYK_6PWlSbhT
-  > Dozens of infrastructure projects will be canned and billions shaved off the NDIS and  home battery subsidy  blowouts as Labor tackles inflation ...
-- **Budget bottom line deteriorates despite $13b in savings - AFR** — google.com | 2026-12-10 23:01 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.afr.com/politics/federal/budget-bottom-line-deteriorates-despite-13b-in-savings-20261211-p61lgg&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1kDW9mCTu8jEEXjuhLNmF8
-  > The NDIS has blown out by another $4.4 billion since the budget and the  home battery  scheme by $3.6 billion. Treasurer Dr Jim Chalmers say the mid- ...
-- **Budget bottom line improves: Treasurer outlines major cuts to NDIS,  home battery  scheme ...** — google.com | 2026-12-10 22:46 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://7news.com.au/politics/budget-bottom-line-improves-treasurer-outlines-major-cuts-to-ndis-home-battery-scheme-and-public-service-c-23283660.amp&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3W2K9EQqa23sUnGdgGZpVP
-  > Budget bottom line improves: Treasurer outlines major cuts to NDIS,  home battery  scheme and public service. The good news is that government ...
-- **Trump admin outlined  tariff  relief for Audi's new Georgia Plant, U.S. senator says** — google.com | 2026-12-10 22:42 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.marklines.com/en/news/355684&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3qPink_fMxdDW9DctXFQrK
-  > On December 9, U.S. Senator Bernie Moreno said the Trump administration has detailed proposed  tariff  ... The  Battery  Show North America 2025 – Electric ...
-- **Power consumers get another NEPRA jolt | The Express Tribune** — google.com | 2026-12-10 22:24 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://tribune.com.pk/story/2644988/power-consumers-get-another-nepra-jolt%3Famp%3D1&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1lZp54Zu6sop9kXJwZ0IrX
-  > ...  net metering / net billing units, cost of energy supplied by SPPs/ CPPs ... The  policy  guidelines state that NEPRA shall determine the same  tariff  ...
-- **Bundestag stimmt für weitere  Förderung  von kleinen Solaranlagen | radio SAW** — google.com | 2026-12-10 22:24 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.radiosaw.de/bundestag-stimmt-fuer-weitere-foerderung-von-kleinen-solaranlagen&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2ueX4dxqP6d9HFeRQ4ts6W
-  > Wer eine kleine  Solaranlage  hat oder eine kaufen will, soll weiter Geld für eingespeisten Strom bekommen. Das hat der Bundestag beschlossen. Ab ...
-- **Home Battery  Cuts Lock Australians Into Climate Cost Cycle | Mirage News** — google.com | 2026-12-10 22:19 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.miragenews.com/home-battery-cuts-lock-australians-into-climate-1792599/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1aOW5PRHw1P387fVh3tqE1
-  > Home Battery  Cuts Lock Australians Into Climate Cost Cycle. Make Big Polluters Pay Alliance. 11 DECEMBER 2026-A move by the Federal Government to ...
-- **Watch Democrats Eye  Tariff  Rollback, Health Care Changes - Bloomberg** — google.com | 2026-12-10 22:17 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.bloomberg.com/news/videos/2026-12-10/democrats-eye-tariff-rollback-health-care-changes-video&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3ke_DI4k7pLImLCbyPHgvl
-  > Democratic Representative Jimmy Panetta tells Bloomberg New's David Gura that his party will prioritize affordability, including housing, ...
-- **Budget cuts to  home battery  program lock Australians into a vicious cycle of climate costs** — google.com | 2026-12-10 22:15 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://newshub.medianet.com.au/2026/12/budget-cuts-to-home-battery-program-lock-australians-into-a-vicious-cycle-of-climate-costs/186428/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw11ifW1wBMD4bCcUPtMfEzX
-  > Budget cuts to  home battery  program lock Australians into a vicious cycle of climate costs. Make Big Polluters Pay Alliance 2 mins read. Media: 2 ...
-- **Climate First Bank Surpasses $500 Million in  Residential Solar  Installations ... - Yahoo Finance** — google.com | 2026-12-10 22:09 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/energy/articles/climate-first-bank-surpasses-500-205000159.html&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3r5sMKf8l9m64jvKEb0Osf
-  > Residential Solar  Installations Spike Nearly 40% over 2024 Founder: "Our growth is common sense: with homeowners facing unrelenting inflation and ...
-- **The Catch Behind This Summer's  Home  Battery Bargains - Energy Matters** — google.com | 2026-12-10 21:46 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.energymatters.com.au/renewable-news/the-catch-behind-this-summers-battery-bargains/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2NGgSLmd2-ZOeQki-f890s
-  > Both are for a 13 kWh  home  battery; both include the federal  rebate , and one is almost $3,000 cheaper. The seller says the price only holds until ...
+- **Bangladesh seeks  rooftop solar  drive to curb power shortages and outages** — google.com | 2026-12-12 09:21 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://theclimatewatch.com/bangladesh-seeks-rooftop-solar-drive-to-curb-power-shortages-and-outages/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw35j_6u9JyEVy5bqmr4hHdw
+  > The government believes expanding  rooftop solar  installations could help address electricity shortages, with the minister urging households to install ...
+- **U.S. opens  tariff  probes into imported batteries, storage systems - Ground News** — google.com | 2026-12-12 08:12 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://ground.news/article/us-opens-tariff-probes-into-imported-batteries-storage-systems&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3MuRo1LccbWOhhMkBn2c77
+  > ...  energy storage  technologies. CATL, the world's biggest  battery  maker, expects  energy storage  to account for half of its global sales by 2030, up ...
+- **PM Surya Ghar Yojana: How Households Can Get Up To Rs 78,000 In Solar  Subsidy** — google.com | 2026-12-12 06:45 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ndtvprofit.com/personal-finance/pm-surya-ghar-yojana-how-households-can-get-up-to-rs-78-000-in-solar-subsidy-12453137&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1f6i-3rJCpzzio51Fa8hTF
+  > With household electricity expenses continuing to climb,  rooftop solar  installations are gaining popularity across India. In a bid to accelerate ...
+- **Bundestag beschließt  EEG -Reform: Was sich für Hausbesitzer in Hessen ändert** — google.com | 2026-12-12 06:30 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.fr.de/hessen/bundestag-beschliesst-eeg-reform-was-sich-fuer-hausbesitzer-in-hessen-aendert-94633903.html&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2J0IgU-mJeAYi4VrHwM_jR
+  > Wer in Hessen über die Installation einer Photovoltaikanlage auf dem eigenen Hausdach nachdenkt, erhält wieder planbare Leitplanken: Der Bundestag hat ...
+- **EEG -Reform für Solaranlagen: Was sich für Hausbesitzer in Frankfurt ändert - FNP** — google.com | 2026-12-12 05:39 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.fnp.de/frankfurt/eeg-reform-fuer-solaranlagen-was-sich-fuer-hausbesitzer-in-frankfurt-aendert-94633904.html&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2AcKmiyIh3tCZ6QEu2ieNq
+  > Der Bundestag beschließt die  EEG -Reform:  Einspeisevergütung  sinkt ab 2027. Was Eigentümer in Frankfurt bei  Photovoltaik  beachten müssen.
+- **Ökostromförderung Neues  EEG : Biogas und Solar haben Zukunft auf dem Land - shz** — google.com | 2026-12-12 05:30 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.shz.de/deutschland-welt/politik/artikel/neues-eeg-biogas-und-solar-haben-zukunft-auf-dem-land-51883088&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2SMwSVJSPBlCbjDV969Ozr
+  > Das neue Jahr startet also nicht mit dem befürchteten Fördervakuum für Sonne, Wind und Biomasse.  Förderung  kleiner  Photovoltaik -Anlagen. Vor allem ...
+- **EEG -Reform für  Photovoltaik : Was sich für Hausbesitzer in Offenbach und Region ändert** — google.com | 2026-12-12 05:14 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.op-online.de/offenbach/eeg-reform-fuer-photovoltaik-was-sich-fuer-hausbesitzer-in-offenbach-und-region-aendert-94633906.html&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw2TV3RVybOd7lnmpShS9Wrf
+  > Für kleine Photovoltaikanlagen auf Ein- und Zweifamilienhäusern (unter 20 Kilowatt Leistung) bleibt die feste  Einspeisevergütung  bis Ende 2030 ...
+- **Bundestag beschließt  EEG -Reform: Was sich für Solaranlagen in Kassel und Nordhessen ändert** — google.com | 2026-12-12 05:04 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.hna.de/hessen/bundestag-beschliesst-eeg-reform-was-sich-fuer-solaranlagen-in-kassel-und-nordhessen-aendert-94633902.html&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw25yiwpjnLUWO3ixrAg0Y97
+  > Wie viel Solarstrom erzeugen Hessens Kreise? Rechnerischer Anteil des Solarstroms am Stromverbrauch, geschätzt aus der installierten  Photovoltaik - ...
+- **Washington Launches Section 232 National Security Probe into Batteries - BigGo Finance** — google.com | 2026-12-12 04:46 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://finance.biggo.com/news/595cfdc0-baab-4f9a-a1d3-95f2cd88acc4&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0sIonO8keZM_3i-pHdty-B
+  > ...  Tariff  Front Expands. 2026-12-11 20:25 (GMT-8). Add ...  battery  cells, and high-performance  battery energy storage  systems and their components.
+- **US Commerce Department launches  tariff  probe into  battery  and  energy storage  system imports** — google.com | 2026-12-12 04:08 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.zaobao.com.sg/en/news/world/us-commerce-department-launches-tariff-probe-battery-and-energy-storage-system-imports&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2GFDPtYYyqa0rAFk0ZaG9J
+  > The US Commerce Department has launched a new national security investigation into imports of batteries, high-performance  energy storage  systems ...
+- **Rooftop Solar  in the Philippines: Homes Can Now Install Own-Use Systems Without Prior Permits** — google.com | 2026-12-12 04:04 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://sugbo.ph/2026/own-use-home-solar-drops-permits/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1AmIQ3vbr0IFVhunFVXKSu
+  > Rooftop Solar  in the Philippines: Homes ... Homeowners planning to sell excess electricity to the grid must still follow existing  net-metering  ...
+- **NERSA clarifies  rooftop solar  registration rules, says no solar tax or new charges apply** — google.com | 2026-12-12 02:32 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.greenbuildingafrica.co.za/nersa-clarifies-rooftop-solar-registration-rules-says-no-solar-tax-or-new-charges-apply/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2oX4G97FGr91q4hd_RE4TX
+  > Customers with qualifying  rooftop solar , battery storage or hybrid systems must register with their licensed distributor, such as Eskom or a ...
+- **US Opens  Tariff  Probes Into Imported Batteries, Storage Systems - US News Money** — google.com | 2026-12-11 23:51 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://money.usnews.com/investing/news/articles/2026-12-11/us-opens-tariff-probes-into-imported-batteries-storage-systems&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw39aUNsWnzL0xUXvAhl6oEr
+  > ...  energy storage  systems and other related ​components. The "Section 232" investigation could ⁠be used ⁠as a ⁠basis for ​even higher tariffs on ​a ...
+- **US  Solar  Capacity Surpasses 300 GW in Q3 2026 Update - MVApulse** — google.com | 2026-12-11 23:51 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.mvapulse.com/us-solar-capacity-surpasses-300-gw-in-q3-2026-update/&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1-kh7HRRzHPMOtzHw9MWGc
+  > ...  residential  clean energy  tax credit . Commercial  solar  installations ...  energy storage  with  solar  assets to manage grid tariff transitions.
+- **US opens  tariff  probes into imported batteries, storage systems - Dewitt Daily News** — google.com | 2026-12-11 23:51 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.dewittdailynews.com/us-opens-tariff-probes-into-imported-batteries-storage-systems/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Q8tV05gJHNvNTg7FXS3V7
+  > The probe will review batteries and components used in the electric grid, electric vehicles, defense systems,  battery energy storage  systems, ...
+- **Solar scheme off track - Bangkok Post** — google.com | 2026-12-11 23:48 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.bangkokpost.com/opinion/opinion/3371010/solar-scheme-off-track&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1cmtiTvNvC6rSn6KMhjS2o
+  > Rooftop solar subsidy  · Anutin charnvirakul · Clean energy  policy  · Electricity  bill  reduction · Thai renewable energy · Government solar scheme ...
+- **US  battery  probe poses new  tariff  threat for China and Asian suppliers - Nikkei Asia** — google.com | 2026-12-11 23:46 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://asia.nikkei.com/economy/trade-war/trump-tariffs/us-battery-probe-poses-new-tariff-threat-for-china-and-asian-suppliers&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw36NSPbDUKVz_BbbkJkLBVz
+  > It could result in new tariffs on foreign batteries,  battery energy storage  systems and components such as inverters, anodes and cathodes.
+- **U.S. opens  tariff  probes into imported batteries, storage systems - CTV News** — google.com | 2026-12-11 23:10 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ctvnews.ca/world/trumps-tariffs/article/us-opens-tariff-probes-into-imported-batteries-storage-systems/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2Yo8lJyralvC19hhwCotCs
+  > The probe will review batteries and components used in the electric grid, electric vehicles, defence systems,  battery energy storage  systems, ...
+- **Utah Clean Energy Launches  Plug-In Solar  Pilot for 20 Households | Wisevoter** — google.com | 2026-12-11 23:00 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://wisevoter.com/world/us/ut/2026/12/11/utah-clean-energy-plug-in-solar-pilot&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3-PmuooeXXSFcQ3XBBGvhK
+  > Utah Clean Energy has launched a pilot program, funded by a grant from the Utah Clean Air Partnership, to provide  plug-in solar  systems to 20 Utah ...
+- **US opens  tariff  probes into imported batteries, storage systems - Yahoo Finance** — google.com | 2026-12-11 22:41 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://finance.yahoo.com/economy/policy/articles/us-opens-tariff-probes-imported-223050834.html&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1vji7UFn8An9muOrHiNz_z
+  > The probe ‌will review batteries ​and components ​used ​in the electric ‌grid, electric vehicles, ​defense ​systems,  battery energy storage  systems, ...
+- **US opens  tariff  probes into imported batteries, storage systems | Reuters** — google.com | 2026-12-11 22:36 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.reuters.com/world/us/us-opens-tariff-probes-into-imported-batteries-storage-systems-2026-12-11/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1GTRkej4msLc-oweP6IepR
+  > The probe ​will ​review ⁠batteries and components used in the ​electric grid, electric ​vehicles, ⁠defense systems,  battery energy storage  systems, ...
+- **Plug-in solar  pilot to bring systems to 20 Utah households | KSL.com** — google.com | 2026-12-11 22:23 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ksl.com/article/51651435/plug-in-solar-pilot-to-bring-systems-to-20-utah-households&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1gxBunie4LGj9j6w6leX8B
+  > Utah Clean Energy will be installing  plug-in solar  power systems in 20 Utah homes thanks to a grant from the Utah Clean Air Partnership.
+- **If You Just Want a Simple  Portable Power Station , Jackery's Explorer 1000 v2 Is a Good Value - AOL** — google.com | 2026-12-11 21:57 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.aol.co.uk/articles/just-want-simple-portable-power-194030000.html&ct=ga&cd=CAIyHzJlNmE0NGFjNWNjYzIzOWY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3Eie2OXYoTiRNDrTDlK_sY
+  > Jackery Explorer 1000  portable power station  with various output ports and a digital display on a. Jackery Explorer 1000 v2 ReviewTrevor Raab. "Hearst ...
+- **How the  home battery  rebate is changing after the mid-year budget update - ABC News** — google.com | 2026-12-11 20:43 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.abc.net.au/news/2026-12-12/home-battery-rebate-whats-changing/107485366&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0rP1ZSkA5CcKVwqSJN7GiU
+  > The popular Cheaper  Home Battery  Program is being wound back faster under new changes announced yesterday in the latest Mid-Year Economic and ...
+- **DataZapp Launches AI-Vision  Solar  Data to Help Marketers Navigate** — google.com | 2026-12-11 20:40 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://natlawreview.com/press-releases/datazapp-launches-ai-vision-solar-data-help-marketers-navigate-rising&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw109lix5JBtYrpIg9nQ-TB2
+  > ...  solar  homes, and lower CPL post- tax credit  market shifts. ORMOND BEACH ...  home energy storage  and  solar  demand. DataZapp's new intelligence ...
+- **Walmart's  Portable Power Station  Can Last for Over 25 Hours, and It Has 8 Outlets and Ports** — google.com | 2026-12-11 19:12 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.autoblog.com/deals/bailibatt-1000w-portable-power-station-walmart-sale&ct=ga&cd=CAIyHzJlNmE0NGFjNWNjYzIzOWY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3l7udANX9OBY_u3W5Ozo-H
+  > This  portable power station  costs $590 at Walmart, but it's currently on sale for $351. It features eight outlets and ports, and can charge many ...
+- **DataZapp launches AI  solar  rooftop data with 81% accuracy to cut lead costs after  tax credit  expiry** — google.com | 2026-12-11 19:05 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://app.dealroom.co/news/feed/datazapp-launches-ai-solar-rooftop-data-with-81-accuracy-to-cut-lead-costs-after-tax-credit-expiry&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3lvD9eyLDUaSQVjkKeyELU
+  > ...  residential solar tax credit  on December 31, 2025.  Residential  volume has fallen 20% to 25%, and qualified appointments now average $50 to $250 or ...
+- **Save over $300 on the Anker Solix S2000  portable power station  | Mashable** — google.com | 2026-12-11 19:03 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://mashable.com/tech/dec-11-anker-solix-s2000-portable-power-station-deal&ct=ga&cd=CAIyHzJlNmE0NGFjNWNjYzIzOWY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1m0JwVwA7IO5DkaxjX_n01
+  > As of Dec. 11, shop the Anker Solix S2000  Portable Power Station  for just $699.98. That saves you $300.01 (aka 30%) on Anker's list price of ...
+- **Jackery's Explorer 100D Battery Bank Is the Biggest Tiny  Portable Battery  Bank Ever – Airplane-Safe** — google.com | 2026-12-11 18:49 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.autoevolution.com/news/jackery-s-explorer-100d-battery-bank-is-the-biggest-tiny-portable-battery-bank-ever-airplane-safe-279749.html&ct=ga&cd=CAIyHzJlNmE0NGFjNWNjYzIzOWY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0ANT9bYGqnH4b0pgp7KNk-
+  > Jackery's Explorer 100D Battery Bank Is the Biggest Tiny  Portable Battery  Bank Ever – Airplane-Safe ... Having a bit of juice (electricity) by your side ...
+- **DEWA Sets Record  Tariff  for 3.2 GW Solar, 9.6 GWh BESS Project - MENA & Turkey** — google.com | 2026-12-11 18:43 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.energetica-india.net/news/dewa-sets-record-tariff-for-32-gw-solar-96-gwh-bess-project&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2D1V-tofuOKXwn232jtrpl
+  > ...  battery energy storage  system (BESS) project of this scale. The project, involving an investment of USD 2.98 billion, will be developed under the ...
+- **DataZapp Launches AI-Vision  Solar  Data to Help Marketers Navigate Rising ... - EIN Presswire** — google.com | 2026-12-11 18:41 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.einpresswire.com/article/954285254/datazapp-launches-ai-vision-solar-data-to-help-marketers-navigate-rising-marketing-costs-post-tax-credit-market-shift&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2_zBkzi19NPFO7uCxSNou_
+  > ...  solar  homes, and lower CPL post- tax credit  market shifts ...  home energy storage  and  solar  demand. DataZapp's new intelligence ...
+- **Infrastructure cuts, NDIS freeze part of $13bn mid-year budget savings | ABC NEWS** — google.com | 2026-12-11 18:21 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DRseuyaa55JQ&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3ewXx8FmuJmALQTjjt4Gp0
+  > ...  home battery subsidy  scheme, and significant cuts to spending on infrastructure projects. Critics are warning the update doesn't go far enough in ...
+- **DJI Power Auro 2000 Elite Launches in Canada as a Winter-Ready 2kWh  Home Battery  ...** — google.com | 2026-12-11 18:03 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.newswire.ca/news-releases/dji-power-auro-2000-elite-launches-in-canada-as-a-winter-ready-2kwh-home-battery-backup-solution-857786858.html&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3cDPenvTqM95t_HS_nFpHH
+  > DJI Power Auro 2000 Elite Launches in Canada as a Winter-Ready 2kWh  Home Battery  Backup Solution. News provided by. DJI. Dec 11, 2026, 07:00 ET. Share ...
+- **Fremantle Surf Life Saving Club gets $84,274 Federal grant for  rooftop solar , battery ... - PerthNow** — google.com | 2026-12-11 18:03 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.perthnow.com.au/wa/perth/central/western-suburbs/freo-surf-life-saving-club-cutting-costs-and-keeping-cool-this-summer-with-renewable-energy-project-c-23268515&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3Lha-kumt9j_HVeNNuJlhI
+  > The funding will cover all of the project cost, which includes installing a 30kW  rooftop solar  power system and 40kW battery storage to generate and ...
+- **Residential solar  is down in the US, but a rebound could be coming - Canary Media** — google.com | 2026-12-11 17:52 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.canarymedia.com/articles/solar/residential-solar-slump-rebound&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0y_9_yJEuyXfuiTLECu9bv
+  > In 2023, the state revamped its  net metering policy , which resulted in ...  distributed solar  and storage resources that can be leveraged as ...
+- **This small business is still waiting on its full  tariff  refund - Marketplace** — google.com | 2026-12-11 17:47 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.marketplace.org/story/2026/12/10/this-colorado-small-business-wants-its-tariff-refund&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0uAeGyWdWxXXop9jrxHmeK
+  > Nate Axvig, CEO of Aktiv, is ramping up for the winter season — and still waiting on a full  tariff  refund.  Trade War  2.0by Sabri Ben-Achour and ...
+- **Australia cuts  home battery  program by AUD 3.2 billion - Energy Storage - ESS News** — google.com | 2026-12-11 17:17 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ess-news.com/2026/12/11/australia-cuts-home-battery-program-by-aud-3-2-billion/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2qkOCv1_PmIJF-7UA73nhn
+  > Australia cuts  home battery  program by AUD 3.2 billion. Australia's ...  Policy  · Image: Clean Energy Regulator. The Australian government will ...
+- **EU-Produktgesetz: Was sich für Online-Käufer ändern soll | Leben & Wissen | BILD.de** — google.com | 2026-12-11 16:24 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.bild.de/leben-wissen/digital/eu-produktgesetz-was-sich-fuer-online-kaeufer-aendern-soll-6b1bbbaecb5b5040a94f584d&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0d2Kd__8eEpkg_oMbYMMv7
+  > Ist ein digitaler Produktpass  Pflicht , soll ein Link im ... Casual Dating Apps & PlattformenSeriöse Online Casinos Solaranlage  Kosten Förderung  ...
+- **Currys brings  plug-in solar  panels to the high street, with kits from £499 - Newswav** — google.com | 2026-12-11 16:14 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://newswav.com/article/currys-brings-plug-in-solar-panels-to-the-high-street-with-kits-from-499-A2612_E9cCtO&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1xQVFMCbrzAbdb11YKxAvk
+  > Currys is bringing  plug-in solar  panels to the high street, putting the technology on display in more than 40 stores and offering kits that could ...
+- **ADB Approves $175.5 Million Loan To Boost  Rooftop Solar  And Grid Modernization In Tripura** — google.com | 2026-12-11 16:09 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://solarquarter.com/2026/12/11/adb-approves-175-5-million-loan-to-boost-rooftop-solar-and-grid-modernization-in-tripura/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2Jxq3orWWOyuQgjNvAJxg1
+  > ...  rooftop solar  capacity across the state. ... The funding is expected to address affordability challenges that continue to limit  residential solar  ...
+- **Verbände des Klimahandwerks veröffentlichen gemeinsames Positionspapier zur Energiewende** — google.com | 2026-12-11 16:05 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.photon.info/news/verbaende-des-klimahandwerks-veroeffentlichen-gemeinsames-positionspapier-zur-energiewende/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw3Ei6LBzHEMLk2Ly5n7pMFj
+  > Bei der Weiterentwicklung des Erneuerbare-Energien-Gesetzes ( EEG ) fordert die Taskforce, das Potenzial von Fassaden- Photovoltaik  und ...
+- **Currys brings  plug-in solar  panels to the high street, with kits from £499 - Yahoo News UK** — google.com | 2026-12-11 16:03 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://uk.news.yahoo.com/currys-brings-plug-solar-panels-153342144.html&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0AFSuYXRKQ4XfLFQ50-HXD
+  > The electrical retailer is putting  plug-in solar  panels on display in more than 40 stores, with affordable kits that could save households up to ...
+- **Record US copper imports before exports to China grow - Benchmark Source** — google.com | 2026-12-11 15:51 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://source.benchmarkminerals.com/article/copper-imports-into-the-us-hit-record-just-before-outflows-to-china-begin&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw2b59vTZyCy6grKqSC7V3tC
+  > Because the US has made no further announcement on  tariff  policy, and because of the tightness in China has become so acute, conditions are currently ...
+- **Currys launches  plug-in solar  panels – with kits from £499 | The Independent** — google.com | 2026-12-11 15:41 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.independent.co.uk/home-improvement/solar-panels/currys-plugin-solar-panels-b3101094.html&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3eTVU1NINMQzYvqjsmSuMb
+  > 870W (2x 435W) two-panel  plug-in solar  kit: £599. Although the larger kit has a combined panel capacity of 870W, its inverter limits the electricity ...
+- **Neues  EEG : Hausbesitzern droht ab Januar der dauerhafte Verlust der Solarförderung** — google.com | 2026-12-11 15:24 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.berliner-zeitung.de/article/neues-eeg-hausbesitzern-droht-ab-januar-der-dauerhafte-verlust-der-solarfoerderung-10692277&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0f8qIIdkZ_Z9cK50p2EjaE
+  > Die  Einspeisevergütung  für kleine Photovoltaikanlagen bleibt auch mit der  EEG -Reform erhalten, soll aber schrittweise sinken. © Rainer Jensen/dpa. Bei ...
+- **A Missouri Couple Asked to Install 12  Rooftop Solar  Panels. Their HOA Demanded Consent ...** — google.com | 2026-12-11 15:09 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.aol.com/articles/missouri-couple-asked-install-12-144500000.html&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw31yjnRAbyVNkh50-j7OjLp
+  > In January 2023, they applied to install 12  rooftop solar  panels, according to a report on the ruling. ...  bill  by about 75%. The association ...
+- **GVEA board green lights path for  plug-in solar tariff  | Local News | newsminer.com** — google.com | 2026-12-11 15:05 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.newsminer.com/news/local_news/gvea-board-green-lights-path-for-plug-in-solar-tariff/article_df0035f3-7a7a-4492-a321-51bfc5692253.html&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Ysvt80OUj8SH9sEuh9MyN
+  > Plug-in or  balcony solar  has been growing in use in European countries for several years. ... The  policy  also notes that  plug-in solar  isn't part of ...
+- **When the grid costs more: what Cemig's data shows, price signals, and study limitations.** — google.com | 2026-12-11 15:05 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://canalsolar.com.br/en/when-network-costs-more--signals-price/&ct=ga&cd=CAIyH2FhOGY3NzZlOTQxODg2ZmY6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3PP20brMaODZBo95h4s7w8
+  > This article analyzes two critical time periods for the network,  tariff  signals that can stimulate  battery  usage, and reference tariffs that differ ...
+- **EDB warns of grid constraints as Uzbekistan's  distributed solar  generation expands - Kun.uz** — google.com | 2026-12-11 14:55 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://kun.uz/en/news/2026/12/11/edb-warns-of-grid-constraints-as-uzbekistans-distributed-solar-generation-expands-64379&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0tVM6__fHMlecpaHyZQ6BX
+  > In Pakistan, the regulator moved solar installation owners to a net-billing system in 2026, while Turkey replaced monthly  net metering  with hourly ...
+- **Nepal Invites Applications For 50–500 kW Solar Rooftop and Battery Storage Projects With ...** — google.com | 2026-12-11 14:51 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://solarquarter.com/2026/12/11/nepal-invites-applications-for-50-500-kw-solar-rooftop-and-battery-storage-projects-with-50-subsidy/&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3nkh4qPjzM7Z0F8WNAI7sB
+  > ...  rooftop solar  photovoltaic (PV) systems integrated with Battery Energy Storage Systems (BESS) for commercial and industrial (C&I) entities. The ...
+- **CCG's  Home -Energy Strategy Meets Thailand's Rooftop  Solar  Push - JCN Newswire** — google.com | 2026-12-11 14:49 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.jcnnewswire.com/pressrelease/112257/2/CCGs-Home-Energy-Strategy-Meets-Thailands-Rooftop-Solar-Push&ct=ga&cd=CAIyHzMyODA5ZDQ4ZTg4ZmI3OGQ6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3cN4eZL8mn8aT1nky20nE8
+  > ...  Home Energy Storage . October 09 2026 16:33 JST. Cheche Group Looks to Australia as  Home  Batteries Take on a Bigger Grid Role. October 05 2026 09:16 ...
+- **PN Smart Energy Enters Into Definitive Agreements to Acquire Two Operating  Distributed  ... - Markets** — google.com | 2026-12-11 14:37 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://markets.businessinsider.com/news-release/2026/12/11/3419899/0/en/pn-smart-energy-enters-into-definitive-agreements-to-acquire-two-operating-distributed-solar-projects-totaling-3-89-mwp-in-jiangsu-province-esdak3&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw25W9g6U3TiN5aX5GCTABRS
+  > ...  distributed solar  power stations in Dongtai, Yancheng, Jiangsu Province. ... By adding nearly 3.9 MWp of income-producing  rooftop solar  capacity ...
+- **JOINT RELEASE: Law to Allow  Plug-in Solar  Panels Goes Into Effect - EIN News** — google.com | 2026-12-11 14:33 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.einnews.com/pr_news/961876335/joint-release-law-to-allow-plug-in-solar-panels-goes-into-effect&ct=ga&cd=CAIyH2MyMTg2ODUwODljNmNmZTA6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3IO4aUKjj7U4hXG2b_s15G
+  > Under this law, all  plug-in solar  devices installed must meet UL product safety standards.  Plug-in solar , also referred to as  balcony solar , can ...
+- **ADB approves $175.5 million for clean energy in Tripura - Renewable Watch** — google.com | 2026-12-11 14:32 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://renewablewatch.in/news/adb-approves-1755-million-for-rooftop-solar-in-tripura-12898653&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw1HdK8j76ydWBHdoPij3uJz
+  > The initiative will support the development of 80 MW of  rooftop solar  systems, alongside providing financial assistance to reduce upfront ...
+- **WeaveGrid and Enphase Energy collaborate to expand utility orchestration across ... - Latitude Media** — google.com | 2026-12-11 14:30 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.latitudemedia.com/industry-news/weavegrid-and-enphase-energy-collaborate-to-expand-utility-orchestration-across-residential-battery-systems/&ct=ga&cd=CAIyHzAxM2FiNDgxYzcxYjhlMDc6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw0Hkf09nJLZyz8kk861jg_K
+  > WeaveGrid and Enphase Energy collaborate to expand utility orchestration across  residential battery  systems. Agreement creates new opportunities ...
+- **PNE okayisiert Änderungen bei  EEG -Novelle und Netzanschlusspaket - BondGuide** — google.com | 2026-12-11 14:29 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.bondguide.de/topnews/pne-okayisiert-aenderungen-bei-eeg-novelle-und-netzanschlusspaket/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0bXrjzMUDOgsnhoEob-Uz6
+  > Das Unternehmen entwickelt weltweit Windenergie- und Photovoltaikprojekte und betreibt eigene Windparks. Zum Leistungsspektrum gehören zudem ...
+- **Österreich beschließt EAG-Reform und neues Fördermodell - pv magazine Deutschland** — google.com | 2026-12-11 14:28 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.pv-magazine.de/2026/12/10/oesterreich-beschliesst-eag-reform-und-neues-foerdermodell/&ct=ga&cd=CAIyGjJiNTJiNmZiZTYyN2FlMzc6Y29tOmRlOlVT&usg=AOvVaw0fjzuDjUrktXvUadKB5MRU
+  > Europäische  Photovoltaik -Wechselrichter sollen Voraussetzung für die Speicherförderung bei Neuanlagen sein. Sandra Enkhardt. Von. Sandra Enkhardt. 10.
+- **Climate inaction: When governments fail, society must  act  | Inquirer Opinion** — google.com | 2026-12-11 14:16 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://opinion.inquirer.net/196975/climate-inaction-when-governments-fail-society-must-act&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3V3t9X0i-nd052YG4vqGBS
+  > With  rooftop solar ,  net metering  can give you  bill  credits for eligible surplus power that you send to the grid. Article continues after this ...
+- **Rooftop solar  panels to be installed on 10 Corporation-owned buildings - The Hindu** — google.com | 2026-12-11 14:07 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.thehindu.com/news/cities/Tiruchirapalli/rooftop-solar-panels-to-be-installed-on-10-corporation-owned-buildings/article71804379.ece&ct=ga&cd=CAIyHzgzMmVlNGU4Njc1NjA0NzI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw28i6Qn6wpwVjq02iYGcWUD
+  > Tiruchi City Corporation to install  rooftop solar  on 10 buildings, expanding renewable energy and cutting electricity costs.
+- **Why Iowa needs plug-in  solar  - Sun Courier** — google.com | 2026-12-11 14:07 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.sun-courier.com/opinion/2026/12/11/why-iowa-needs-plug-in-solar/&ct=ga&cd=CAIyHzU3MjY0NTI1NmRlNjk4NWI6Y29tOnpoLUNOOlVTOkw&usg=AOvVaw3IjJe8TKkITVtF7YFQ-Rav
+  > Legislation  could require all plug-in  solar  units to meet national safety certifications designed specifically for  home  outlets. Modern kits ...
 
-## Google Alerts · 重点公司（45 条）
+## Google Alerts · 重点公司（36 条）
 
-- **Powerbanks für die Feiertage: Anker, Ugreen und  EcoFlow  im Angebot | iphone-ticker.de** — google.com | 2026-12-11 09:38 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.iphone-ticker.de/powerbanks-fuer-die-feiertage-anker-ugreen-und-ecoflow-im-angebot-292575/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3D1kS2Hny6GgmC_2FA3s8r
-  > Passend zu den Weihnachtsreisen sind Powerbanks von Anker, Ugreen und  EcoFlow  günstiger erhältlich. Drei Modelle mit integriertem USB-C-Kabel im ...
-- **Meet Montpellier, Store the Green Future |  MARSTEK  x EnerGaïa Forum 2026** — google.com | 2026-12-11 09:02 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://marstekenergy.com/blogs/news/meet-montpellier-store-the-green-future-marstek-x-energaia-forum-2026&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw3-9LiNjfJ35w7moaeGpcJq
-  > MARSTEK  will continue to deeply cultivate the European residential energy storage sector and promote the synergetic application of solar and storage.
-- **Новосанжарська громада передала зарядну станцію  EcoFlow  для земляка зі 110-ї ОМБр** — google.com | 2026-12-11 08:11 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://exo.in.ua/news/79073&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0ULNjtvNWw8uophXK-T_zs
-  > 7 грудня у Новосанжарській громаді передали зарядну станцію  EcoFlow  DELTA 2 матері місцевого захисника для подальшої відправки сину на фронт.
-- **World record: China launches the most powerful compressed air energy storage station** — google.com | 2026-12-11 08:10 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://expert.com.ua/en/240020-stantsiya-zberigannya-energiyi-u-stysnenomu-povitri.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3U3G-JibpJaTKvoUVsvycu
-  > How the innovation station works · Huawei Mate new: 6.57-inch micro-expanded screen in development ·  EcoFlow  Rapid Pro 320W station – charging station ...
-- **Unsere Produkte der Woche - Photovoltaik.eu** — google.com | 2026-12-11 08:05 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.photovoltaik.eu/solarspeicher/unsere-produkte-der-woche-62&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw07gmIPuPFku0B0h__czrZ9
-  > Sigenergy  stellt eine neue Wallbox für bidirektionales Laden vor und Zambelli bringt ein Rinnenhaken-Set für Solarpaneele von Roma. Das sind ...
-- **EcoFlow  RIVER 260 Gen4 Powerstation im Test - Hartware.net** — google.com | 2026-12-11 06:53 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.hartware.de/2026/12/10/ecoflow-river-260-gen4-powerstation-im-test/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw37SZRUeG7OYG6-9Xj3dp68
-  > Zur Markteinführung legt  EcoFlow  bei qualifizierten Käufen den USB-C-Adapter mit 12-Volt-Kfz-Steckdose bei. Im regulären Angebot ist er nicht ...
-- **За результатами тестів назвали найкращу зарядну станцію 2026 року — не  EcoFlow  (фото)** — google.com | 2026-12-11 05:48 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://1news.com.ua/tsikave/za-rezultatamy-testiv-nazvaly-najkrashhu-zaryadnu-stantsiyu-2026-roku-ne-ecoflow-foto.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3RVZ1wFaSSXEsASHeCtuIT
-  > За результатами тестів назвали найкращу зарядну станцію 2026 року — не  EcoFlow  (фото). 11 Грудня 2026 07:46. 40. Зарядна станція Bluetti Elite 200 V2 ...
-- **진화한 4가지 신기능과  EcoFlow ·Jackery 비교로 알아보는 선택해야 할 이유 - note** — google.com | 2026-12-11 04:20 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://note.com/shinkouya_1453/n/n5accbe8266ac%3Fhl%3Dko&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1v45N_lxM9LK6wU1h_Ap76
-  > 본 기사에서는 BLUETTI Apex 300 V2의 사양이나 구형 모델로부터의 진화점, 동급 라이벌 기기인  EcoFlow  DELTA Pro 3나 Jackery 휴대용 전원 3000 New와의 철저 ...
-- **Marre des panneaux solaires qui gâchent l'esthétique de votre toit ? ☀️Place aux tuiles solaires !** — google.com | 2026-12-11 00:52 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.mac4ever.com/videos/4261-marre-des-panneaux-solaires-qui-gachent-l-esthetique-de-votre-toit-place-aux-tuiles-solaires&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1waYU6zUvCsYDjXkb4ybh5
-  > Marre des panneaux solaires qui gâchent l'esthétique de votre toit ? ☀️Place aux tuiles solaires ! ... Test  Marstek  ...
-- **Test  Marstek  Venus E Mini : la mini-batterie de secours solaire ! - Mac4Ever** — google.com | 2026-12-11 00:09 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.mac4ever.com/videos/4263-test-marstek-venus-e-mini-la-mini-batterie-de-secours-solaire&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1yRFoD9__ThXtgmSe1Wgj8
-  > Vidéo : Test  Marstek  Venus E Mini : la mini-batterie de secours solaire !
-- **Test  Marstek  Venus E MINI : la mini-batterie solaire de secours idéale ? - Mac4Ever** — google.com | 2026-12-11 00:09 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.mac4ever.com/videos/4262-test-marstek-venus-e-mini-la-mini-batterie-solaire-de-secours-ideale&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2vT4I7PN8qgQSRCM-WriIK
-  > Vidéo : Test  Marstek  Venus E MINI : la mini-batterie solaire de secours idéale ?
-- **Tesla  Engineer: New  Battery  Preconditioning Feature Can Be Used As a Range Extender** — google.com | 2026-12-10 21:41 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.notateslaapp.com/news/5170/tesla-engineer-new-battery-preconditioning-feature-can-be-used-as-a-range-extender&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2gTJE4ZFjFG-ocYMtUVS_c
-  > Tesla's  Wes Morrill says manual  battery  preconditioning can add a little range in the cold, thanks to the heat pump. Here's how it works.
-- **Anker SOLIX 4 gegen  EcoFlow  Stream Ultra X: Wer ist besser?! - home&smart** — google.com | 2026-12-10 21:35 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/wer-ist-besser-anker-solix4-ecoflow-stream-ultra-x-0206-492388&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1pXsTMMzgjHm2VQ9buc_2Z
-  > Anker SOLIX 4 gegen  EcoFlow  Stream Ultra X: Wer ist besser?! Mit der Anker SOLIX Solarbank 4 E5000 Pro und dem bereits bekannten  EcoFlow  STREAM Ultra ...
-- **New device turns three plug-in batteries into a 30 kWh whole-home backup system** — google.com | 2026-12-10 21:15 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://tech.yahoo.com/home/articles/device-turns-three-plug-batteries-205300545.html&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1dLEapYbvcCLTNktrARFiu
-  > Marstek  saw a role for professional installation services alongside its focus on AC-coupled hardware, which was intended to expand storage choices for ...
-- **California Park Fire arsonist gets 34 years to life after prosecutors say he willfully caused fire** — google.com | 2026-12-10 21:09 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.thecooldown.com/outdoors/california-park-fire-arsonist-sentence-prison/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw34I2FvVG58poT5o3-5BT2z
-  > Marstek  said that European customers had bought more than 400,000 Venus E-series batteries since the line's 2024 launch. Two years later, the ...
-- **Marstek  Venus E Mini Review: The Mini Solar Backup Battery! - YouTube** — google.com | 2026-12-10 20:56 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://youtu.be/3tE59_SwtsU%3Fis%3Dvne5pmGkxGHaZta_&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0mlnAwkcTl02YmH2IoHC3g
-  > Test  Marstek  Venus E MINI : la mini-batterie solaire de secours idéale ? (+ code promo  Marstek ) : https://mac4ever.com/199511 -5% avec le code ...
-- **Besoin d'électricité partout où vous allez ?  Jackery  a la solution! #camping - Mac4Ever** — google.com | 2026-12-10 19:37 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.mac4ever.com/videos/4260-besoin-d-electricite-partout-ou-vous-allez-jackery-a-la-solution-camping&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw362N4QhKScdOqIzQBDmODe
-  > Besoin d'électricité partout où vous allez ?  Jackery  a la solution! ⚡#camping · Une nouvelle batterie solaire pour la maison débarque chez Fox au ...
-- **Powerness:  EcoFlow  Stream 5000 mit 4 x 500 Watt Solarmodule und Smart Meter - n-tv.de** — google.com | 2026-12-10 19:17 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.n-tv.de/incoming/EcoFlow-Stream-5000-mit-4-x-500-Watt-Solarmodule-und-Smart-Meter-id31632070.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1hI3XWMpz_czzBHSd5BK67
-  > StartseiteImporte. Powerness:  EcoFlow  Stream 5000 mit 4 x 500 Watt Solarmodule und Smart Meter. ntv Nachrichtenfernsehen.
-- **Zendure  Weihnachts-Sale: Bis zu 1.100 Euro Rabatt auf Balkonkraftwerke mit Speicher und ...** — google.com | 2026-12-10 19:16 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/zendure-weihnachts-sale-bis-zu-1100-euro-rabatt-auf-balkonkraftwerke-und-speicher-0006-956892&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw0_jB315oBai5zRebbsqKss
-  > Zendure  Weihnachts-Deals: vier Speicher-Bundles bis zu 1.100 € günstiger, mit Gratis-Extras. Welches Set zu dir passt, ...
-- **Heybike offers up to $858 Christmas e-bike savings + exclusive lows from $799, Anker ... - Electrek** — google.com | 2026-12-10 19:11 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://electrek.co/2026/12/10/heybike-christmas-sale-e-bike-anker-solocam-e42-4k-solar-camera-more/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0hDjPHYg6Pfzdgcjfb7zmD
-  > We've also got the ongoing deals from the past days at the bottom of the page, like  EcoFlow's  latest 48-hour flash sale that ends tonight, amongst ...
-- **Google supports training quantum specialists in Illinois - HiTech.Expert** — google.com | 2026-12-10 18:12 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://expert.com.ua/en/240044-google-pidtrimue-pidhotovku-kvantovih-fahivciv-v-illinoysi.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw31bYOnw6iusmfswZEiOdAN
-  > ...  Ecoflow ". Google's search trends of the year: blackout schedules,  Ecoflow , and iPhone 18 Pro Max · ASUS Enterprise Protection and AI Technologies for ...
-- **де у Бучі можна підтримати техніку в роботі під час відключень електроенергії - Ukr.net** — google.com | 2026-12-10 18:07 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.ukr.net/news/details/kyiv/120927618.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1HfPYWW665K6qwKDiGpRwA
-  > Від заряджання смартфона до використання  EcoFlow : де у Бучі можна підтримати техніку в роботі під час відключень електроенергії. 10 грудня о 09:46.
-- **Jackery  Explorer 2000 v2 : station électrique de 2042 Wh - LaboMaison** — google.com | 2026-12-10 17:13 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://labomaison.com/maison/station-electrique/jackery-explorer-2000-v2/&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw1rB-erZN5d5rWZEI10LPvo
-  > Jackery  Explorer 2000 v2 : batterie LFP de 2042 Wh, 2200 W sur deux prises 230 V, 17,5 kg, recharge secteur en 103 min et bascule en 20 ms.
-- **单款月销突破万件，美国户外电源市场迎来年末热潮 - 充电头网** — google.com | 2026-12-10 16:19 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.chongdiantou.com/archives/1796887649499.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1WstoXK8tkG5rHM6dVa8Qw
-  > 2  ECOFLOW  DELTA 3 Classic Portable Power Station. 榜单Top2的是 ECOFLOW 正浩DELTA 3 Classic户外电源，内置1024Wh磷酸铁锂电池，支持1800W额定输出 ...
-- **Это не  EcoFlow : названа лучшая зарядная станция 2026 года по итогам тестов (фото)** — google.com | 2026-12-10 16:05 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://focus.ua/digital/777864-eto-ne-ecoflow-nazvana-luchshaya-zaryadnaya-stanciya-2026-goda-po-itogam-testov-foto&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw02v4BGWAgvD21cn_s-hh8L
-  > Bluetti Elite 200 V2 рассчитана на одновременную работу с несколькими устройствами, в том числе с некоторыми энергоемкими бытовыми приборами. Она ...
-- **Це не  EcoFlow : названо найкращу зарядну станцію 2026 року за результатами тестів (фото)** — google.com | 2026-12-10 15:55 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://focus.ua/uk/digital/777864-ce-ne-ecoflow-nazvano-naykrashchu-zaryadnu-stanciyu-2026-roku-za-rezultatami-testiv-foto&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0HZzJkpvsTA6Ihc8vE9Wdc
-  > Bluetti Elite 200 V2 розрахована на одночасну роботу з кількома пристроями, включно з деякою вимогливою побутовою технікою.
-- **Yuma-Deal:  Jackery  SolarVault 3 Pro Max im Set 32 Prozent günstiger - home&smart** — google.com | 2026-12-10 15:21 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/solarvault-3-pro-max-set-angebot-0051-935801&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw2OHRdWE25ioBumutslbu86
-  > Jackery  SolarVault 3 Pro Max + 2.000-W-Balkonkraftwerk bei Yuma für 1.149 € statt 1.699 €. Mit BP2500-Zusatzakku für 1.599 €.
-- **Weihnachtsangebote bei  Zendure : Bis zu 45 Prozent Rabatt auf Solarspeicher** — google.com | 2026-12-10 15:17 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.infranken.de/ratgeber/pi/weihnachtsangebote-bei-zendure-rabatt-solarspeicher-photovoltaik-batteriespeicher-art-6417535&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw3KHk-5c7yuSLQPJWAxTg8D
-  > Pünktlich zu Weihnachten reduziert  Zendure  ausgewählte SolarFlow-Speicherlösungen um bis zu 45 Prozent – inklusive attraktiver Gratis-Zugaben. Wir ...
-- **Переяславка зазнала фінансових збитків через придбання зарядної станції – дайджест** — google.com | 2026-12-10 15:12 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://nmiu.com.ua/pereyaslavka-zaznala-finansovyh-zbytkiv-cherez-prydbannya-zaryadnoyi-stancziyi-dajdzhest/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2wB4Lv0Xzoc78WJqYoBDwV
-  > Шахрайство під час онлайн-покупки зарядної станції  Marstek  Venus E30: звернення мешканки Переяслава до поліції 9 грудня.
-- **Як керувати станцією  MARSTEK  зі смартфона та стежити за відключеннями світла** — google.com | 2026-12-10 15:02 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://hromadske.ua/lifestyle/275701-iak-keruvaty-stantsiyeiu-marstek-zi-smartfona-ta-stezyty-za-vidkliuchenniamy-svitla&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1B2K2xeTN1W_zpx4AaEcAz
-  > До одного облікового запису можна додати кілька станцій  MARSTEK . Станція  MARSTEK  надано hromadske. YASNO Mobile також повідомляє про планові та ...
-- **Tesla  Halts Gen 3 Wall Connector Installs in EU Ahead of 2027 Charging Rules** — google.com | 2026-12-10 14:44 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://driveteslacanada.ca/news/tesla-gen-3-wall-connector-eu-installation-halt-2027/&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0MAOzc4_Iprw4ypSvjmspX
-  > According to Servman, a certified Tesla installer in Belgium, Tesla ... European  Tesla Powerwall  deployment crosses 1 GWh · Tesla offering test ...
-- **EcoFlow  Stream 5000 im Test: Wie gut ist der neue Solarspeicher? - n-tv.de** — google.com | 2026-12-10 14:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.n-tv.de/shopping-und-service/EcoFlow-Stream-5000-im-Test-Wie-gut-ist-der-neue-Solarspeicher-id31630655.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0X3jvbAiRmQddwZcAX-xw8
-  > Passt zu Balkonkraftwerk und PV-Anlage: Der Hands-on-Bericht zum  EcoFlow  Stream 5000 verrät Vor- und Nachteile des Speichers.
-- **Marstek  Venus 3.0: як домашній накопичувач  Marstek  допомагає пережити відключення світла** — google.com | 2026-12-10 14:30 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://delo.ua/news-companies/marstek-venus-30-yak-domasnii-nakopicuvac-marstek-dopomagaje-pereziti-vidklyucennya-svitla-478002/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0-w_yAyGZfppBVMVyX1kKo
-  > Marstek  Venus E 3.0: Чому важливо мати власний енергетичний резерв вдома. Відключення світла — це вже не рідкість для багатьох українців, ...
-- **AC-Speicher für unter 800 Euro: Warum schlaue Haushalte günstigen Strom inzwischen speichern** — google.com | 2026-12-10 14:24 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/ac-speicher-fuer-unter-800-euro-warum-schlaue-haushalte-strom-einfach-speichern-0010-405942&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw0kkQ6DMMnYskr_TdTTSXAu
-  > Zendure  SolarFlow 1600 AC+ mit AB2000L im Weihnachts-Sale: 3,84 kWh Speicher für 799 € und Power Strip für nur 1 €. Alle Infos hier.
-- **Weihnachtsdeals 2026: 3 Balkonkraftwerk-Speicher jetzt bis zu 59 % günstiger** — google.com | 2026-12-10 14:15 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/balkonkraftwerk-speicher-weihnachtsdeals-2026-100106&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw0XtvvPWK7Eg5o2sk47ggQ3
-  > Zendure  SolarFlow 2400 Pro, Solakon ONE und EcoFlow STREAM Max zu Weihnachten bis zu 59 % günstiger ➜ Welcher Speicher passt zu dir?
-- **Je energierekening in 2027: met deze 7 slimme trucs kun je flink besparen - iPhoned** — google.com | 2026-12-10 13:57 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.iphoned.nl/deals/7-trucs-besparen-energierekening-2027/%3Famp&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw3pPvDwHmJA8VWwg1ALEarM
-  > Voor  Zendure  krijg je 8% extra korting met onze code: Android08. Let op deze actie geldt niet voor de  Zendure  SolarFlow 2400 AC+ of 2400 Pro.
-- **Verzekeraars stellen stengere eisen voor thuisbatterij - DroidApp** — google.com | 2026-12-10 13:52 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.droidapp.nl/nieuws/verzekeraars-stengere-eisen-thuisbatterij/&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw2XUoP-2Uy1sjcJkr2zea9j
-  > DroidApp heeft verschillende thuisbatterijen gereviewd de afgelopen tijd. Denk aan de SAMDUO Nex E6000 en de  Zendure  SolarFlow 2400AC+ en HomeWizard ...
-- **What Solar Installers Want You To Know In 2027 - SolarQuotes** — google.com | 2026-12-10 13:48 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.solarquotes.com.au/blog/what-solar-installers-want-you-to-know-in-2027/&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0DR8EU3L2qbBjGhtLIlnPM
-  > A three-phase version of  Tesla's Powerwall  3 was among the products installers were looking forward to, along with new offerings from Sungrow and ...
-- **【新発売】最大158W！ Jackery のミニポータブル電源！ #ガジェット # jackery  ... - YouTube** — google.com | 2026-12-10 13:38 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DUjugYiEYFx8&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw3myKTS2dO7RsaaZD9ygPAq
-  > This content isn't available. 【新発売】最大158W！ Jackery  ...
-- **ポータブル電源（1kWhクラス） 4機種を公式の仕様で比較【重さ・充電時間・1Whあたり価格】** — google.com | 2026-12-10 13:37 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DsLL5cOenmt8&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw3ydt_3OdloupxT0KLGvvfh
-  > ...  Jackery +1000+New+V3&tag=salelabyt-22 Solix C1000 Gen 2 購入リンク： ...  Jackery ・EcoFlow は 12/14 0時までのセール価格。Anker は公式店で ...
-- **Ein Dorf in Niederbayern verzweifelt an Solaranlagen-Problem: Landesbeirat verrät, wie ihr ...** — google.com | 2026-12-10 12:54 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.gamestar.de/artikel/tauben-unter-solarmodulen-schutz-landesbeirat,3464827.html&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw0Zc-fs5ckPCfwqzm7oy2Jw
-  > Sogar ein wenig Biegen verträgt das Panel. 79 €. zu Amazon.  Jackery  Explorer 1000 v2. Die LFP-Powerstation bietet viele ...
-- **Marstek  B2500 per ESP32-Umbau lokal in Home Assistant - SmarthomeAssistent** — google.com | 2026-12-10 11:40 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.smarthomeassistent.de/marstek-b2500-esp32-home-assistant-lokal/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2F2YVN6h9Ci-BnRqO_iGzh
-  > Den  Marstek  B2500 gibt es jetzt auch ganz ohne Cloud, allerdings nur mit Lötkolben. Der Entwickler Linus Dietz hat das eingebaute WLAN-Modul ...
-- **Solarstrom für 2027:  Zendure  reduziert seine Solarspeicher | ifun.de** — google.com | 2026-12-10 11:10 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.ifun.de/solarstrom-fuer-2027-zendure-reduziert-seine-solarspeicher-297138/&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw20MFJvEOqcX6R5vUT-rEtY
-  > Zendure  startet seine Weihnachtsangebote. Die SolarFlow-Speicher für Balkonkraftwerke und bestehende Solaranlagen sind bei anderen Händlern teils ...
-- **Goed nieuws voor bezitters van thuisbatterijen: dubbele energiebelasting wordt aangepakt - XGN** — google.com | 2026-12-10 10:23 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.xgn.nl/nieuws/goed-nieuws-voor-bezitters-van-thuisbatterijen-dubbele-energiebelasting-wordt-aangepakt&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw3pKOozjQd87oReX-qwmIHU
-  > Het is daarom verstandig om dit rechtstreeks bij je leverancier na te vragen.  Zendure  2400AC+ – Thuisbatterij voor zonnepanelen – ...
-- **#KoSaService # EcoFlow  #Bluetti #powerstation #IrpinServiceCenter #blackout #electricity ...** — google.com | 2026-12-10 10:18 UTC
-  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DI-zMawN3Mn0&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2qKNdQNwIui8UQ48fS5ers
-  > Vitac, Solar Power,  EcoFlow , Bluetti чи паверстанції без написів — які бренди частіше заїжджають до нас у ремонт? У сервісному центрі KoSa ...
+- **Kordon.Media Buys Power and Medical Gear With London Donations | Wisevoter** — google.com | 2026-12-12 09:00 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://wisevoter.com/world/2026/12/12/kordon-media-london-donations-sumy-newsroom&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0A3zKak-j0eLvHD0EWJSAq
+  > Of that, £5,677.93 went to three  EcoFlow  Delta 3 Ultra power stations and 21 power banks, £661.73 to 20 electric blankets, and £3,253.97 to 30 ...
+- **Énergaïa 2026 :  FoxESS  dévoile l'Avocado S28, une batterie évolutive de 2,6 à 15,8 kWh** — google.com | 2026-12-12 05:20 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.maison-et-domotique.com/176732-energaia-2026-foxess-devoile-lavocado-s28-une-batterie-evolutive-de-26-a-158-kwh/&ct=ga&cd=CAIyHDQ2MjE5YWUzYzNkYTEwMzI6Y29tOmVuOlVTOkw&usg=AOvVaw0GrF_N1diak-8JHTDq8f1k
+  > FoxESS  est un fabricant chinois fondé en 2019, dont le siège est à Wenzhou, avec des centres de recherche à Wuxi, Shanghai et Wuhan. Six ans plus tard ...
+- **「YAMANASHI COFFEE FES 2026」をポータブル電源でサポート｜Infoseekニュース** — google.com | 2026-12-12 04:51 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://news.infoseek.co.jp/article/prtimes_000000268_000050601/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2qOUqu7c426r-EgVwz39LS
+  > ポータブル電源およびクリーンエネルギー技術のリーディングカンパニー、 EcoFlow  Technology Japan株式会社（東京都中央区、以下 EcoFlow ）は、2026年12月19 ...
+- **「YAMANASHI COFFEE FES 2026」をポータブル電源でサポート - PR TIMES** — google.com | 2026-12-12 01:04 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://prtimes.jp/main/html/rd/p/000000268.000050601.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2k5j7SEPbx9zaScYqVaBsn
+  > EcoFlow  Technology Japan株式会社のプレスリリース（2026年12月12日 10時00分）「YAMANASHI COFFEE FES 2026」をポータブル電源でサポート.
+- **EcoFlow  Expansion Hack: Add 2.56 kWh with One 48V Battery - YouTube** — google.com | 2026-12-11 22:06 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DvlxSHcZoVOY&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2-OdJ9__dWQ1Ye91ra_E47
+  > One battery. One cable. 2.56 kWh of added rated capacity. See how we pair a WattCycle 48V 50Ah GC2 LiFePO₄ battery with an  EcoFlow  power station ...
+- **EcoFlow  River Max Battery Repacking and Capacity Test - YouTube** — google.com | 2026-12-11 21:46 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DnwMdIzG74CA&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0x8FuNGt2DY7TEnIeeTf_h
+  > EcoFlow  River Max Battery Repacking and Capacity Test. @pro_electro_ua 51 likes 1K views 5h ago. Auto-dubbed. more. Subscribe ...
+- **MINUS 20°C?  Tesla's POWERWALL  3P can handle that. Tesla's three-phase home battery ... - X** — google.com | 2026-12-11 21:29 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://x.com/MarioNawfal/status/2131499263213629920/video/1&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1OGddsVSfd09AGIXfd-nMZ
+  > MINUS 20°C?  Tesla's POWERWALL  3P can handle that. Tesla's three-phase home battery is heading to Sweden, with a built-in heating system to keep it ...
+- **Tesla's  2026 Passport Is Like Spotify Wrapped for Your Car [VIDEO]** — google.com | 2026-12-11 20:46 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.notateslaapp.com/news/5175/teslas-2026-passport-is-like-spotify-wrapped-for-your-car-video&ct=ga&cd=CAIyHGI3ODQwOTVhM2EzMWYzMTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0SLV9gDZkW_Cgo1wS6c9Zq
+  > Tesla's  Spotify Wrapped-style year in review is here, with FSD rankings, charging stats, badges, and a new Recharged recap for  Powerwall  owners.
+- **Neue EURONICS, Expert, Notebooksbilliger und weitere Deals und Gutscheine am 11.12.26 - S24** — google.com | 2026-12-11 20:44 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://smartphones24.org/deals/euronics-expert-deals-gutscheine-11-12-2026&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw0_IzdX0A04bQndPS_ufdmA
+  > Enthalten sind Angebote von EURONICS, Expert, Notebooksbilliger und  Jackery . Deal-Übersicht. EURONICS (2); Expert (9); Notebooksbilliger (1);  Jackery  ...
+- **【Amazonタイムセール】 EcoFlow  RAPID 10000mAh 45W モバイルバッテリー PB515 ブラックが ...** — google.com | 2026-12-11 19:53 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.appbank.net/2026/12/11/iphone-news/3200220.php&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw2PPVPDlZbvHex4uoIJaljU
+  > EcoFlow  RAPID 10000mAh 45W モバイルバッテリー PB515 のブラックが、Amazonタイムセールで3390円になっています。過去価格3640円から250円引き、割引率 ...
+- **Jackery  Explorer 1000 v2 Review: A Basic Power Station Done Right** — google.com | 2026-12-11 19:43 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.popularmechanics.com/home/tools/a74667685/jackery-explorer-1000-v2-power-station-review/&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw0TwT4Vp3e8FnSAHWdh6Jy8
+  > We tested the  Jackery  Explorer 1000 v2 power station to see how well it handles refrigerators, heaters, solar charging, and everyday backup power ...
+- **Navee NT5 Ultra X scooter $850 low ($1,150 off), Anker security devices 61% off, Yozma IN ...** — google.com | 2026-12-11 19:10 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://electrek.co/2026/12/11/navee-nt5-ultra-x-scooter-anker-security-devices-yozma-in-10-pro-e-dirt-bike-more/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1lqcQilW3fwEb8qo1uMbad
+  > Score $275 Christmas savings on  EcoFlow's  new 3,072Wh DELTA 3000 Gen4 power station at $1,424, more. As part of  EcoFlow's  ongoing Christmas Holiday ...
+- **EcoFlow  постійно в розетці: чи шкодить режим ДБЖ? - YouTube** — google.com | 2026-12-11 19:07 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DJSePfbYH9-s&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1emp-IlFaeJkUr4gNdwMoa
+  > Підключили котел або комп'ютер до  EcoFlow , а зарядну станцію — до розетки? Це підключення для автоматичного резервного живлення, ...
+- **Чеський край передав Київщині 190 зарядних станцій на 500 тис. євро - Kyiv.news** — google.com | 2026-12-11 18:44 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://kyiv.news/misto-infrastruktura/cheskyi-krai-peredav-kyivshchyni-190-zariadnykh/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1XwnEhOT8vlhG_UN6PB7l5
+  > Київська область отримала від партнерів із Середньочеського краю (Чехія) великий пакет енергообладнання: 190 зарядних станцій  EcoFlow  із сонячними ...
+- **Чеський край передав Київщині 190 зарядних станцій на 500 тис. євро - Ukr.net** — google.com | 2026-12-11 18:44 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ukr.net/ru/news/details/kyiv/120946263.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0F6ocvr82uumDWEk4IOgJ-
+  > Київська область отримала від партнерів із Середньочеського краю (Чехія) великий пакет енергообладнання: 190 зарядних станцій  EcoFlow  із ...
+- **SOLIX 4 gegen  EcoFlow  Stream Ultra X: Es kann nur einen Gewinner geben - home&smart** — google.com | 2026-12-11 18:28 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/anker-solix4-ecoflow-stream-ultra-x-vergleich-0207-492388&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0V3tc5fLD3kcxrFRD2uEx4
+  > SOLIX 4 gegen  EcoFlow  Stream Ultra X: Es kann nur einen Gewinner geben. Mit der Anker SOLIX Solarbank 4 E5000 Pro und dem bereits bekannten  EcoFlow  ...
+- **Score $275 Christmas savings on  EcoFlow's  new 3,072Wh DELTA 3000 Gen4 power ...** — google.com | 2026-12-11 18:09 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://9to5toys.com/2026/12/11/ecoflow-3072wh-delta-3000-gen4-power-station/&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0QYqXrwnYn50RmEkpeWUKP
+  > As part of  EcoFlow's  ongoing Christmas Holiday Sale event, with bonus savings, FREE gifts, and more, you can currently grab the latest DELTA 3000 ...
+- **On fait le point sur le salon EnerGaïa avec Caroline Gignon, sa responsable ! #energaia2026** — google.com | 2026-12-11 17:58 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.mac4ever.com/videos/4264-on-fait-le-point-sur-le-salon-energaia-avec-caroline-gignon-sa-responsable-energaia2026&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw2n0NvFkSRwNSD-P0wHdMxF
+  > On fait le point sur le salon EnerGaïa avec Caroline Gignon, sa responsable ! ⚡ #energaia2026 ... Test  Marstek  ...
+- **Garder son électricité solaire pour le soir :  FoxESS  dévoile sa batterie Avocado S28 à EnerGaïa** — google.com | 2026-12-11 17:15 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.futura-sciences.com/tech/actualites/batterie-garder-son-electricite-solaire-soir-foxess-devoile-batterie-avocado-s28-energaia-140099/&ct=ga&cd=CAIyHDQ2MjE5YWUzYzNkYTEwMzI6Y29tOmVuOlVTOkw&usg=AOvVaw1ZYZj7Xm3uPHNd-8hXkL0d
+  > Tous les modules utilisent des cellules lithium-fer-phosphate, dites LFP.  FoxESS  indique une profondeur de décharge de 90 %, c'est-à-dire la part de ...
+- **Киевская область получила партию  EcoFlow  от чешских партнеров – ОВА** — google.com | 2026-12-11 17:12 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://ru.interfax.com.ua/news/general/1251181.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3ya-VvE7GMcM8tCDqvp_ez
+  > Громады Киевской области получили мощные зарядные станции  EcoFlow  от партнеров из Среднечешского края, сообщил глава Киевской областной военной ...
+- **Київщина отримала партію  EcoFlow  від чеських партнерів – ОВА - Інтерфакс-Україна** — google.com | 2026-12-11 17:12 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://interfax.com.ua/news/general/1251180.html&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw06YpqFE-eL9x4l2tDW0mxJ
+  > Громади Київщини отримали потужні зарядні станції  EcoFlow  від партнерів із Середньочеського краю, повідомив очільник Київської обласної військової ...
+- **MARSTEK  назвав п'ять помилок при виборі зарядної станції ‣ ZNAJ.ORG** — google.com | 2026-12-11 17:08 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://znaj.org/marstek-nazvav-pyat-pomylok-pry-vybori-zaryadnoyi-stancziyi/&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw1ccW2CBLqmwykKLdTL3xNi
+  > Наприклад, модель  MARSTEK  VENUS E 3.0 має ємність 5,12 кВт·год та резервний вихід потужністю 2,5 кВА. Якщо одночасно увімкнути чайник на 2 кВт і ...
+- **Nulleinspeisung lohnt sich nur mit dem richtigen Speicher - home&smart** — google.com | 2026-12-11 16:32 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/nulleinspeisung-lohnt-sich-richtiger-speicher-0121-468069&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw0_dB9OZAA3oZMx5ZuQ3vVk
+  > Unsere Empfehlung: Die beste Entlade-Effizienz im Feldtest 2026 erreichten der  Zendure  SolarFlow 800 Pro und der SunEnergyXT 500. Preis-Leistungs ...
+- **Jackery vs. Anker &  EcoFlow : Drei Speicher um die 1.000 Euro - inFranken.de** — google.com | 2026-12-11 16:25 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.infranken.de/ratgeber/verbraucher/jackery-vs-anker-ecoflow-drei-speicher-um-die-1000-euro-art-6357065&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1LG5Toho5_7nph8GlswYcN
+  > Jackery schickt den SolarVault 3 Pro MAX gegen Anker Solarbank 3 Pro und  EcoFlow  STREAM Ultra X ins Rennen. Wir zeigen, wo jeder Speicher um 1.000 ...
+- **Быстрая зарядка, 16 портов и средняя цена: эксперты посоветовали альтернативу ...** — google.com | 2026-12-11 16:23 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://focus.ua/digital/778019-bystraya-zaryadka-16-portov-i-srednyaya-cena-eksperty-posovetovali-alternativu-ecoflow-foto&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw0WWFYJD-G8tEElOl_J2W-g
+  > Oscal PowerMax 2400 отличается широким выбором выходных портов, а также более привлекательной ценой, чем крупные модели от  EcoFlow , Bluetti или Anker.
+- **Zendure  SolarFlow 2400 Pro : batterie solaire 2,4 kWh - LaboMaison** — google.com | 2026-12-11 15:32 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://labomaison.com/maison/batterie-solaire/zendure-solarflow-2400-pro/&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw2PlqRjC4r90tfpCmGbFuAe
+  > Zendure  SolarFlow 2400 Pro : batterie solaire LFP de 2,4 kWh, 4 entrées MPPT de 3000 W, 2400 W vers la maison, prise de secours, extensible à 16,8 ...
+- **Polska marka OZE w gronie czołowych instalatorów  Sigenergy  - wPolityce.pl** — google.com | 2026-12-11 15:28 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://wpolityce.pl/spoleczenstwo/polska-marka-oze-w-gronie-czolowych-instalatorow-sigenergy,378093&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw3BV1KTDGbyuFjeDKmGheiY
+  > Defro Energy dołączyło do grona platynowych partnerów instalatorskich  Sigenergy , międzynarodowego producenta systemów magazynowania i zarządzania ...
+- **Anker vs.  Marstek : Wenn SOLIX auf Jupiter trifft - home&smart** — google.com | 2026-12-11 15:26 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/top-stromspeicher-vergleich-duell-aner-und-marstek-0046-100314&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw3wyOdi0_tIug-peUrThuir
+  > Anker SOLIX 3 oder  Marstek  Jupiter C Plus? Wir zeigen in diesem Artikel welche Eigenschaften die beiden Speicher unterscheidet und welches Modell in ...
+- **Adieu les Ecoflow : les proprios ont découvert ce kit de panneaux solaires  Zendure  à** — google.com | 2026-12-11 15:21 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.ouest-france.fr/shopping/maison-jardin/maison/adieu-les-ecoflow-les-proprios-ont-decouvert-ce-kit-de-panneaux-solaires-zendure-a-880-euros-facile-a-installer-en-decembre-2026-81d946e8-f488-11f1-af69-3079f260c458&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw1qwSVP-NCTg9ZdqlRQMMxx
+  > Avec  Zendure , vous pouvez produire votre propre électricité, même depuis votre balcon ! Le kit SolarFlow 2400 Pro comprend 4 panneaux solaires et ...
+- **Powerstation im Winter: Dieser Fehler kann den Akku schädigen - COMPUTER BILD** — google.com | 2026-12-11 15:17 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.computerbild.de/artikel/News-Energie-Powerstation-im-Keller-Dieser-Fehler-kann-den-Akku-im-Winter-ruinieren-59b8b29-41236627.html&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw1GRiuyRCq8jjclGKxSWbPF
+  > Wer seine Powerstation im Winter monatelang leer abstellt, riskiert dauerhafte Akkuschäden. So lagern Sie Anker, Bluetti, EcoFlow und  Jackery  ...
+- **Hammer-Leistung, starker Preis! Diese vier Balkonkraftwerke bieten jeweils 5 kWh Speicher** — google.com | 2026-12-11 14:58 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.homeandsmart.de/hammer-leistung-starker-preis-balkonkraftwerke-5kwh-speicher-0067-100492&ct=ga&cd=CAIyHDc1NDM0ZmIzYTQ3OWY2MjM6Y29tOmVuOlVTOkw&usg=AOvVaw0VNH4jEQIJfWSisLiXiaFx
+  > Vier Balkonkraftwerk-Sets mit 5-kWh-Speicher ab 1.509 Euro: EcoFlow STREAM 5000, Anker Solarbank 4 Pro und  Jackery  im Vergleich – mit Preisen und ...
+- **【Amazonタイムセール】 EcoFlow  RAPID Pro 3-in-1モバイルバッテリー ダークグレー ... - AppBank** — google.com | 2026-12-11 14:30 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.appbank.net/2026/12/11/iphone-news/3200214.php&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw3QmCFreV41IZbHDIwCMAfq
+  > Amazonのタイムセールで、 EcoFlow  RAPID Pro 3-in-1モバイルバッテリー ダークグレーが5999円で販売されています。過去価格の6290円から291円引き、割引率 ...
+- **Od polskiej techniki grzewczej do międzynarodowego wyróżnienia w branży OZE. Defro ...** — google.com | 2026-12-11 13:49 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.gazetapolska.pl/od-polskiej-techniki-grzewczej-do-miedzynarodowego-wyroznienia-w-branzy-oze-defro-energy-z-platynowym-statusem-sigenergy&ct=ga&cd=CAIyHDczMWUyYjg5M2RhYTc2NmU6Y29tOmVuOlVTOkw&usg=AOvVaw2X1A7GHmozKTbR8rLAJ921
+  > ... 2026 roku należąca do niej marka Defro Energy otrzymała w Chinach status Platynowego Instalatora  Sigenergy . To najwyższe wyróżnienie w programie.
+- **Comment un foyer français a réduit sa facture d'électricité de 26 % grâce au stockage ...** — google.com | 2026-12-11 13:47 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://stuffmagazine.fr/2026/12/11/comment-un-foyer-francais-a-reduit-sa-facture-delectricite-de-26-grace-au-stockage-intelligent-de-zendure/&ct=ga&cd=CAIyHDY4MThlYTJmNTYxYmMwM2M6Y29tOmVuOlVTOkw&usg=AOvVaw3uXGrCLc6ebiax5Z-QBOq6
+  > L'installation comprend trois unités  Zendure  SolarFlow 2400 AC et trois batteries AB3000X, pour une capacité de stockage totale de 8,64 kWh. Ensemble, ...
+- **正浩 EcoFlow 的“第二曲线”考题 - 财经- 凤凰网** — google.com | 2026-12-11 13:24 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://finance.ifeng.com/c/8ym0rJKQTCR&ct=ga&cd=CAIyHDhkNzI3ZDg4NWI0NTkxMGY6Y29tOmVuOlVTOkw&usg=AOvVaw1UQWD99LklBP6h47_O8LZT
+  > 正浩 EcoFlow 的“第二曲线”考题. 钛媒体. 12-11 18:47 来自北京. 在欧洲一些家庭用户的阳台上，往往会出现一块光伏板与一台行李箱大小的储能装置，它们通过普通 ...
+- **The charging station of your dreams! A cool, budget-friendly  Marstek  A500 Pro #elmir #quickreview** — google.com | 2026-12-11 12:19 UTC
+  https://www.google.com/url?rct=j&sa=t&url=https://www.youtube.com/watch%3Fv%3DUgQ6zX9ckFU&ct=ga&cd=CAIyHGFlYTZlYzQ3MmJkYWI4ZTQ6Y29tOmVuOlVTOkw&usg=AOvVaw0J3kNYzYApTX35xh0Br_-U
+  > Share your videos with friends, family, and the world.
 
 ## ⚠️ 信源健康
 
 **抓取失败（请检查地址是否变更）：**
-- https://news.google.com/rss/search?q=site%3Asolarpowerworldonline.com&hl=en&gl=US&ceid=US:en  （<unknown>:2:252: not well-formed (invalid token)）
-- https://news.google.com/rss/search?q=site%3Asolarmagazine.nl  （<unknown>:2:252: not well-formed (invalid token)）
+- https://www.energyireland.ie/feed/  （<urlopen error [Errno 110] Connection timed out>）
 - https://ceenergynews.com/feed/  （<unknown>:47:2: mismatched tag）
-- https://news.google.com/rss/search?q=site%3Aeconomie.gouv.fr%20%C3%A9nergie&hl=fr  （<unknown>:2:252: not well-formed (invalid token)）
 - Growatt / Sungrow / AlphaESS / Enphase / SolarEdge / Hoymiles / Deye / BYD battery…）  （<unknown>:2:0: syntax error）
 
-**窗口内 0 条（正常情况居多，连续多日为 0 才需要检查）：** 53 个源
+**窗口内 0 条（正常情况居多，连续多日为 0 才需要检查）：** 69 个源
+- https://www.pv-magazine.com/feed/
+- https://www.pv-magazine-australia.com/feed/
 - https://news.google.com/rss/search?q=solar+OR+battery+storage&gl=SE&hl=sv&ceid=SE:sv
-- https://news.google.com/rss/search?q=site%3Areuters.com&hl=en&gl=US&ceid=US:en
+- https://www.bestmag.co.uk/feed
+- https://www.powermag.com/feed/
 - https://news.google.com/rss/search?q=site%3Abundesnetzagentur.de&hl=de&gl=DE&ceid=DE:de
 - https://news.google.com/rss/search?q=site%3Akfw.de%20Speicher%20OR%20Photovoltaik&hl=de
 - https://news.google.com/rss/search?q=site%3Acurrent-news.co.uk
 - https://news.google.com/rss/search?q=site%3Asolarpowerportal.co.uk
 - https://news.google.com/rss/search?q=site:energylivenews.com+%28energy+storage%29&hl=en&gl=GB&ceid=GB:en
-- https://www.energyireland.ie/feed/
+- https://news.google.com/rss/search?q=site%3Areneweconomy.com.au
 - https://news.google.com/rss/search?q=site%3Aonestepoffthegrid.com.au
+- https://www.solarquotes.com.au/blog/feed/
 - https://news.google.com/rss/search?q=site%3Awa.gov.au%20battery&hl=en
 - https://www.utilitydive.com/feeds/news/
-- https://www.revolution-energetique.com/feed/
+- https://news.google.com/rss/search?q=site%3Asolarpowerworldonline.com&hl=en&gl=US&ceid=US:en
 - https://www.qualenergia.it/feed/
+- https://elperiodicodelaenergia.com/feed/
+- https://news.google.com/rss/search?q=site%3Asolarmagazine.nl
 - https://gramwzielone.pl/feed
 - https://wysokienapiecie.pl/feed/
 - https://www.lechodusolaire.fr/feed/
+- https://news.google.com/rss/search?q=site%3Aeconomie.gouv.fr%20%C3%A9nergie&hl=fr
 - https://www.solareb2b.it/feed/
 - https://news.google.com/rss/search?q=site:staffettaonline.com+%28accumulo+energetico%29&hl=it&gl=IT&ceid=IT:it
-- https://news.google.com/rss/search?q=energieopslag&hl=nl&gl=NL&ceid=NL:nl
 - https://energeia.nl/feed/
 - https://news.google.com/rss/search?q=site%3Arijksoverheid.nl%20energie&hl=nl
 - https://news.google.com/rss/search?q=site%3Avlaamsenutsregulator.be&hl=nl
@@ -645,26 +513,36 @@ The post  EEG und Netzpaket im Bundestag verabsc
 - https://news.google.com/rss/search?q=site%3Aee-news.ch
 - https://news.google.com/rss/search?q=site:bulletin.ch+%28energy+storage%29&hl=en&gl=CH&ceid=CH:en
 - https://news.google.com/rss/search?q=site%3Aesti.admin.ch&hl=de&gl=CH&ceid=CH:de
+- https://news.google.com/rss/search?q=site:energypress.gr+%28%CE%B1%CF%80%CE%BF%CE%B8%CE%AE%CE%BA%CE%B5%CF%85%CF%83%CE%B7+%CE%B5%CE%BD%CE%AD%CF%81%CE%B3%CE%B5%CE%B9%CE%B1%CF%82%29&hl=el&gl=GR&ceid=GR:el
+- https://solarquarter.com/feed/
 - https://news.google.com/rss/search?q=site:theinvestor.vn+%28l%C6%B0u+tr%E1%BB%AF+n%C4%83ng+l%C6%B0%E1%BB%A3ng%29&hl=vi&gl=VN&ceid=VN:vi
 - https://news.google.com/rss/search?q=site:vietnamenergy.vn+%28l%C6%B0u+tr%E1%BB%AF+n%C4%83ng+l%C6%B0%E1%BB%A3ng%29&hl=vi&gl=VN&ceid=VN:vi
 - https://news.google.com/rss/search?q=site:asian-power.com+%28energy+storage%29&hl=en&gl=PH&ceid=PH:en
 - https://news.google.com/rss/search?q=site:petromindo.com+%28penyimpanan+energi%29&hl=id&gl=ID&ceid=ID:id
 - https://news.google.com/rss/search?q=site:africa-energy.com+%28energy+storage%29&hl=en&gl=ZA&ceid=ZA:en
 - https://news.google.com/rss/search?q=site:esi-africa.com+%28energy+storage%29&hl=en&gl=ZA&ceid=ZA:en
+- https://www.gov.uk/search/policy-papers-and-consultations.atom?organisations%5B%5D=department-for-energy-security-and-net-zero
 - https://www.gov.uk/search/news-and-communications.atom?organisations%5B%5D=department-for-energy-security-and-net-zero
 - https://www.cpsc.gov/Newsroom/CPSC-RSS-Feed/Recalls-RSS
+- https://news.google.com/rss/search?q=site%3Aenergy.ec.europa.eu&hl=en
 - https://news.google.com/rss/search?q=site%3Asolarpowereurope.org&hl=en&gl=US&ceid=US:en
 - https://ease-storage.eu/feed/
+- https://www.solarwirtschaft.de/feed/
 - https://news.google.com/rss/search?q=site%3Amcscertified.com
-- https://news.google.com/rss/search?q=site%3Aarera.it&hl=it&gl=IT&ceid=IT:it
+- https://news.google.com/rss/search?q=site%3Aferc.gov&hl=en
 - https://news.google.com/rss/search?q=site%3Acpuc.ca.gov&hl=en&gl=US&ceid=US:en
 - https://news.google.com/rss/search?q=site%3Aaemc.gov.au&hl=en
+- https://news.google.com/rss/search?q=site%3Acer.gov.au&hl=en&gl=AU&ceid=AU:en
+- https://news.google.com/rss/search?q=site%3Adcceew.gov.au&hl=en&gl=AU&ceid=AU:en
+- https://news.google.com/rss/search?q=site%3Aenergy.nsw.gov.au&hl=en&gl=AU&ceid=AU:en
 - https://news.google.com/rss/search?q=site%3Aea.govt.nz&hl=en&gl=NZ&ceid=NZ:en
 - https://news.google.com/rss/search?q=site%3Aerc.gov.ph&hl=en&gl=PH&ceid=PH:en
 - https://www.google.com/alerts/feeds/02133493801194607926/16146918729223398949
 - https://www.google.com/alerts/feeds/02133493801194607926/1004553277147796504
+- https://www.google.com/alerts/feeds/02133493801194607926/2201882766421477719
 - https://www.google.com/alerts/feeds/02133493801194607926/2201882766421475997
+- https://www.google.com/alerts/feeds/02133493801194607926/12553965234254885152
 - https://www.google.com/alerts/feeds/02133493801194607926/3625370929132883836
+- https://www.google.com/alerts/feeds/02133493801194607926/3625370929132880417
 - https://www.google.com/alerts/feeds/02133493801194607926/3625370929132882054
-- https://www.google.com/alerts/feeds/12317634030943780809/3511880935397149455
 - https://www.google.com/alerts/feeds/12317634030943780809/16894192632704053442
